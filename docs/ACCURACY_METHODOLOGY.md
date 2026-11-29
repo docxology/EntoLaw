@@ -34,7 +34,11 @@ the magnitude of the flying-insect-biomass decline or whether a proposed listing
 has become final — are registered in `data/claim_ledger.yaml`. Each entry pins
 the claim, a `references.bib` source key, the manuscript anchor, and a
 verification record: the source URL, a verbatim supporting quote, the as-of
-date, a confidence label, and the date the check was run.
+date, a confidence label, the date the check was run, and optionally an
+`archive_url` and normalized page-text digest (`source_text_sha256`, via
+`src.claim_ledger.html_to_normalized_text` and `text_sha256`) so any later
+page change lets `claims_for_source_url` / `claim_ids_for_source_url` list
+every entry that rested on the superseded version.
 
 Two oracles bind these claims:
 

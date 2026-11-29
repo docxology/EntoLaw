@@ -4,7 +4,7 @@ authors:
   given-names: Daniel Ari
   orcid: 0000-0001-6232-9096
 cff-version: 1.2.0
-date-released: '2026-07-02'
+date-released: '2026-11-29'
 doi: 10.5281/zenodo.21137276
 keywords:
 - entomological law
@@ -21,4 +21,4 @@ message: If you use this software, please cite it using the metadata from this f
 repository-code: https://github.com/docxology/EntoLaw
 title: Entomological Law
 type: software
-version: 1.0.0
+version: 1.1.0

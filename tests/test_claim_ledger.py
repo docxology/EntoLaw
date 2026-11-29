@@ -71,6 +71,8 @@ def _claim(**v):
         as_of="2026",
         confidence="high",
         checked="2026-06-25",
+        archive_url="",
+        source_text_sha256="",
     )
     base.update(v)
     return cl.Claim(
@@ -87,6 +89,8 @@ def _claim(**v):
             confidence=base["confidence"],
             checked=base["checked"],
             source_quotes=(base["source_quote"],) if base["source_quote"] else (),
+            archive_url=base["archive_url"],
+            source_text_sha256=base["source_text_sha256"],
         ),
     )
 
@@ -171,3 +175,44 @@ def test_source_and_anchor_must_resolve(tmp_path):
     msgs = _err_msgs(list(cl.validate_claim_ledger(tmp_path)))
     assert "not in references.bib" in msgs
     assert "not declared in manuscript" in msgs
+
+
+def test_archive_url_and_source_text_sha256_validation():
+    good_digest = "a" * 64
+    good = _claim(
+        archive_url="https://web.archive.org/web/20260706083248/https://example.org/a",
+        source_text_sha256=good_digest,
+    )
+    assert not list(cl._verification_findings(good, PROJECT_ROOT))
+
+    bad_archive = _claim(archive_url="ftp://archive.invalid/a")
+    assert "verification.archive_url" in _err_msgs(
+        list(cl._verification_findings(bad_archive, PROJECT_ROOT))
+    )
+
+    bad_digest = _claim(source_text_sha256="not-a-sha256")
+    assert "64-char lowercase hex SHA-256" in _err_msgs(
+        list(cl._verification_findings(bad_digest, PROJECT_ROOT))
+    )
+
+
+def test_html_normalization_digest_and_url_dependents():
+    raw_html = "<html><style>x{}</style><body><p>Hello&nbsp;world</p><script>1</script></body></html>"
+    normalized = cl.html_to_normalized_text(raw_html)
+    assert normalized == "Hello world\n"
+    assert len(cl.text_sha256(normalized)) == 64
+
+    claims = cl.load_claims(PROJECT_ROOT / "data" / "claim_ledger.yaml")
+    tahc_ids = cl.claim_ids_for_source_url(
+        claims, "https://www.tahc.texas.gov/emergency/nws.html"
+    )
+    assert tahc_ids == (
+        "new-world-screwworm-texas-2026",
+        "new-world-screwworm-spread-2026",
+    )
+    for claim in cl.claims_for_source_url(
+        claims, "https://www.tahc.texas.gov/emergency/nws.html"
+    ):
+        assert claim.verification is not None
+        assert claim.verification.archive_url.startswith("https://web.archive.org/")
+        assert len(claim.verification.source_text_sha256) == 64

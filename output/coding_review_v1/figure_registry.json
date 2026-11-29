@@ -11,11 +11,11 @@
         {
           "path": "output/coding_review_v1/review.json",
           "pointer": "",
-          "sha256": "263caba52bd8c4293265db12ae92a27c906852c61defe72ad811fb1db66a3cf5"
+          "sha256": "41ca576dd768efb8637b09c0c040b4d9fe166f7a1162da86fee851d3b30f9690"
         }
       ],
       "output_path": "output/figures/coding_review_v1_agreement.png",
-      "output_sha256": "00b404c872e769243ee6e2faa9f966852d0e5d80dde331b03159dc42b0a3eb6a",
+      "output_sha256": "cf1745de997b76beae8787ca22a77e337fd01ed61363af8bb8d2e34f397f806b",
       "source": "evidence figures pipeline",
       "status": "candidate"
     },
@@ -35,11 +35,11 @@
         {
           "path": "output/coding_review_v1/review.json",
           "pointer": "",
-          "sha256": "263caba52bd8c4293265db12ae92a27c906852c61defe72ad811fb1db66a3cf5"
+          "sha256": "41ca576dd768efb8637b09c0c040b4d9fe166f7a1162da86fee851d3b30f9690"
         }
       ],
       "output_path": "output/figures/coding_review_v1_coverage.png",
-      "output_sha256": "69ddaae3eda770525ef3105c2802bc3bcc09dd2995be2f79474bb7863d93390c",
+      "output_sha256": "4d79f19fc39d1fed6a0ff98f206d360d367b15760b324520fb7506284e3c4f7a",
       "source": "evidence figures pipeline",
       "status": "candidate"
     },
