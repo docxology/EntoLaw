@@ -20,6 +20,7 @@ _URL_RE = re.compile(r"^https?://[^\s]+$")
 _REPO_PATH_RE = re.compile(r"\b(src/[\w./-]+\.py)\b")
 _MIN_QUOTE_LEN = 8
 _ISO_DATE_RE = re.compile(r"^\d{4}-\d{2}-\d{2}$")
+_SHA256_RE = re.compile(r"^[0-9a-f]{64}$")
 
 
 def _verification_findings(entry: Claim, root: Path) -> Iterable[ValidationFinding]:
@@ -67,6 +68,20 @@ def _verification_findings(entry: Claim, root: Path) -> Iterable[ValidationFindi
             "claim_ledger",
             entry.claim_id,
             f"verification.source_url={v.source_url!r} is not a well-formed http(s) URL",
+        )
+    if v.archive_url and not _URL_RE.match(v.archive_url):
+        yield ValidationFinding(
+            SEVERITY_ERROR,
+            "claim_ledger",
+            entry.claim_id,
+            f"verification.archive_url={v.archive_url!r} is not a well-formed http(s) URL",
+        )
+    if v.source_text_sha256 and not _SHA256_RE.match(v.source_text_sha256):
+        yield ValidationFinding(
+            SEVERITY_ERROR,
+            "claim_ledger",
+            entry.claim_id,
+            f"verification.source_text_sha256={v.source_text_sha256!r} is not a 64-char lowercase hex SHA-256 digest",
         )
     if v.status in _QUOTE_REQUIRED_STATUSES and not v.source_quotes:
         yield ValidationFinding(

@@ -6,7 +6,11 @@ from .claim_ledger_loading import (
     _section_anchors_in_manuscript_order,
     claim_count,
     claim_coverage_by_anchor,
+    claim_ids_for_source_url,
+    claims_for_source_url,
+    html_to_normalized_text,
     load_claims,
+    text_sha256,
 )
 from .claim_ledger_models import (
     CONFIDENCES,
@@ -33,6 +37,10 @@ __all__ = [
     "_verification_findings",
     "claim_count",
     "claim_coverage_by_anchor",
+    "claim_ids_for_source_url",
+    "claims_for_source_url",
+    "html_to_normalized_text",
     "load_claims",
+    "text_sha256",
     "validate_claim_ledger",
 ]

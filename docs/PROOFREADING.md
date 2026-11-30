@@ -18,8 +18,8 @@ PDF, so edits land in the file that generates the output.
 ## 2. Decide whether this release needs a version bump
 
 `CITATION.cff`, `codemeta.json`, `.zenodo.json`, `docs/manuscript/config.yaml`,
-and `pyproject.toml` all currently declare `1.0.0` — the version already
-published in the last release (`v1.0.0`, DOI `10.5281/zenodo.21137277`).
+and `pyproject.toml` were bumped to `1.1.0` (`2026-11-29`) after `v1.0.0`
+(DOI `10.5281/zenodo.21137277`).
 Since that tag, `git log --oneline v1.0.0..HEAD` shows a real architecture
 change (this project became a thin orchestrator of the `legal_informatics`
 engine) plus the gate/docs work in [changelog](../CHANGELOG.md)'s `[Unreleased]` entry.

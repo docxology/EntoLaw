@@ -2,15 +2,22 @@
 
 All notable changes to EntoLaw are documented here.
 
-## [Unreleased] — DRAFT pending proofreading
+## [1.1.0] — 2026-11-29
 
-This entry tracks source changes since the historical release. See
-[Proofreading](docs/PROOFREADING.md) for owner decisions and
-[local validation](docs/local_validation.md) for the current source-bound
-gate and receipt.
+Versioned release incorporating the `legal_informatics` thin-orchestrator
+architecture, local validation gates, and the November 2026 claim-ledger
+page-version pinning update.
 
 ### Changed
 
+- Updated `data/claim_ledger.yaml` (`new-world-screwworm-spread-2026` and
+  `new-world-screwworm-texas-2026`) and `docs/manuscript/06_invention.md` after
+  live re-verification of the Texas Animal Health Commission screwworm page
+  (`tahc_nws2026`), reflecting its shift from June 2026 quarantine phrasing to
+  movement-restriction wording in an established Infested Zone.
+- Bumped package and manuscript metadata across `CITATION.cff`, `pyproject.toml`,
+  `codemeta.json`, `.zenodo.json`, and `docs/manuscript/config.yaml` from
+  `1.0.0` to `1.1.0` (`2026-11-29`).
 - Became a thin orchestrator of the `legal_informatics` engine: shared
   module-map, docs-inventory, and gate-state machinery is now consumed from
   the engine as an editable dependency rather than carried locally.
@@ -47,6 +54,12 @@ gate and receipt.
 
 ### Added
 
+- Optional `archive_url` and `source_text_sha256` page-version pinning fields
+  in `src/claim_ledger_models.py`, `src/claim_ledger_loading.py`, and
+  `src/claim_ledger_validation.py`, along with `html_to_normalized_text()`,
+  `text_sha256()`, `claims_for_source_url()`, and `claim_ids_for_source_url()`
+  so a page-text digest mismatch immediately identifies every ledger entry that
+  rested on the superseded version.
 - `scripts/check_metadata_consistency.py` — new declared gate; fails when
   version, title, license, keywords, authors, ORCID, or DOI disagree across
   `pyproject.toml`, `CITATION.cff`, `codemeta.json`, `.zenodo.json`, and
@@ -65,6 +78,15 @@ gate and receipt.
   now that the live tree scans clean (`1e8c4f3`). This clears the one finding
   `scripts/check_release_boundary.py` used to report; the boundary is covered
   by `tests/test_release_boundary.py`.
+
+### Acknowledgments
+
+- **Aset Uisin** ([OrganeticSphere/yuce](https://github.com/OrganeticSphere/yuce),
+  `yuce` v0.3.1) for the independent deterministic evidence-kernel audit
+  (`entolaw-tahc-nws-page-versions`) comparing the 2026-06-25 and 2026-07-06
+  Web Archive captures against the live TAHC screwworm page, which surfaced the
+  `new-world-screwworm-spread-2026` wording change and motivated page-digest and
+  archive-URL pinning in `claim_ledger.yaml`.
 
 ## [0.1.0] — 2026-06-25
 

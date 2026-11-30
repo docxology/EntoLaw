@@ -11,11 +11,11 @@
         {
           "path": "output/graphical_abstract_v1/abstract.json",
           "pointer": "",
-          "sha256": "33d7a5cf7c55959b4c1e9f60c2b789e9c9abd996c5d5bd8e96b448614ac8b50b"
+          "sha256": "934832fd31a191813e765d384c7f5fca84a325a5877effade144c51722fd745a"
         }
       ],
       "output_path": "output/figures/graphical_abstract_v1.png",
-      "output_sha256": "fb53a6e9171c103a04e1eac7202f481905197267627fa6cd65bb10575ee331ba",
+      "output_sha256": "d682dd41186b261f9e9de5d7559c5c51dae03c99214be50ac83e132190b73666",
       "source": "evidence figures pipeline",
       "status": "candidate"
     },

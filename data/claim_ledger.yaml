@@ -3,7 +3,10 @@
 # but external facts). Each entry pins the claim, a references.bib source key,
 # the manuscript anchor, AND a verification record capturing the real external
 # evidence: the source URL, a verbatim supporting quote, the as-of date, a
-# confidence label, and the date the check was last run.
+# confidence label, the date the check was last run, and (optionally) a
+# Web Archive URL (`archive_url`) plus SHA-256 digest of the normalized page
+# text (`source_text_sha256`) so a later page change immediately identifies
+# every entry that rested on the prior version.
 #
 # WHY a verification block. The bibkey + anchor checks (src/claim_ledger.py)
 # prove a claim is *attributed and anchored*; they cannot prove the *number is
@@ -168,27 +171,31 @@ claims:
       status: verified
       verified_value: "The Texas Animal Health Commission states that New World screwworm was confirmed in a calf in Zavala County, Texas, on June 3, 2026."
       source_url: "https://www.tahc.texas.gov/emergency/nws.html"
+      archive_url: "https://web.archive.org/web/20260706083248/https://www.tahc.texas.gov/emergency/nws.html"
+      source_text_sha256: "9dfe8170e31fb9f3658ff1dd621a9063236e2b8aad2585bd10e8e5ae6ca4884e"
       source_quote: "New World screwworm (NWS) was confirmed in a calf in Zavala County, Texas"
       source_quotes:
         - "first detection of New World screwworm in Texas was confirmed on June 3, 2026"
-      as_of: "2026-06-29"
+      as_of: "2026-11-29"
       confidence: high
-      checked: "2026-06-29"
+      checked: "2026-11-29"
   - id: new-world-screwworm-spread-2026
-    claim: "The Texas Animal Health Commission described a New World screwworm quarantine in parts of Texas counties and an established infested zone as of June 29, 2026."
+    claim: "The Texas Animal Health Commission described an established New World Screwworm Infested Zone and movement restrictions prohibiting unauthorized movement of warm-blooded animals out of an Infested Zone (originally phrased as a quarantine on June 25, 2026, before shifting to movement-restriction wording by July 6, 2026; re-verified November 29, 2026)."
     source: "tahc_nws2026"
     anchor: "sec:invention"
     verification:
       status: verified
-      verified_value: "TAHC states that there is currently a quarantine in place due to an established New World Screwworm Infested Zone in parts of Texas counties, and that warm-blooded animals in a zone may not move out without prior TAHC authorization."
+      verified_value: "TAHC states that there are currently movement restrictions in place due to an established New World Screwworm Infested Zone in parts of Texas counties, and that all warm-blooded animals in an Infested Zone may not move out of the zone without prior TAHC authorization. Web Archive captures (2026-06-25 vs. 2026-07-06, audited via OrganeticSphere/yuce) document the transition from 'a quarantine in place' / 'in a zone' to 'movement restrictions in place' / 'in an Infested Zone'."
       source_url: "https://www.tahc.texas.gov/emergency/nws.html"
-      source_quote: "There is currently a quarantine in place due to an established New World Screwworm Infested Zone"
+      archive_url: "https://web.archive.org/web/20260706083248/https://www.tahc.texas.gov/emergency/nws.html"
+      source_text_sha256: "9dfe8170e31fb9f3658ff1dd621a9063236e2b8aad2585bd10e8e5ae6ca4884e"
+      source_quote: "There are currently movement restrictions in place due to an established New World Screwworm Infested Zone"
       source_quotes:
-        - "all warm-blooded animals in a zone may not move out of the zone without prior authorization"
+        - "all warm-blooded animals in an Infested Zone may not move out of the zone without prior authorization"
         - "Federal and State partners work jointly in the infested zone"
-      as_of: "2026-06-29"
+      as_of: "2026-11-29"
       confidence: high
-      checked: "2026-06-29"
+      checked: "2026-11-29"
   - id: eu-authorised-insect-novel-foods-2026
     claim: "The European Commission describes authorised insect-derived novel foods including yellow mealworm, migratory locust, house cricket, and lesser mealworm, and reiterates that novel foods require authorisation before placement on the Union market."
     source: "ec_insect_novel_foods2026"

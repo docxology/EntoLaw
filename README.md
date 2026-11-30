@@ -88,15 +88,19 @@ Cite via [`CITATION.cff`](CITATION.cff), or:
   title   = {Entomological Law},
   author  = {Friedman, Daniel Ari},
   year    = {2026},
-  version = {1.0.0},
+  version = {1.1.0},
   doi     = {10.5281/zenodo.21137276},
   url     = {https://github.com/docxology/EntoLaw}
 }
 ```
 
 **Concept DOI** (always resolves to the latest version): [10.5281/zenodo.21137276](https://doi.org/10.5281/zenodo.21137276)
-**v1.0.0 record:** [10.5281/zenodo.21137277](https://doi.org/10.5281/zenodo.21137277) · [GitHub release](https://github.com/docxology/EntoLaw/releases/tag/v1.0.0)
+**Releases:** [v1.1.0](https://github.com/docxology/EntoLaw/releases/tag/v1.1.0) · [v1.0.0](https://github.com/docxology/EntoLaw/releases/tag/v1.0.0) ([Zenodo 1.0.0 record](https://doi.org/10.5281/zenodo.21137277))
 
 Licensed under [CC-BY-4.0](LICENSE).
 
 Located coding plans use `config/coding_review.yaml` and the shared builder before hydration in the bounded local gate. New reports in `output/coding_review_v1/` distinguish authored registry summaries from short public-instrument passage copies. This edition declares no performed coding or agreement estimate.
+
+## Acknowledgments
+
+We thank **Aset Uisin** ([OrganeticSphere/yuce](https://github.com/OrganeticSphere/yuce)) for an independent deterministic evidence-kernel audit of `tahc_nws2026` across Web Archive snapshots and the live Texas Animal Health Commission page, which surfaced the summer 2026 wording transition in `new-world-screwworm-spread-2026` and informed claim-ledger page-version pinning (`archive_url` and `source_text_sha256`).
