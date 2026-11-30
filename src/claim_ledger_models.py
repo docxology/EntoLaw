@@ -23,6 +23,8 @@ class ClaimVerification:
     confidence: str
     checked: str
     source_quotes: tuple[str, ...] = ()
+    archive_url: str = ""
+    source_text_sha256: str = ""
 
 
 @dataclass(frozen=True)

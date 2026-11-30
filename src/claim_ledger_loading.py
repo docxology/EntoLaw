@@ -1,11 +1,27 @@
 from __future__ import annotations
 
+import hashlib
+import html
 import re
 from pathlib import Path
+from typing import Iterable
 
 import yaml  # type: ignore[import-untyped]
 
 from .claim_ledger_models import Claim, ClaimVerification
+
+
+def html_to_normalized_text(raw_html: str) -> str:
+    """Convert raw HTML to normalized UTF-8 plain text with LF line endings."""
+    text = re.sub(r"<script.*?</script>|<style.*?</style>", "", raw_html, flags=re.S)
+    text = html.unescape(re.sub(r"<[^>]+>", "\n", text)).replace("\xa0", " ")
+    text = re.sub(r"[ \t]+", " ", text)
+    return re.sub(r"\n\s*\n+", "\n", text).strip() + "\n"
+
+
+def text_sha256(text: str) -> str:
+    """Return the lowercase SHA-256 hex digest of UTF-8 text."""
+    return hashlib.sha256(text.encode("utf-8")).hexdigest()
 
 
 def _coerce_source_quotes(raw: dict) -> tuple[str, ...]:
@@ -47,6 +63,8 @@ def _load_verification(entry: dict) -> ClaimVerification | None:
         confidence=str(raw.get("confidence", "")),
         checked=str(raw.get("checked", "")),
         source_quotes=source_quotes,
+        archive_url=str(raw.get("archive_url", "") or "").strip(),
+        source_text_sha256=str(raw.get("source_text_sha256", "") or "").strip(),
     )
 
 
@@ -66,6 +84,26 @@ def load_claims(path: Path) -> tuple[Claim, ...]:
             )
         )
     return tuple(claims)
+
+
+def claims_for_source_url(
+    claims: Iterable[Claim], source_url: str
+) -> tuple[Claim, ...]:
+    """Return every claim whose verification pins ``source_url``."""
+    target = source_url.strip()
+    return tuple(
+        claim
+        for claim in claims
+        if claim.verification is not None
+        and claim.verification.source_url.strip() == target
+    )
+
+
+def claim_ids_for_source_url(
+    claims: Iterable[Claim], source_url: str
+) -> tuple[str, ...]:
+    """Return claim IDs resting on ``source_url`` so page drift lists all dependents."""
+    return tuple(c.claim_id for c in claims_for_source_url(claims, source_url))
 
 
 def claim_count(project_root: Path | None = None) -> int:
