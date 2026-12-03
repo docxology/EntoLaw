@@ -33,3 +33,6 @@ traceable to repo files belong here.
 reading extent and failed current-law retrievals. `config/records_research.yaml`
 contains prospective questions rather than evidence of custody or record
 existence. Keep public sources separate from private received records.
+
+Use the [research contributor guide](research/AGENTS.md) when editing the
+source ledger, research protocols or local evidence pins.
