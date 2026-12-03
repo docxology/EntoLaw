@@ -12,8 +12,9 @@ and [bibliography](references.bib).
 
 Edit these numbered sources and keep registry-derived values as tokens.
 The renderer hydrates them into `output/manuscript/` and generates the
-opening and closing transmission bookends. The checked-in files under
-`output/` include historical evidence and published artifacts.
+opening and closing transmission bookends. The checked-in reader exports
+under `output/` preserve earlier v1.0.0 builds. The [PDF guide](../../output/pdf/README.md)
+links to the published version of record.
 
 Use the [native gate](../local_validation.md) with the shared engine, or
 the [pinned public replay](../local_validation.md#replay-the-public-snapshot)
