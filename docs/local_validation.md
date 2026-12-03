@@ -117,8 +117,10 @@ The copy step replaces the archived web export’s figure symlink inside the
 disposable checkout. Stage 04 requires regular files for its output inventory.
 
 Look for `output/pdf/EntoLaw_combined.pdf`, `output/web/index.html` and
-`output/epub/EntoLaw_combined.epub` in the disposable checkout. Use fresh
-outputs when inspecting the render because the repository also carries
-historical exports under `output/`. This replay validates the authored
-sources against a fixed public snapshot. Registry recomputation, current-law
+`output/epub/EntoLaw_combined.epub` in the disposable checkout. Open the
+HTML there so it can reach the sibling `output/figures/` and `output/data/`
+directories. The source checkout preserves earlier v1.0.0 reader exports.
+See the [PDF guide](../output/pdf/README.md) for the published version of
+record. This replay validates the authored sources against a fixed public
+snapshot. Registry recomputation, current-law
 review, source retrieval and publication are separate activities.
