@@ -3,7 +3,7 @@
   "purpose": "Local file-pin custody manifest for the declared research resources.",
   "scope": "Digests bind the local resource declarations, not unretained external website bytes or new source readings.",
   "files": {
-    "README.md": "c23c8f3d861a782ebcc265f6ea9edcd7bc3ce6c8ed8dee3c107e32d78c0c39c4",
+    "README.md": "ce56fb004f95fc214739d0fe6e8b0c3c8aa0f79def5276b5aed9fc63917abb30",
     "methods_sources.yaml": "83d59564d0b052c97f85350d3dd391519ea1faa2091d006ef18d9825e0da78fd",
     "records_access_playbook.md": "18a345f2cb2b30235da6b8fb86dd436332e713a7a8c41dbca6d9ee7f6d4c9c96",
     "rhetorical_codebook.md": "8cee754c1cf7ff7ea389bffbd09f252db17bf5b811890010da7d55b6e2684cfc",

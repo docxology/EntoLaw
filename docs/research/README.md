@@ -1,31 +1,47 @@
 # Methods and records-access research
 
-The [source ledger](methods_sources.yaml), [statistical protocol](statistical_protocol.md),
-[rhetorical codebook](rhetorical_codebook.md) and [records-access playbook](records_access_playbook.md)
-record methods and targeted public-source verification. They contain no received
-agency corpus. Review extent, dated law and unavailable current text remain
-explicit. The [role-specific plan](../../config/records_research.yaml) proposes
-discriminating record categories; it declares neither custody nor sent requests.
+Start with the [source ledger](methods_sources.yaml) for declared source
+identities and reading extent. The [depth readings](depth_readings.json) retain
+the exact scope of targeted public checks and retrieval failures. The
+[instrument readings](instrument_readings.json) and [provenance
+record](PROVENANCE.json) document additional source bindings.
 
-The registry frame figure and adjacent JSON describe curated decisions and
-patents. They estimate no disclosure rate or prevalence of doctrine. A source
-summary is not a new opinion reading. Court records, agency records and archival
-holdings require different access routes; confirm the actual custodian first.
+| Task | Record |
+| --- | --- |
+| Review the curated decisions and patents frame | [Statistical protocol](statistical_protocol.md) |
+| Review the coding units and decision rules | [Rhetorical codebook](rhetorical_codebook.md) · [Coding review configuration](../../config/coding_review.yaml) |
+| Check who might hold a record and which process applies | [Records-access playbook](records_access_playbook.md) · [Research plan](../../config/records_research.yaml) |
+| Trace registered propositions to manuscript claims | [Accuracy methodology](../ACCURACY_METHODOLOGY.md) · [Review protocol](../REVIEW_PROTOCOL.md) |
+
+The frame and its figure describe the curated records. They provide neither
+a disclosure-rate denominator nor an estimate of doctrinal prevalence. The
+coding configuration selects hash-bound spans and operational decision rules.
+Its retained entries declare no independent reviews or judgments, so agreement
+remains unassessed. The prospective records plan identifies questions to ask of
+possible custodians. The public directory contains no received agency corpus.
 
 ## Local integrity validation
 
-`config/research_integrity.yaml` declares the local ledgers and file pins checked
-by the ordinary source gate. From the project root, through the qualified offline
-runner:
+In the qualified project environment, run from the project root:
 
-```bash
+```sh
 .venv/bin/python scripts/check_research_integrity.py --project-root . --json
 ```
 
-This checks local metadata, reading-extent declarations and file digests. It does
-not reverify external websites, refresh source dates or certify current law.
-The integrity check writes no source files.
+The [integrity declaration](../../config/research_integrity.yaml) selects the
+local ledgers and file pins. The read-only check reports on declared metadata,
+reading extent and file digests. External text correspondence and current law
+require a separate source review. A local pin authenticates the retained bytes
+it identifies.
 
-## Located coding review
+## Read the paper and verify the public snapshot
 
-The new `config/coding_review.yaml` selects exact, hash-bound spans and operational decision rules. No reviewers, independent sessions or judgments are declared; agreement is unassessed. Targeted new public readings, retrieval failures and reading extents are recorded in [depth_readings.json](depth_readings.json). Original verification dates remain unchanged. Local file pins do not authenticate unretained website bytes.
+Use the [published PDF guide](../../output/pdf/README.md) to identify the
+version of record. For the working paper, follow the [pinned public replay
+recipe](../local_validation.md#replay-the-public-snapshot) in a disposable
+checkout and read the PDF, EPUB or HTML it produces. Keep the HTML with its
+figures and data. The reader uses retained public inputs.
+
+The native lock validation and synthetic case-register exercise have their own
+scope. Reproduction of the original case cache and the corpus-dependent tests
+remain tracked in [issue #17](https://github.com/docxology/EntoLaw/issues/17).
