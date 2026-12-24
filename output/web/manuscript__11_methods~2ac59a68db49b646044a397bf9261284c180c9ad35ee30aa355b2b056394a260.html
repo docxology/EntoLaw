@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.15" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <meta name="author" content="Daniel Ari Friedman" />
+  <meta name="description" content="A Field Map of Insects as Evidence, Threat, Property, Product, Patient, and Weapon" />
+  <title>Entomological Law</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      color: light-dark(#1a1a1a, #fdfdfd);
+      background-color: #fdfdfd;
+      background-color: light-dark(#fdfdfd, #1a1a1a);
+      color-scheme: light dark;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a, a:visited {
+      color: inherit;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid;
+      border-color: #e6e6e6;
+      border-color: light-dark(#e6e6e6, #4c4c4c);
+      color: #606060;
+      color: light-dark(#606060, #b6b6b6);
+    }
+    code {
+      white-space: pre-wrap;
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid currentColor;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid currentColor;
+      border-bottom: 1px solid currentColor;
+    }
+    th {
+      border-top: 1px solid currentColor;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    @media print {
+      html {
+        color-scheme: light only;
+      }
+      html, body, pre, code {
+        background-color: transparent;
+      }
+      body, a, a:visited, blockquote {
+        color: black;
+      }
+      pre, code {
+        padding: 0;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    span.smallcaps{font-variant: small-caps;}
+    em, em em em, em em em em em {
+      font-style: italic;
+    }
+    em em, em em em em {
+      font-style: normal;
+    }
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    /* CSS for citations */
+    div.csl-bib-body { }
+    div.csl-entry {
+      clear: both;
+    }
+    .hanging-indent div.csl-entry {
+      margin-left:2em;
+      text-indent:-2em;
+    }
+    div.csl-left-margin {
+      min-width:2em;
+      float:left;
+    }
+    div.csl-right-inline {
+      margin-left:2em;
+      padding-left:1em;
+    }
+    div.csl-indent {
+      margin-left: 2em;
+    }  </style>
+  <script data-template-mathjax-config>
+window.MathJax = window.MathJax || {};
+window.MathJax.chtml = Object.assign({}, window.MathJax.chtml, {
+  fontURL: "https://cdn.jsdelivr.net/npm/@mathjax/mathjax-newcm-font@4.0.0/chtml/woff2",
+  dynamicPrefix: "https://cdn.jsdelivr.net/npm/@mathjax/mathjax-newcm-font@4.0.0/chtml/dynamic"
+});
+var templateMathOutput = window.MathJax.output || {};
+window.MathJax.output = Object.assign({}, templateMathOutput, {
+  displayOverflow: "scroll",
+  linebreaks: Object.assign({}, templateMathOutput.linebreaks, {
+    inline: false,
+    width: "100%",
+    lineleading: 0.5
+  })
+});
+var templateMathOptions = window.MathJax.options || {};
+window.MathJax.options = Object.assign({}, templateMathOptions, {
+  renderActions: Object.assign({}, templateMathOptions.renderActions, {
+    // Use the documented find action/MathItem extension point. MathJax 4.0.0's
+    // default finder spreads every DOM text run into push() arguments, exceeding
+    // the browser argument stack on large books even with very little math.
+    find: [10, function (doc) {
+      if (doc.processed.isSet("findMath")) return;
+      var adaptor = doc.adaptor;
+      adaptor.document = doc.document;
+      var containers = adaptor.getElements(
+        doc.options.elements || [adaptor.body(doc.document)], doc.document
+      );
+      // Retain the pinned HTMLDocument.findPosition source offsets/order
+      // (MathJax-src 4.0.0, ts/handlers/html/HTMLDocument.ts, Apache-2.0).
+      function position(nodes, item, location, delim) {
+        var parts = nodes[item.n];
+        var index = location.n;
+        var order = item.n;
+        var increment = 1 / (parts.length || 1);
+        for (var part of parts) {
+          if (index <= part[1] && adaptor.kind(part[0]) === "#text") {
+            return {i: order, node: part[0], n: Math.max(index, 0), delim: delim};
+          }
+          index -= part[1];
+          order += increment;
+        }
+        return {node: null, n: 0, delim: delim};
+      }
+      for (var jax of doc.inputJax) {
+        var list = new doc.options.MathList();
+        if (jax.processStrings) {
+          var strings = [];
+          var nodes = [];
+          for (var container of containers) {
+            var found = doc.domStrings.find(container);
+            // Append individually: neither DOM size nor expression count becomes
+            // a function argument count. Keep the scanner's complete run mapping.
+            for (var string of found[0]) strings.push(string);
+            for (var nodeList of found[1]) nodes.push(nodeList);
+          }
+          for (var item of jax.findMath(strings)) {
+            list.push(new doc.options.MathItem(
+              item.math, jax, item.display,
+              position(nodes, item, item.start, item.open),
+              position(nodes, item, item.end, item.close)
+            ));
+          }
+        } else {
+          for (var container of containers) {
+            for (var item of jax.findMath(container)) {
+              list.push(new doc.options.MathItem(
+                item.math, jax, item.display, item.start, item.end
+              ));
+            }
+          }
+        }
+        doc.math.merge(list);
+      }
+      doc.processed.set("findMath");
+    }, "", false]
+  })
+});
+window.normalizeTemplateMathJaxAria = function () {
+  document.querySelectorAll("mjx-speech[aria-roledescription]").forEach(function (node) {
+    var roleDescription = node.getAttribute("aria-roledescription") || "";
+    if (/[-]/.test(roleDescription)) {
+      node.setAttribute("aria-roledescription", "mathematical expression");
+    }
+  });
+};
+window.MathJax.startup = Object.assign({}, window.MathJax.startup, {
+  ready: function () {
+    var measuredWidth = document.documentElement.clientWidth;
+    var reflowQueued = false;
+    window.MathJax.startup.defaultReady();
+    window.templateMathJaxReflowPromise = window.MathJax.startup.promise.then(
+      window.normalizeTemplateMathJaxAria
+    );
+    function reflowDisplayMath() {
+      if (reflowQueued || document.documentElement.clientWidth === measuredWidth) return;
+      reflowQueued = true;
+      window.templateMathJaxReflowPromise = window.templateMathJaxReflowPromise
+        .catch(function () { /* A later resize may retry a failed render. */ })
+        .then(async function () {
+          var width = document.documentElement.clientWidth;
+          try {
+            // MathJax 4 MathItem.STATE.METRICS = 110. Restart from metrics
+            // after a viewport change rather than retaining old container widths.
+            await window.MathJax.startup.document.rerenderPromise(110);
+            window.normalizeTemplateMathJaxAria();
+            window.templateMathJaxReflowError = null;
+          } catch (error) {
+            window.templateMathJaxReflowError = String(error);
+            console.error("MathJax viewport reflow failed", error);
+            throw error;
+          } finally {
+            measuredWidth = width;
+            reflowQueued = false;
+          }
+        })
+        .then(reflowDisplayMath);
+      // Keep failure observable to callers without an unhandled rejection.
+      window.templateMathJaxReflowPromise.catch(function () {});
+    }
+    window.addEventListener("resize", reflowDisplayMath);
+    // Also cover a resize that happened during the initial asynchronous render.
+    window.templateMathJaxReflowPromise.then(reflowDisplayMath);
+  }
+});
+</script>
+<script defer=""  type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@4.0.0/tex-chtml.js" integrity="sha384-2BWc4dVaHADUocwKrUrK9u3iDwHxVMKXWEcoRmUkXYSFKhAsgVAYClu9ydNuo5Oz" crossorigin="anonymous"></script>
+
+<link data-template-favicon rel="icon" href="favicon.ico">
+
+<style>
+:root {
+  --brand-1: #5b6ee0;
+  --web-bg: #f8f8f8;
+  --web-surface: #ffffff;
+  --web-text: #2c3e50;
+  --web-border: #bdc3c7;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --brand-1: #7e8ce8;
+    --web-bg: #0f1420;
+    --web-surface: #161c2b;
+    --web-text: #e6eaf2;
+    --web-border: #2a3447;
+  }
+}
+.theorem-box {
+  border-left: 4px solid var(--brand-1);
+  background: var(--web-surface);
+  padding: 0.6em 1em;
+  margin: 1.1em 0;
+  border-radius: 0 4px 4px 0;
+}
+.theorem-box.definition { border-left-style: dashed; }
+.theorem-box > p:first-child { margin-top: 0; }
+.theorem-box > p:last-child { margin-bottom: 0; }
+.figure-long-description {
+  border: 1px solid var(--web-border);
+  border-radius: 4px;
+  margin-block: 0.75rem;
+  padding: 0.5rem 0.75rem;
+}
+.figure-long-description > summary { cursor: pointer; font-weight: 700; }
+.figure-long-description > p { max-width: 80ch; overflow-wrap: anywhere; }
+.figure-exact-values { max-width: 80ch; overflow-wrap: anywhere; }
+code { overflow-wrap: anywhere; word-break: break-word; }
+pre {
+  max-width: 100%;
+  overflow: visible;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+pre code { overflow-wrap: inherit; white-space: inherit; word-break: inherit; }
+div.sourceCode { max-width: 100%; overflow: visible; }
+pre.sourceCode { background: #2c3e50; color: #ecf0f1; }
+pre.sourceCode code,
+pre.sourceCode code span { color: inherit; font-style: inherit; font-weight: inherit; }
+blockquote { color: inherit; }
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span {
+  display: block;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+.math.inline {
+  display: inline-block;
+  max-width: 100%;
+  margin: 0;
+  overflow-x: auto;
+  vertical-align: middle;
+}
+mjx-container[display="true"] { max-width: 100%; overflow-x: auto; }
+.table-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scrollbar-gutter: stable;
+}
+.table-scroll:focus-visible {
+  outline: 3px solid var(--brand-1);
+  outline-offset: 3px;
+}
+.table-scroll > table { margin-block: 0; display: table; min-width: 0; width: 100%; }
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  max-width: 100%;
+}
+
+body {
+  font-family: 'Liberation Serif', 'Times New Roman', serif;
+  line-height: 1.6;
+  width: min(100%, 800px);
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #f8f8f8;
+  color: #1a1a1a;
+  overflow-wrap: break-word;
+}
+
+main,
+nav,
+section,
+article,
+figure,
+figcaption {
+  min-width: 0;
+}
+
+.skip-link {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  padding: 0.65rem 0.9rem;
+  transform: translateY(-120%);
+  background-color: #1a1a1a;
+  color: #ffffff;
+  font-family: sans-serif;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.skip-link:visited {
+  color: #ffffff;
+}
+
+.skip-link:focus,
+.skip-link:focus-visible {
+  transform: translateY(0);
+}
+
+@media (max-width: 600px) {
+  body {
+    width: 100%;
+    max-width: 100%;
+    padding: 16px;
+  }
+
+  figure img {
+    width: 100% !important;
+  }
+
+  .table-scroll > table {
+    table-layout: fixed;
+    width: 100%;
+  }
+
+  th, td {
+    padding: 4px 5px;
+    font-size: max(12px, 0.85em);
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  th code {
+    white-space: normal;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+}
+
+@media (max-width: 800px) {
+  body {
+    width: 100%;
+    max-width: 100vw;
+    margin: 0 auto;
+  }
+}
+
+@media screen and (max-width: 800px) {
+  /* Keep resized figures proportional when the reading column constrains their width. */
+  figure img:not(table img) {
+    height: auto !important;
+  }
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: #2c3e50;
+  border-bottom: 2px solid #3498db;
+  padding-bottom: 5px;
+  overflow-wrap: anywhere;
+}
+
+code {
+  /* Nested code inherits Pandoc's reduced mobile and table text sizes. */
+  font-size: max(12px, 0.85em);
+  background-color: #ecf0f1;
+  padding: 2px 4px;
+  border-radius: 3px;
+  font-family: 'Liberation Mono', 'Courier New', monospace;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+small, sub, sup {
+  font-size: max(12px, 0.75em);
+}
+
+pre {
+  background-color: #2c3e50;
+  color: #ecf0f1;
+  padding: 15px;
+  border-radius: 5px;
+  max-width: 100%;
+  overflow: visible;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+pre code {
+  background-color: transparent;
+  padding: 0;
+  border-radius: 0;
+  overflow-wrap: inherit;
+  white-space: inherit;
+  word-break: inherit;
+}
+
+div.sourceCode {
+  max-width: 100%;
+  overflow: visible;
+}
+
+pre.sourceCode {
+  background: #2c3e50;
+  color: #ecf0f1;
+}
+
+pre.sourceCode code,
+pre.sourceCode code span {
+  color: inherit;
+  font-style: inherit;
+  font-weight: inherit;
+}
+
+blockquote {
+  color: inherit;
+}
+
+pre > code.sourceCode {
+  white-space: pre-wrap;
+}
+
+pre > code.sourceCode > span {
+  display: block;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+table {
+  border-collapse: separate;
+  border-spacing: 0;
+  table-layout: fixed;
+  min-width: 0;
+  max-width: none;
+  width: 100%;
+  margin: 20px 0;
+}
+
+.table-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scrollbar-gutter: stable;
+}
+
+.table-scroll:focus-visible {
+  outline: 3px solid #1f6f8b;
+  outline-offset: 3px;
+}
+
+.table-scroll > table {
+  margin-block: 0;
+  display: table;
+  min-width: 0;
+  width: 100%;
+}
+
+figure {
+  max-width: 100%;
+  margin: 1.5rem 0;
+}
+
+th, td {
+  min-width: 0;
+  max-width: none;
+  border: 0;
+  box-shadow: inset 0 0 0 1px #bdc3c7;
+  overflow-wrap: anywhere;
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background-color: #1f6f8b;
+  color: white;
+}
+
+/* Preserve a complete inline-code header within the table's scroll region. */
+th code {
+  color: inherit;
+  background-color: transparent;
+  white-space: nowrap;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border: 0;
+  outline: 1px solid #bdc3c7;
+  margin: 20px 0;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+a {
+  color: #b91c1c;
+  text-decoration: underline;
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.14em;
+  overflow-wrap: anywhere;
+}
+
+a:visited {
+  color: #8f1d1d;
+}
+
+a:hover {
+  text-decoration-thickness: 0.14em;
+}
+
+a:focus-visible {
+  outline: 3px solid #1f6f8b;
+  outline-offset: 3px;
+}
+
+.toc {
+  background-color: #ecf0f1;
+  padding: 20px;
+  border-radius: 5px;
+  margin-bottom: 30px;
+}
+
+.toc a,
+#TOC a {
+  color: #b91c1c;
+  display: inline-block;
+  min-height: 28px;
+  line-height: 1.5;
+  padding-block: 2px;
+}
+
+.toc li,
+#TOC li {
+  margin-block: 1px;
+}
+
+.math {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 1.1em;
+}
+
+.math.inline {
+  display: inline-block;
+  max-width: 100%;
+  margin: 0;
+  overflow-x: auto;
+  vertical-align: middle;
+}
+
+mjx-container[display="true"] {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  padding-bottom: 0.25rem;
+}
+
+.figure {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.figure img {
+  max-width: 100%;
+  height: auto;
+  outline: 2px solid #3498db;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* A reading column keeps prose comfortable, but dense scientific figures need
+   a larger inspection surface.  The rendered image remains responsive and the
+   explicit link opens its source-resolution asset without changing the PDF. */
+.figure-full-size-link {
+  color: inherit;
+  display: block;
+  max-width: 100%;
+  text-align: center;
+}
+
+.figure-full-size-link img {
+  cursor: zoom-in;
+  margin-bottom: 0.45rem;
+}
+
+.figure-full-size-label {
+  color: #1f6f8b;
+  display: inline-block;
+  font-family: 'Liberation Sans', sans-serif;
+  font-size: 0.875rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+  text-decoration: underline;
+  text-underline-offset: 0.14em;
+}
+
+.figure-full-size-link:focus-visible {
+  outline: 3px solid #1f6f8b;
+  outline-offset: 4px;
+}
+
+@media (min-width: 1000px) {
+  /* Wide figure links stay within the viewport but extend beyond the prose
+     column. Do not clip their labels at the narrower body boundary. */
+  .figure-full-size-link {
+    left: 50%;
+    max-width: none;
+    position: relative;
+    transform: translateX(-50%);
+    width: min(1080px, calc(100vw - 3rem));
+  }
+}
+
+.figure-caption {
+  font-style: italic;
+  color: #4b5563;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.figure-long-description,
+.figure-exact-values {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+</style>
+<script data-template-source-font-loader src="assets/source-web-fonts.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<main id="main-content" tabindex="-1">
+<h1 data-number="13" id="sec:methods"><span class="header-section-number">13</span> Methods: Registry-First, Claim-Ledgered Legal Synthesis</h1>
+<p>This reference is built so that the map and the evidence cannot drift apart. All domain knowledge lives in 7 source-of-truth registries under <code>src/</code> — roles, cases, statutes, species, institutions, timeline, and interconnections — and every reader-facing artifact is regenerated from them, as shown in the architecture figure.</p>
+<figure id="fig:architecture">
+<a class="figure-full-size-link" href="../figures/architecture.png" target="_blank" rel="noopener" aria-label="Open full-size Figure 11, How 7 source-owned registries become reproducible outputs."><img src="../figures/architecture.png" style="width:95.0%" alt="Figure 11: How 7 source-owned registries become reproducible outputs. Pure generator methods — metrics, validation, manuscript-variable generation, and figure rendering — turn registry data into inventories, reports, figures, and the rendered manuscript itself. Read as: the package treats the manuscript as a compiled artifact, not as the source of legal facts. Why it matters: readers can audit whether prose, visuals, and counts share the same inputs. Provenance: src/viz.py. Caveat: a local build-pipeline description, not a deployment diagram." /><span class="figure-full-size-label" aria-hidden="true">Open full-size figure</span></a>
+<figcaption>Figure 11: How 7 source-owned registries become reproducible outputs. Pure generator methods — metrics, validation, manuscript-variable generation, and figure rendering — turn registry data into inventories, reports, figures, and the rendered manuscript itself. Read as: the package treats the manuscript as a compiled artifact, not as the source of legal facts. Why it matters: readers can audit whether prose, visuals, and counts share the same inputs. Provenance: <code>src/viz.py</code>. Caveat: a local build-pipeline description, not a deployment diagram.</figcaption>
+</figure>
+<h2 data-number="13.1" id="token-closure-every-count-comes-from-code"><span class="header-section-number">13.1</span> Token closure: every count comes from code</h2>
+<p>Every magnitude-bearing number in this prose is a double-brace token (a <code>TOKEN</code> wrapped in doubled braces) resolved at build time by <code>src.manuscript_variables.generate_variables</code>. The closure test asserts that every token referenced in the manuscript is generated and that the generator emits no orphan, so a registry edit that changes a count (say, adding a case) updates the prose automatically, and a hand-typed count that drifts from its registry fails the build. The 43 statutes span 10 jurisdictions, shown in the statutes-by-jurisdiction figure; that number, like the 18 registry entries and the 14 registered inventory figures, is generated, never typed.</p>
+<figure id="fig:statutes_by_jurisdiction">
+<a class="figure-full-size-link" href="../figures/statutes_by_jurisdiction.png" target="_blank" rel="noopener" aria-label="Open full-size Figure 12, The same 43 instruments partitioned by issuing jurisdiction"><img src="../figures/statutes_by_jurisdiction.png" style="width:80.0%" alt="Figure 12: The same 43 instruments partitioned by issuing jurisdiction — US-federal, US-state, US-colonial, UK, India, Muscovy, Russian Empire, USSR, EU, and international — showing the field’s multi-level legal architecture. Read as: insect law is built through stacked authority, with local movement rules, national statutes, and international instruments all operating at once. Why it matters: no single legal layer owns the field’s risk decisions. Provenance: src/statutes.py. Caveat: jurisdiction is the issuing level, not a measure of reach or enforcement." /><span class="figure-full-size-label" aria-hidden="true">Open full-size figure</span></a>
+<figcaption>Figure 12: The same 43 instruments partitioned by issuing jurisdiction — US-federal, US-state, US-colonial, UK, India, Muscovy, Russian Empire, USSR, EU, and international — showing the field’s multi-level legal architecture. Read as: insect law is built through stacked authority, with local movement rules, national statutes, and international instruments all operating at once. Why it matters: no single legal layer owns the field’s risk decisions. Provenance: <code>src/statutes.py</code>. Caveat: jurisdiction is the issuing level, not a measure of reach or enforcement.</figcaption>
+</figure>
+<h2 data-number="13.2" id="claim-ledger-validation-and-reproducibility"><span class="header-section-number">13.2</span> Claim ledger, validation, and reproducibility</h2>
+<p>Counts come from the registries; <em>external</em> and volatile current-status claims do not. Each externally-sourced statistic written as a numeral, and each date-sensitive status claim that the manuscript needs to preserve, is registered in <code>data/claim_ledger.yaml</code> with a verification record: the source URL, a verbatim supporting quote, an as-of date, a confidence label, the date the check was last run, and optionally a Web Archive snapshot URL (<code>archive_url</code>) and normalized plain-text SHA-256 digest (<code>source_text_sha256</code>) so a later page change immediately identifies every claim resting on the superseded version <span class="citation" data-cites="uisin2026_yuce">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-uisin2026_yuce" role="doc-biblioref">Uisin 2026</a>)</span>. The current ledger contains 20 quote-backed entries, with section coverage shown in the claim-ledger coverage figure. Two oracles bind these claims. The <strong>offline</strong> oracle (<code>src.claim_ledger.validate_claim_ledger</code>) proves each claim is attributed to a real bibliography key, anchored to a declared section, and carries a complete, fail-closed verification block — it cannot prove a number is <em>true</em>. The <strong>live</strong> oracle (<code>tests/test_live_claim_sources.py</code>, run with <code>-m live</code>) fetches each source URL and confirms the recorded quotes appear, so “verified” is a re-runnable fact rather than an assertion. This boundary is deliberate and documented: the green offline gate guarantees <em>shape and attribution</em>; only the live oracle guarantees <em>correspondence to the source</em>.</p>
+<figure id="fig:claim_ledger_coverage">
+<a class="figure-full-size-link" href="../figures/claim_ledger_coverage.png" target="_blank" rel="noopener" aria-label="Open full-size Figure 13, Coverage of the 20 live-checkable claim-ledger entries by declared manuscript section."><img src="../figures/claim_ledger_coverage.png" style="width:80.0%" alt="Figure 13: Coverage of the 20 live-checkable claim-ledger entries by declared manuscript section. Provenance: src.claim_ledger.claim_coverage_by_anchor(). Read as: volatile current-status and external magnitude claims are isolated where live evidence, not registry counts, carries the truth burden. Why it matters: it makes the manuscript’s fact-checking boundary auditable by section. Caveat: a section with zero entries may still contain registry-derived facts or qualitative cited claims; this figure shows external/current claims that require a quote-backed verification block." /><span class="figure-full-size-label" aria-hidden="true">Open full-size figure</span></a>
+<figcaption>Figure 13: Coverage of the 20 live-checkable claim-ledger entries by declared manuscript section. Provenance: <code>src.claim_ledger.claim_coverage_by_anchor()</code>. Read as: volatile current-status and external magnitude claims are isolated where live evidence, not registry counts, carries the truth burden. Why it matters: it makes the manuscript’s fact-checking boundary auditable by section. Caveat: a section with zero entries may still contain registry-derived facts or qualitative cited claims; this figure shows external/current claims that require a quote-backed verification block.</figcaption>
+</figure>
+<p>Citations, cross-references, and statistics all pass through their own validation gates. A cross-registry validator fails closed on a malformed citation, an out-of-vocabulary role or category, a duplicate slug, or an empty required field, and writes its findings to <code>output/reports/validation.json</code>. A separate gate scans the manuscript for any numeral-form magnitude that is neither a generated token nor a value present in the claim ledger, with a negative control proving the detector fires on a planted statistic. Together these gates make the reference’s central promise machine-checkable: no numeral-form statistic reaches the page unbacked. The bibliography is also treated as data. The citation-date figure, previewed at the start of this reference, parses <code>references.bib</code> directly, so the reader can see where the source base is early legal text, where it is modern scholarship, and where it is official current-status material.</p>
+<h2 data-number="13.3" id="candidate-case-leads-unreviewed"><span class="header-section-number">13.3</span> Candidate case leads (unreviewed)</h2>
+<p>A separate, clearly-bounded pass runs alongside the registries above: <code>scripts/fetch_case_candidate_queries.py</code> submits 14 declared CourtListener opinion-search queries (<code>config/case_candidate_queries.yaml</code>) against the 8 legal issues in <code>config/legal_issues.yaml</code>, and <code>scripts/generate_case_candidates.py</code> rebuilds <code>data/case_candidates.yaml</code> deterministically, offline, from the recorded responses. <strong>Every one of the 176 rows that register holds is an unreviewed search hit, not a finding</strong>: each carries <code>status: candidate</code>, meaning CourtListener returned it for a declared query and nothing about it has been read, weighed, or admitted. No candidate has entered <code>references.bib</code>, <code>data/claim_ledger.yaml</code>, or <code>src/case_records.py</code> by virtue of appearing here, and no function in <code>src/case_candidates.py</code> can write anything but <code>candidate</code> into that field. 7 of the 8 declared issues have at least one surfaced candidate so far, shown below by conservatively-derived court level, with filings by decade alongside.</p>
+<figure id="fig:case_candidates_by_issue">
+<a class="figure-full-size-link" href="../figures/case_candidates_by_issue.png" target="_blank" rel="noopener" aria-label="Open full-size Figure 14, The 176 CourtListener case CANDIDATES the candidate-query pipeline has surfaced so far…"><img src="../figures/case_candidates_by_issue.png" style="width:90.0%" alt="Figure 14: The 176 CourtListener case CANDIDATES the candidate-query pipeline has surfaced so far, grouped by declared legal issue and a conservatively-derived court level (supreme, appellate, trial, other/unknown), with filings by decade in the side panel. Read as: this is a lead list, not a finding – every bar counts an unreviewed CourtListener opinion-search hit that status: candidate in data/case_candidates.yaml records and nothing more. Why it matters: it shows where the case law the manuscript has not yet reviewed is concentrated, without letting a search hit stand in for a verified authority. Provenance: src.case_candidate_metrics over data/case_candidates.yaml and config/legal_issues.yaml. Caveat: court level is derived from the court name string alone and is conservative – a name this rule cannot place stays other/unknown rather than guessed; see docs/CASE_CANDIDATES.md." /><span class="figure-full-size-label" aria-hidden="true">Open full-size figure</span></a>
+<figcaption>Figure 14: The 176 CourtListener case CANDIDATES the candidate-query pipeline has surfaced so far, grouped by declared legal issue and a conservatively-derived court level (supreme, appellate, trial, other/unknown), with filings by decade in the side panel. Read as: this is a lead list, not a finding – every bar counts an unreviewed CourtListener opinion-search hit that <code>status: candidate</code> in <code>data/case_candidates.yaml</code> records and nothing more. Why it matters: it shows where the case law the manuscript has not yet reviewed is concentrated, without letting a search hit stand in for a verified authority. Provenance: <code>src.case_candidate_metrics</code> over <code>data/case_candidates.yaml</code> and <code>config/legal_issues.yaml</code>. Caveat: court level is derived from the court name string alone and is conservative – a name this rule cannot place stays other/unknown rather than guessed; see <code>docs/CASE_CANDIDATES.md</code>.</figcaption>
+</figure>
+<p>Promoting a candidate into an actual citation, claim, or case-record entry is a human decision made after reading the opinion, never a pipeline step — see <code>docs/CASE_CANDIDATES.md</code> for the promotion path and the boundary <code>tests/test_case_candidates.py</code> enforces around it.</p>
+<p>Finally, this build carries its own provenance: generated under the declared Python <code>3.15.2</code> from configuration hash <code>a71202b22b3c6908</code>, with build stamp <code>2026-11-29T00:00:00Z</code>. The stamp is not the wall clock: it is <code>SOURCE_DATE_EPOCH</code> when an outer build pins one, and otherwise the manuscript’s declared date, so the same version-controlled inputs on the same platform regenerate the inventories, the figures, the manuscript variables, and this document’s text and LaTeX source byte-for-byte. One exception remains outside this project: the rendering template’s bookend integrity strip still stamps its barcode from the wall clock, so the rendered PDF differs between builds on its first and last pages only and is not kept under version control.</p>
+<h2 data-number="13.4" id="selected-frame-statistics-and-visible-limits"><span class="header-section-number">13.4</span> Selected-frame statistics and visible limits</h2>
+<p>The registry frame is a curated collection of decisions and patents, rather than a probability sample of disputes or a complete doctrinal census. <code>src.registry_analysis.analyze_registry</code> adapts its stable entry identifiers to the shared engine’s descriptive analysis. The adjacent figure table records exact member IDs, numerator and denominator, the mapping from generic grouping fields to jurisdiction and registered role, and source digests. A year in the registry retains year precision; it is not a request, event or production date. No disclosure rate, response duration or agency comparison is inferred.</p>
+<figure id="fig:registry_frame">
+<a class="figure-full-size-link" href="../figures/registry_frame.png" target="_blank" rel="noopener" aria-label="Open full-size Figure 15, Read as: jurisdiction by principal registered role"><img src="../figures/registry_frame.png" style="width:95.0%" alt="Figure 15: Read as: jurisdiction by principal registered role for the selected curated decision/patent frame. Cells show exact entry counts; the adjacent JSON table retains member identifiers, denominators and source hashes. A zero means no encoded entry, not absence of doctrine or records. Why it matters: the joint table exposes the registry composition hidden by separate role and jurisdiction totals. Provenance: src/registry_analysis.py over src/case_records.py and src/roles.py through the shared descriptive engine. Caveat: authored summaries and year-only dates are not new opinion readings, request durations or a representative sample of legal disputes." /><span class="figure-full-size-label" aria-hidden="true">Open full-size figure</span></a>
+<figcaption>Figure 15: Read as: jurisdiction by principal registered role for the selected curated decision/patent frame. Cells show exact entry counts; the adjacent JSON table retains member identifiers, denominators and source hashes. A zero means no encoded entry, not absence of doctrine or records. Why it matters: the joint table exposes the registry composition hidden by separate role and jurisdiction totals. Provenance: src/registry_analysis.py over src/case_records.py and src/roles.py through the shared descriptive engine. Caveat: authored summaries and year-only dates are not new opinion readings, request durations or a representative sample of legal disputes.</figcaption>
+</figure>
+<p>The cross-tab exposes the joint composition hidden by separate role and jurisdiction totals. A zero cell describes the encoded frame, not absence of case law, an insect role, or agency records. The analysis protocol makes this finite-frame estimand explicit. AAPOR’s discussion of inferential assumptions motivates that caution; using it for a curated legal registry is this project’s adaptation <span class="citation" data-cites="methods_aapor_nonprobability">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-methods_aapor_nonprobability" role="doc-biblioref">American Association for Public Opinion Research 2013</a>)</span>.</p>
+<h2 data-number="13.5" id="located-argument-review-and-a-discriminating-acquisition-plan"><span class="header-section-number">13.5</span> Located argument review and a discriminating acquisition plan</h2>
+<p>The rhetorical codebook separates the source’s proposition, grounds, scope, qualification and an alternative explanation. Entman’s selection/salience framework offers a vocabulary for human framing memos; Grimmer and Stewart motivate source-specific validation of computational text analysis <span class="citation" data-cites="methods_entman_framing methods_grimmer_stewart">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-methods_entman_framing" role="doc-biblioref">Entman 1993</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-methods_grimmer_stewart" role="doc-biblioref">Grimmer and Stewart 2013</a>)</span>. These methods do not convert a registry’s authored holding summary into a freshly read opinion, or a legal role into a claim about an agency’s intent.</p>
+<p><code>config/records_research.yaml</code> asks role-specific questions and names candidate record categories, alternative explanations and routing review. Forensic validation, quarantine decisions, conservation records, property disputes, patent files, historical process, ethics deliberation and public oversight require different documentary tests. The declaration asserts no record’s existence and sends no request. Each proposed inference needs a located source and a record that could also challenge it.</p>
+<p>Custody determines the access route. Federal FOIA does not provide access to records held by federal courts; California’s judicial administrative access rule separately distinguishes administrative and adjudicative records <span class="citation" data-cites="methods_doj_foia_scope methods_ca_judicial_access">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-methods_doj_foia_scope" role="doc-biblioref">United States Department of Justice 2026</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-methods_ca_judicial_access" role="doc-biblioref">Judicial Council of California 2026</a>)</span>. An agency record about a proceeding and the court file itself are different acquisition questions. The public-source ledger retains current-law retrieval limits, and every request plan requires human jurisdiction and scope review before any correspondence.</p>
+<h2 data-number="13.6" id="instrument-type-changes-the-proposition-being-tested"><span class="header-section-number">13.6</span> Instrument type changes the proposition being tested</h2>
+<p>A patent grant, an appellate disposition and a statutory eligibility ruling are different legal acts. The selected new primary readings are recorded in <code>docs/research/instrument_readings.json</code>, with host, exact reviewed extent and retrieval failures. No full opinion reading or present legal status is inferred from those targeted passages.</p>
+<p>The OncoMouse patent’s front page and claim show an issued instrument and a bounded claimed invention, not a judicial ruling that the patent is valid <span class="citation" data-cites="depth_oncomouse">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-depth_oncomouse" role="doc-biblioref">Leder and Stewart 1988</a>)</span>. The historical PHS agreement identifies patent-related use and transfer terms; it is not a current license or validity judgment <span class="citation" data-cites="depth_phsmou">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-depth_phsmou" role="doc-biblioref">U.S. Public Health Service and E. I. du Pont de Nemours and Company n.d.</a>)</span>. The research discriminator is the particular claim, file history or agreement and its operative period, rather than a biological category alone.</p>
+<p>Westerfield’s opening states affirmance and describes the defense’s reliance on entomological evidence <span class="citation" data-cites="depth_westerfield">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-depth_westerfield" role="doc-biblioref">Supreme Court of California 2019</a>)</span>. That supports the disposition, not the former registry inference that a jury discarded a field of expertise. A stronger account would require the opinion’s actual issue analysis and the trial record: what inference was offered, what assumptions were disputed, and what ruling resolved which objection. The source selection does not establish how jurors reasoned or a general error rate for entomology.</p>
+<p>Almond Alliance’s introduction and conclusion address eligibility under CESA’s statutory definitions and listing requirements <span class="citation" data-cites="depth_almond">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-depth_almond" role="doc-biblioref">California Court of Appeal, Third Appellate District 2022</a>)</span>. That does not make a universal biological classification or establish a species’ current listing. The primary opinion was read from the Stanford law clinic’s copy; the official opinion endpoint was unavailable. Its original disposition is distinguished from later treatment, which this targeted reading does not verify.</p>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table data-responsive-table="true">
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Research question</th>
+<th>Discriminating evidence</th>
+<th>Limit on access or inference</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Was an expert inference admitted and on what ground?</td>
+<td>Issue, ruling, record citation and alternative explanation</td>
+<td>A court file is not a federal-agency FOIA file</td>
+</tr>
+<tr>
+<td>What does a patent instrument claim?</td>
+<td>Exact claim, specification, prosecution and cited instrument version</td>
+<td>Issuance alone is no judicial validity finding</td>
+</tr>
+<tr>
+<td>Why did a listing decision cover a taxon?</td>
+<td>Statutory definition, eligibility reasoning and separate listing record</td>
+<td>Eligibility is not biological identity or current listing</td>
+</tr>
+<tr>
+<td>Did an agency use a patented research tool?</td>
+<td>A dated agreement, institutional record and custodian linkage</td>
+<td>A historical public agreement proves no present agency holding</td>
+</tr>
+</tbody>
+</table></div>
+<p>No request is sent and no record’s existence is presumed. Any justified correspondence remains DRAFT — NOT SENT pending human scope and custodian review.</p>
+<h2 data-number="13.7" id="a-prospective-review-of-legal-propositions"><span class="header-section-number">13.7</span> A prospective review of legal propositions</h2>
+<p>EntoLaw — prospective located argument review</p>
+<p>Unit definition: One declared source span with exact byte digest, parsed-text selector and character offsets; the unit is not a complete request or instrument.</p>
+<p>Selection: Purposive contrasts among scope, attribution and evidentiary-linkage problems already identified in this project; not random or exhaustive and not a prevalence denominator.</p>
+<p>Codebook version: 2026-11-06-v1</p>
+<p>Expected codebook SHA256: 7f204c9f02c470d6db758b796f06ebb613bfb19ec6cd16bdadb34cddf54a0623. Every performed judgment must name this exact digest.</p>
+<p>Review plan: Future reviewers would first record source kind and apply each code independently using the include/exclude rules, retaining uncertain decisions and rationales. Discuss disagreements only after preserving original independent judgments; do not backfill them from lexical cues or later consensus. No actual reviewers, independent pairs or judgments are supplied in this edition.</p>
+<p>Declared frame: 6 located excerpts; 4 codes. Performed reviewer aliases: 0; explicit judgments: 0; declared independent pairs: 0.</p>
+<p>Units are a declared finite excerpt frame, not a probability sample of records, agencies or rhetorical functions. Source kinds remain separate strata; overlapping or repeated passages may be dependent.</p>
+<p>A planned review and automatic lexical cues are not human judgments. Missing assignments, explicit uncertainty and explicit absence are distinct states; none is imputed.</p>
+<p>Each coefficient uses only the same units and codebook coded present/absent by the named pair. Uncertain or missing decisions are excluded and enumerated. Complete-case selection can distort apparent agreement.</p>
+<p>Independence is a reviewer declaration, not an authenticated fact. Consensus/adjudicated labels must not be entered as independent judgments. Multiple coder pairs share units and are never pooled as independent observations.</p>
+<p>Observed agreement and Cohen’s kappa describe reproducibility of these coding decisions, not truth, rhetorical validity, speaker intent, search adequacy or legal compliance. No universal acceptability threshold, significance test or inferential interval is supplied.</p>
+<p>Kappa uses coder-specific marginal proportions: (observed - expected)/(1 - expected). It is withheld for fewer than two complete pairs or expected agreement of one; marginal imbalance can make kappa diverge from raw agreement. Always inspect the contingency cells and coverage.</p>
+<p>The operational definitions below are project-designed. Agreement and validity are separate questions <span class="citation" data-cites="artstein2008">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-artstein2008" role="doc-biblioref">Artstein and Poesio 2008</a>)</span>. The selected units mix authored registry summaries with explicitly copied primary passages; they must retain those source kinds when reviewed. No coder, independent session or judgment is supplied.</p>
+<h3 data-number="13.7.1" id="scope-explicit-scope-boundary"><span class="header-section-number">13.7.1</span> SCOPE: Explicit scope boundary</h3>
+<p>Definition: The selected span states a time, component, record, instrument or subject boundary relevant to its proposition.</p>
+<p>Include when: A boundary is actually stated and can be transcribed with its source kind.</p>
+<p>Exclude when: The reviewer supplies a plausible boundary or treats a requester’s proposed scope as an agency’s accepted search.</p>
+<p>Counterexample: A bare closed label states no searched locations or period.</p>
+<h3 data-number="13.7.2" id="act-attributed-documentary-act"><span class="header-section-number">13.7.2</span> ACT: Attributed documentary act</h3>
+<p>Definition: The span identifies an attributed request, acknowledgment, routing, search statement, determination, grant or judicial act.</p>
+<p>Include when: The act and its speaker or instrument can be identified from the unit’s located context; keep summary attribution explicit.</p>
+<p>Exclude when: A platform stage or reader interpretation is promoted into the underlying instrument or legal effect.</p>
+<p>Counterexample: A task named appeal is not proof that an appeal was filed or decided.</p>
+<h3 data-number="13.7.3" id="bridge-explicit-evidentiary-bridge"><span class="header-section-number">13.7.3</span> BRIDGE: Explicit evidentiary bridge</h3>
+<p>Definition: The span actually supplies the linkage needed for the stronger proposition under review.</p>
+<p>Include when: The instrument’s type, proposition and statutory or procedural scope are explicitly linked; issuance, adjudication and listing eligibility remain distinct.</p>
+<p>Exclude when: A co-mention, a cultural association, a matching surname or a plausible custodian is the only connection.</p>
+<p>Counterexample: A patent title and grant date do not establish a judicial decision on patent validity.</p>
+<h3 data-number="13.7.4" id="qualifier-qualification-of-inference"><span class="header-section-number">13.7.4</span> QUALIFIER: Qualification of inference</h3>
+<p>Definition: The unit explicitly limits what its statement, source type or evidence supports.</p>
+<p>Include when: A stated qualification limits the proposition; distinguish uncertainty from a definitive negative.</p>
+<p>Exclude when: The reviewer adds a caveat that is absent from the unit or treats missing text as an explicit disclaimer.</p>
+<p>Counterexample: The absence of a search description is not a statement that no search occurred.</p>
+<h3 data-number="13.7.5" id="selected-excerpt-depth_almond-copy"><span class="header-section-number">13.7.5</span> Selected excerpt depth_almond-copy</h3>
+<p>Printed page 35; line wrapping normalized, no words added. Local copy only; original bytes are not present.</p>
+<p>Expected unit SHA256: 0ebc0fb2bb204d5f369d71ffc6cd9a323493e7a2dc786d29404dffcf408be56b.</p>
+<p><strong>context; primary_passage_copy</strong></p>
+<p>the Commission may list any invertebrate as an endangered or threatened species under 2062 and 2067, if the invertebrate meets the requirements of those statutes</p>
+<p>Source: docs/research/instrument_readings.json; pointer: /readings/1/excerpt; characters 0:161; SHA256 prefix 8a2706f0556d.</p>
+<h3 data-number="13.7.6" id="selected-excerpt-depth_oncomouse-copy"><span class="header-section-number">13.7.6</span> Selected excerpt depth_oncomouse-copy</h3>
+<p>Front-page title only; not a judicial holding or a complete claim. Local copy only; original bytes are not present.</p>
+<p>Expected unit SHA256: 707fe2d915f445b33629bf621ff4fd42f037086952b757900bc23973152bf210.</p>
+<p><strong>context; primary_passage_copy</strong></p>
+<p>TRANSGENIC NON-HUMAN MAMMALS</p>
+<p>Source: docs/research/instrument_readings.json; pointer: /readings/2/excerpt; characters 0:28; SHA256 prefix 8a2706f0556d.</p>
+<h3 data-number="13.7.7" id="selected-excerpt-depth_westerfield-copy"><span class="header-section-number">13.7.7</span> Selected excerpt depth_westerfield-copy</h3>
+<p>Printed page 1; the reviewed opening’s disposition only. Local copy only; original bytes are not present.</p>
+<p>Expected unit SHA256: 008af4d7fa79a0c32dc0ad216be4d42edef5934549e41d3b08ff5edf95ddafcc.</p>
+<p><strong>context; primary_passage_copy</strong></p>
+<p>We affirm the judgment in its entirety.</p>
+<p>Source: docs/research/instrument_readings.json; pointer: /readings/0/excerpt; characters 0:39; SHA256 prefix 8a2706f0556d.</p>
+<h3 data-number="13.7.8" id="selected-excerpt-registry-depth_almond"><span class="header-section-number">13.7.8</span> Selected excerpt registry-depth_almond</h3>
+<p>Authored registry holding summary; this source kind cannot authenticate an underlying instrument.</p>
+<p>Expected unit SHA256: c40f78f33d3b8665b98dc1b02d9ea3bd58d9b0c3b3250874af09648e0f0a4add.</p>
+<p><strong>context; declared_summary</strong></p>
+<p>Terrestrial invertebrates can qualify for CESA listing under statutory fish definitions.</p>
+<p>Source: src/case_records.py; pointer: (whole text); characters 6366:6454; SHA256 prefix 63fd7026bdab.</p>
+<h3 data-number="13.7.9" id="selected-excerpt-registry-depth_oncomouse"><span class="header-section-number">13.7.9</span> Selected excerpt registry-depth_oncomouse</h3>
+<p>Authored registry holding summary; this source kind cannot authenticate an underlying instrument.</p>
+<p>Expected unit SHA256: 705b7c8e4fb4de431322c9c6520bf838ba9c4c6e347c86690253f99352659116.</p>
+<p><strong>context; declared_summary</strong></p>
+<p>The patent issued with claims to a specified transgenic non-human mammal.</p>
+<p>Source: src/case_records.py; pointer: (whole text); characters 10155:10228; SHA256 prefix 63fd7026bdab.</p>
+<h3 data-number="13.7.10" id="selected-excerpt-registry-depth_westerfield"><span class="header-section-number">13.7.10</span> Selected excerpt registry-depth_westerfield</h3>
+<p>Authored registry holding summary; this source kind cannot authenticate an underlying instrument.</p>
+<p>Expected unit SHA256: 8a96cb678660a05a64e900b6a7dd129dc4948865d2df5439c28f599c4f7cf290.</p>
+<p><strong>context; declared_summary</strong></p>
+<p>The judgment was affirmed; the defense relied on entomological evidence.</p>
+<p>Source: src/case_records.py; pointer: (whole text); characters 3509:3581; SHA256 prefix 63fd7026bdab.</p>
+<p>No performed reviewers or judgments declared; reliability is not assessed.</p>
+<p>No independent coding pair declared; no agreement or kappa is estimated.</p>
+<figure id="fig:coding_review_v1_coverage">
+<a class="figure-full-size-link" href="../figures/coding_review_v1_coverage.png" target="_blank" rel="noopener" aria-label="Open full-size Figure 16, Selected-excerpt composition by declared source kind and explicit coding coverage."><img src="../figures/coding_review_v1_coverage.png" alt="Figure 16: Selected-excerpt composition by declared source kind and explicit coding coverage. Present, absent, uncertain and missing remain distinct. The assignment panel pools selected kinds only for display; the results retain separate kind-specific denominators. With no performed reviewers the frame-composition counts remain visible and coding is not assessed. Lexical cues are never judgments. At most 24 assignment rows are displayed; all rows remain in the structured results." /><span class="figure-full-size-label" aria-hidden="true">Open full-size figure</span></a>
+<figcaption>Figure 16: Selected-excerpt composition by declared source kind and explicit coding coverage. Present, absent, uncertain and missing remain distinct. The assignment panel pools selected kinds only for display; the results retain separate kind-specific denominators. With no performed reviewers the frame-composition counts remain visible and coding is not assessed. Lexical cues are never judgments. At most 24 assignment rows are displayed; all rows remain in the structured results.</figcaption>
+</figure>
+<figure id="fig:coding_review_v1_agreement">
+<a class="figure-full-size-link" href="../figures/coding_review_v1_agreement.png" target="_blank" rel="noopener" aria-label="Open full-size Figure 17, Complete-case contingency cells for each declared independent coder pair"><img src="../figures/coding_review_v1_agreement.png" alt="Figure 17: Complete-case contingency cells for each declared independent coder pair and code, with paired/eligible counts. Each pair remains separate; shared units are not independent replications. Kappa and observed agreement concern coding reproducibility only, not rhetorical validity, intent, legal adequacy or compliance. A missing review is not zero agreement." /><span class="figure-full-size-label" aria-hidden="true">Open full-size figure</span></a>
+<figcaption>Figure 17: Complete-case contingency cells for each declared independent coder pair and code, with paired/eligible counts. Each pair remains separate; shared units are not independent replications. Kappa and observed agreement concern coding reproducibility only, not rhetorical validity, intent, legal adequacy or compliance. A missing review is not zero agreement.</figcaption>
+</figure>
+</main>
+</body>
+</html>

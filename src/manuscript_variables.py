@@ -1,3 +1,4 @@
+# entolaw-size-ok: project-specific manuscript-variable generator over the declared registries.
 """Manuscript variable generation for the EntoLaw project.
 
 Generates a flat ``dict[str, str]`` of ``UPPERCASE_KEY → value`` for
@@ -13,7 +14,6 @@ from __future__ import annotations
 import hashlib
 import json
 import os
-import platform
 import re
 from datetime import datetime, timezone
 from pathlib import Path
@@ -140,8 +140,7 @@ def generate_variables(project_root: Path) -> dict[str, str]:
     epoch = build_epoch(project_root)
     stamp = "N/A" if epoch is None else datetime.fromtimestamp(epoch, tz=timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
     variables["GENERATION_TIMESTAMP"] = stamp
-    variables["PYTHON_VERSION"] = receipt_python_version(project_root)
-    variables["PLATFORM"] = f"{platform.system()} {platform.machine()}"
+    variables["PYTHON_VERSION"] = _declared_python_version(project_root)
 
     # ── Publication metadata (for colophon / back-matter tokens) ───────────
     pub = _load_publication_config(project_root)
@@ -183,6 +182,22 @@ def compute_and_save(project_root: Path) -> tuple[dict[str, str], Path]:
     out_path = project_root / "output" / "data" / "manuscript_variables.json"
     save_variables(variables, out_path)
     return variables, out_path
+
+
+def _declared_python_version(project_root: Path) -> str:
+    """Return the declared runtime Python version, never the host interpreter.
+
+    ``.python-version`` is the tracked declaration of the supported runtime, so
+    reading it keeps ``{{PYTHON_VERSION}}`` byte-stable across hosts. When the
+    declaration is absent, fall back to the quality-gate receipt and then the
+    running interpreter.
+    """
+    declaration = project_root / ".python-version"
+    if declaration.is_file():
+        lines = declaration.read_text(encoding="utf-8").strip().splitlines()
+        if lines and lines[0].strip():
+            return lines[0].strip()
+    return receipt_python_version(project_root)
 
 
 def build_epoch(project_root: Path, environ: dict[str, str] | None = None) -> int | None:

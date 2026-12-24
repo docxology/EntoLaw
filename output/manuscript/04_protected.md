@@ -2,7 +2,7 @@
 
 The mirror image of quarantine law: instead of exterminating insects, the state guarantees their survival. The species registry encodes 6 taxa in the protected role — from the Schaus swallowtail, among the first insects ever listed, to the rusty patched bumble bee, the monarch, and the American burying beetle, summarized in the species-by-role figure.
 
-![The 24 registered taxa grouped by the legal role they illustrate, from forensic blow flies to quarantined pests, listed species, owned honey bees, engineered and edible insects, the trial weevils, and a weaponized flea. Read as: the same biological class can become evidence, asset, enemy, product, or rights candidate depending on legal context. Why it matters: legal role, not species identity alone, determines which institution acts. Provenance: `src/species.py`. Caveat: an illustrative set chosen to anchor each role, not a taxonomic survey.](../output/figures/species_by_role.png){#fig:species_by_role width=85%}
+![The 24 registered taxa grouped by the legal role they illustrate, from forensic blow flies to quarantined pests, listed species, owned honey bees, engineered and edible insects, the trial weevils, and a weaponized flea. Read as: the same biological class can become evidence, asset, enemy, product, or rights candidate depending on legal context. Why it matters: legal role, not species identity alone, determines which institution acts. Provenance: `src/species.py`. Caveat: an illustrative set chosen to anchor each role, not a taxonomic survey.](../../output/figures/species_by_role.png){#fig:species_by_role width=85%}
 
 ## The ESA definition that reaches arthropods
 

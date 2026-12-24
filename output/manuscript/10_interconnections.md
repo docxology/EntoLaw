@@ -2,7 +2,7 @@
 
 The 8 roles are not silos. They share recurring legal machinery, encoded as the 5 themes previewed in the interconnections network figure at the start of this reference and unpacked theme by theme below. The role-coverage matrix makes the field's structure visible at a glance: some roles are case-driven, some statute-driven, and some — the defendant and the weapon — almost entirely history-driven.
 
-![Heatmap of how much evidence each role carries across the four registry kinds (cases, statutes, species, milestones), making the field's case-driven, statute-driven, and history-driven corners visible at a glance. Read as: a role can be legally central even when its evidence is historical or statutory rather than case-law dense. Why it matters: the figure prevents case-counts from standing in for the whole legal architecture. Provenance: `src.metrics.role_coverage_matrix()`. Caveat: cell values are registry counts, not weights of legal importance.](../output/figures/role_coverage.png){#fig:role_coverage width=80%}
+![Heatmap of how much evidence each role carries across the four registry kinds (cases, statutes, species, milestones), making the field's case-driven, statute-driven, and history-driven corners visible at a glance. Read as: a role can be legally central even when its evidence is historical or statutory rather than case-law dense. Why it matters: the figure prevents case-counts from standing in for the whole legal architecture. Provenance: `src.metrics.role_coverage_matrix()`. Caveat: cell values are registry counts, not weights of legal importance.](../../output/figures/role_coverage.png){#fig:role_coverage width=80%}
 
 The themes, and the roles each links, are catalogued below.
 

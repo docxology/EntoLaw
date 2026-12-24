@@ -60,4 +60,5 @@
 \contentsline {subsubsection}{\numberline {13.7.9}Selected excerpt registry-depth\_oncomouse}{37}{subsubsection.13.7.9}%
 \contentsline {subsubsection}{\numberline {13.7.10}Selected excerpt registry-depth\_westerfield}{37}{subsubsection.13.7.10}%
 \contentsline {section}{\numberline {14}Conclusion: Entomological Law as a Field Map}{39}{section.14}%
+\contentsline {subsection}{\numberline {14.1}Acknowledgments}{39}{subsection.14.1}%
 \contentsline {section}{\numberline {15}References: Sources Cited in the Field Map}{40}{section.15}%

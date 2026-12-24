@@ -1,0 +1,858 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.15" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <meta name="author" content="Daniel Ari Friedman" />
+  <meta name="description" content="A Field Map of Insects as Evidence, Threat, Property, Product, Patient, and Weapon" />
+  <title>Entomological Law</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      color: light-dark(#1a1a1a, #fdfdfd);
+      background-color: #fdfdfd;
+      background-color: light-dark(#fdfdfd, #1a1a1a);
+      color-scheme: light dark;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a, a:visited {
+      color: inherit;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid;
+      border-color: #e6e6e6;
+      border-color: light-dark(#e6e6e6, #4c4c4c);
+      color: #606060;
+      color: light-dark(#606060, #b6b6b6);
+    }
+    code {
+      white-space: pre-wrap;
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid currentColor;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid currentColor;
+      border-bottom: 1px solid currentColor;
+    }
+    th {
+      border-top: 1px solid currentColor;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    @media print {
+      html {
+        color-scheme: light only;
+      }
+      html, body, pre, code {
+        background-color: transparent;
+      }
+      body, a, a:visited, blockquote {
+        color: black;
+      }
+      pre, code {
+        padding: 0;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    span.smallcaps{font-variant: small-caps;}
+    em, em em em, em em em em em {
+      font-style: italic;
+    }
+    em em, em em em em {
+      font-style: normal;
+    }
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    /* CSS for citations */
+    div.csl-bib-body { }
+    div.csl-entry {
+      clear: both;
+    }
+    .hanging-indent div.csl-entry {
+      margin-left:2em;
+      text-indent:-2em;
+    }
+    div.csl-left-margin {
+      min-width:2em;
+      float:left;
+    }
+    div.csl-right-inline {
+      margin-left:2em;
+      padding-left:1em;
+    }
+    div.csl-indent {
+      margin-left: 2em;
+    }  </style>
+  <script data-template-mathjax-config>
+window.MathJax = window.MathJax || {};
+window.MathJax.chtml = Object.assign({}, window.MathJax.chtml, {
+  fontURL: "https://cdn.jsdelivr.net/npm/@mathjax/mathjax-newcm-font@4.0.0/chtml/woff2",
+  dynamicPrefix: "https://cdn.jsdelivr.net/npm/@mathjax/mathjax-newcm-font@4.0.0/chtml/dynamic"
+});
+var templateMathOutput = window.MathJax.output || {};
+window.MathJax.output = Object.assign({}, templateMathOutput, {
+  displayOverflow: "scroll",
+  linebreaks: Object.assign({}, templateMathOutput.linebreaks, {
+    inline: false,
+    width: "100%",
+    lineleading: 0.5
+  })
+});
+var templateMathOptions = window.MathJax.options || {};
+window.MathJax.options = Object.assign({}, templateMathOptions, {
+  renderActions: Object.assign({}, templateMathOptions.renderActions, {
+    // Use the documented find action/MathItem extension point. MathJax 4.0.0's
+    // default finder spreads every DOM text run into push() arguments, exceeding
+    // the browser argument stack on large books even with very little math.
+    find: [10, function (doc) {
+      if (doc.processed.isSet("findMath")) return;
+      var adaptor = doc.adaptor;
+      adaptor.document = doc.document;
+      var containers = adaptor.getElements(
+        doc.options.elements || [adaptor.body(doc.document)], doc.document
+      );
+      // Retain the pinned HTMLDocument.findPosition source offsets/order
+      // (MathJax-src 4.0.0, ts/handlers/html/HTMLDocument.ts, Apache-2.0).
+      function position(nodes, item, location, delim) {
+        var parts = nodes[item.n];
+        var index = location.n;
+        var order = item.n;
+        var increment = 1 / (parts.length || 1);
+        for (var part of parts) {
+          if (index <= part[1] && adaptor.kind(part[0]) === "#text") {
+            return {i: order, node: part[0], n: Math.max(index, 0), delim: delim};
+          }
+          index -= part[1];
+          order += increment;
+        }
+        return {node: null, n: 0, delim: delim};
+      }
+      for (var jax of doc.inputJax) {
+        var list = new doc.options.MathList();
+        if (jax.processStrings) {
+          var strings = [];
+          var nodes = [];
+          for (var container of containers) {
+            var found = doc.domStrings.find(container);
+            // Append individually: neither DOM size nor expression count becomes
+            // a function argument count. Keep the scanner's complete run mapping.
+            for (var string of found[0]) strings.push(string);
+            for (var nodeList of found[1]) nodes.push(nodeList);
+          }
+          for (var item of jax.findMath(strings)) {
+            list.push(new doc.options.MathItem(
+              item.math, jax, item.display,
+              position(nodes, item, item.start, item.open),
+              position(nodes, item, item.end, item.close)
+            ));
+          }
+        } else {
+          for (var container of containers) {
+            for (var item of jax.findMath(container)) {
+              list.push(new doc.options.MathItem(
+                item.math, jax, item.display, item.start, item.end
+              ));
+            }
+          }
+        }
+        doc.math.merge(list);
+      }
+      doc.processed.set("findMath");
+    }, "", false]
+  })
+});
+window.normalizeTemplateMathJaxAria = function () {
+  document.querySelectorAll("mjx-speech[aria-roledescription]").forEach(function (node) {
+    var roleDescription = node.getAttribute("aria-roledescription") || "";
+    if (/[-]/.test(roleDescription)) {
+      node.setAttribute("aria-roledescription", "mathematical expression");
+    }
+  });
+};
+window.MathJax.startup = Object.assign({}, window.MathJax.startup, {
+  ready: function () {
+    var measuredWidth = document.documentElement.clientWidth;
+    var reflowQueued = false;
+    window.MathJax.startup.defaultReady();
+    window.templateMathJaxReflowPromise = window.MathJax.startup.promise.then(
+      window.normalizeTemplateMathJaxAria
+    );
+    function reflowDisplayMath() {
+      if (reflowQueued || document.documentElement.clientWidth === measuredWidth) return;
+      reflowQueued = true;
+      window.templateMathJaxReflowPromise = window.templateMathJaxReflowPromise
+        .catch(function () { /* A later resize may retry a failed render. */ })
+        .then(async function () {
+          var width = document.documentElement.clientWidth;
+          try {
+            // MathJax 4 MathItem.STATE.METRICS = 110. Restart from metrics
+            // after a viewport change rather than retaining old container widths.
+            await window.MathJax.startup.document.rerenderPromise(110);
+            window.normalizeTemplateMathJaxAria();
+            window.templateMathJaxReflowError = null;
+          } catch (error) {
+            window.templateMathJaxReflowError = String(error);
+            console.error("MathJax viewport reflow failed", error);
+            throw error;
+          } finally {
+            measuredWidth = width;
+            reflowQueued = false;
+          }
+        })
+        .then(reflowDisplayMath);
+      // Keep failure observable to callers without an unhandled rejection.
+      window.templateMathJaxReflowPromise.catch(function () {});
+    }
+    window.addEventListener("resize", reflowDisplayMath);
+    // Also cover a resize that happened during the initial asynchronous render.
+    window.templateMathJaxReflowPromise.then(reflowDisplayMath);
+  }
+});
+</script>
+<script defer=""  type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@4.0.0/tex-chtml.js" integrity="sha384-2BWc4dVaHADUocwKrUrK9u3iDwHxVMKXWEcoRmUkXYSFKhAsgVAYClu9ydNuo5Oz" crossorigin="anonymous"></script>
+
+<link data-template-favicon rel="icon" href="favicon.ico">
+
+<style>
+:root {
+  --brand-1: #5b6ee0;
+  --web-bg: #f8f8f8;
+  --web-surface: #ffffff;
+  --web-text: #2c3e50;
+  --web-border: #bdc3c7;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --brand-1: #7e8ce8;
+    --web-bg: #0f1420;
+    --web-surface: #161c2b;
+    --web-text: #e6eaf2;
+    --web-border: #2a3447;
+  }
+}
+.theorem-box {
+  border-left: 4px solid var(--brand-1);
+  background: var(--web-surface);
+  padding: 0.6em 1em;
+  margin: 1.1em 0;
+  border-radius: 0 4px 4px 0;
+}
+.theorem-box.definition { border-left-style: dashed; }
+.theorem-box > p:first-child { margin-top: 0; }
+.theorem-box > p:last-child { margin-bottom: 0; }
+.figure-long-description {
+  border: 1px solid var(--web-border);
+  border-radius: 4px;
+  margin-block: 0.75rem;
+  padding: 0.5rem 0.75rem;
+}
+.figure-long-description > summary { cursor: pointer; font-weight: 700; }
+.figure-long-description > p { max-width: 80ch; overflow-wrap: anywhere; }
+.figure-exact-values { max-width: 80ch; overflow-wrap: anywhere; }
+code { overflow-wrap: anywhere; word-break: break-word; }
+pre {
+  max-width: 100%;
+  overflow: visible;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+pre code { overflow-wrap: inherit; white-space: inherit; word-break: inherit; }
+div.sourceCode { max-width: 100%; overflow: visible; }
+pre.sourceCode { background: #2c3e50; color: #ecf0f1; }
+pre.sourceCode code,
+pre.sourceCode code span { color: inherit; font-style: inherit; font-weight: inherit; }
+blockquote { color: inherit; }
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span {
+  display: block;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+.math.inline {
+  display: inline-block;
+  max-width: 100%;
+  margin: 0;
+  overflow-x: auto;
+  vertical-align: middle;
+}
+mjx-container[display="true"] { max-width: 100%; overflow-x: auto; }
+.table-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scrollbar-gutter: stable;
+}
+.table-scroll:focus-visible {
+  outline: 3px solid var(--brand-1);
+  outline-offset: 3px;
+}
+.table-scroll > table { margin-block: 0; display: table; min-width: 0; width: 100%; }
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  max-width: 100%;
+}
+
+body {
+  font-family: 'Liberation Serif', 'Times New Roman', serif;
+  line-height: 1.6;
+  width: min(100%, 800px);
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #f8f8f8;
+  color: #1a1a1a;
+  overflow-wrap: break-word;
+}
+
+main,
+nav,
+section,
+article,
+figure,
+figcaption {
+  min-width: 0;
+}
+
+.skip-link {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  padding: 0.65rem 0.9rem;
+  transform: translateY(-120%);
+  background-color: #1a1a1a;
+  color: #ffffff;
+  font-family: sans-serif;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.skip-link:visited {
+  color: #ffffff;
+}
+
+.skip-link:focus,
+.skip-link:focus-visible {
+  transform: translateY(0);
+}
+
+@media (max-width: 600px) {
+  body {
+    width: 100%;
+    max-width: 100%;
+    padding: 16px;
+  }
+
+  figure img {
+    width: 100% !important;
+  }
+
+  .table-scroll > table {
+    table-layout: fixed;
+    width: 100%;
+  }
+
+  th, td {
+    padding: 4px 5px;
+    font-size: max(12px, 0.85em);
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  th code {
+    white-space: normal;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+}
+
+@media (max-width: 800px) {
+  body {
+    width: 100%;
+    max-width: 100vw;
+    margin: 0 auto;
+  }
+}
+
+@media screen and (max-width: 800px) {
+  /* Keep resized figures proportional when the reading column constrains their width. */
+  figure img:not(table img) {
+    height: auto !important;
+  }
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: #2c3e50;
+  border-bottom: 2px solid #3498db;
+  padding-bottom: 5px;
+  overflow-wrap: anywhere;
+}
+
+code {
+  /* Nested code inherits Pandoc's reduced mobile and table text sizes. */
+  font-size: max(12px, 0.85em);
+  background-color: #ecf0f1;
+  padding: 2px 4px;
+  border-radius: 3px;
+  font-family: 'Liberation Mono', 'Courier New', monospace;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+small, sub, sup {
+  font-size: max(12px, 0.75em);
+}
+
+pre {
+  background-color: #2c3e50;
+  color: #ecf0f1;
+  padding: 15px;
+  border-radius: 5px;
+  max-width: 100%;
+  overflow: visible;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+pre code {
+  background-color: transparent;
+  padding: 0;
+  border-radius: 0;
+  overflow-wrap: inherit;
+  white-space: inherit;
+  word-break: inherit;
+}
+
+div.sourceCode {
+  max-width: 100%;
+  overflow: visible;
+}
+
+pre.sourceCode {
+  background: #2c3e50;
+  color: #ecf0f1;
+}
+
+pre.sourceCode code,
+pre.sourceCode code span {
+  color: inherit;
+  font-style: inherit;
+  font-weight: inherit;
+}
+
+blockquote {
+  color: inherit;
+}
+
+pre > code.sourceCode {
+  white-space: pre-wrap;
+}
+
+pre > code.sourceCode > span {
+  display: block;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+table {
+  border-collapse: separate;
+  border-spacing: 0;
+  table-layout: fixed;
+  min-width: 0;
+  max-width: none;
+  width: 100%;
+  margin: 20px 0;
+}
+
+.table-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scrollbar-gutter: stable;
+}
+
+.table-scroll:focus-visible {
+  outline: 3px solid #1f6f8b;
+  outline-offset: 3px;
+}
+
+.table-scroll > table {
+  margin-block: 0;
+  display: table;
+  min-width: 0;
+  width: 100%;
+}
+
+figure {
+  max-width: 100%;
+  margin: 1.5rem 0;
+}
+
+th, td {
+  min-width: 0;
+  max-width: none;
+  border: 0;
+  box-shadow: inset 0 0 0 1px #bdc3c7;
+  overflow-wrap: anywhere;
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background-color: #1f6f8b;
+  color: white;
+}
+
+/* Preserve a complete inline-code header within the table's scroll region. */
+th code {
+  color: inherit;
+  background-color: transparent;
+  white-space: nowrap;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border: 0;
+  outline: 1px solid #bdc3c7;
+  margin: 20px 0;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+a {
+  color: #b91c1c;
+  text-decoration: underline;
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.14em;
+  overflow-wrap: anywhere;
+}
+
+a:visited {
+  color: #8f1d1d;
+}
+
+a:hover {
+  text-decoration-thickness: 0.14em;
+}
+
+a:focus-visible {
+  outline: 3px solid #1f6f8b;
+  outline-offset: 3px;
+}
+
+.toc {
+  background-color: #ecf0f1;
+  padding: 20px;
+  border-radius: 5px;
+  margin-bottom: 30px;
+}
+
+.toc a,
+#TOC a {
+  color: #b91c1c;
+  display: inline-block;
+  min-height: 28px;
+  line-height: 1.5;
+  padding-block: 2px;
+}
+
+.toc li,
+#TOC li {
+  margin-block: 1px;
+}
+
+.math {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 1.1em;
+}
+
+.math.inline {
+  display: inline-block;
+  max-width: 100%;
+  margin: 0;
+  overflow-x: auto;
+  vertical-align: middle;
+}
+
+mjx-container[display="true"] {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  padding-bottom: 0.25rem;
+}
+
+.figure {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.figure img {
+  max-width: 100%;
+  height: auto;
+  outline: 2px solid #3498db;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* A reading column keeps prose comfortable, but dense scientific figures need
+   a larger inspection surface.  The rendered image remains responsive and the
+   explicit link opens its source-resolution asset without changing the PDF. */
+.figure-full-size-link {
+  color: inherit;
+  display: block;
+  max-width: 100%;
+  text-align: center;
+}
+
+.figure-full-size-link img {
+  cursor: zoom-in;
+  margin-bottom: 0.45rem;
+}
+
+.figure-full-size-label {
+  color: #1f6f8b;
+  display: inline-block;
+  font-family: 'Liberation Sans', sans-serif;
+  font-size: 0.875rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+  text-decoration: underline;
+  text-underline-offset: 0.14em;
+}
+
+.figure-full-size-link:focus-visible {
+  outline: 3px solid #1f6f8b;
+  outline-offset: 4px;
+}
+
+@media (min-width: 1000px) {
+  /* Wide figure links stay within the viewport but extend beyond the prose
+     column. Do not clip their labels at the narrower body boundary. */
+  .figure-full-size-link {
+    left: 50%;
+    max-width: none;
+    position: relative;
+    transform: translateX(-50%);
+    width: min(1080px, calc(100vw - 3rem));
+  }
+}
+
+.figure-caption {
+  font-style: italic;
+  color: #4b5563;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.figure-long-description,
+.figure-exact-values {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+</style>
+<script data-template-source-font-loader src="assets/source-web-fonts.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<main id="main-content" tabindex="-1">
+<h1 data-number="12" id="sec:interconnections"><span class="header-section-number">12</span> Interconnections: How Insects Move Between Legal Roles</h1>
+<p>The 8 roles are not silos. They share recurring legal machinery, encoded as the 5 themes previewed in the interconnections network figure at the start of this reference and unpacked theme by theme below. The role-coverage matrix makes the field’s structure visible at a glance: some roles are case-driven, some statute-driven, and some — the defendant and the weapon — almost entirely history-driven.</p>
+<figure id="fig:role_coverage">
+<a class="figure-full-size-link" href="../figures/role_coverage.png" target="_blank" rel="noopener" aria-label="Open full-size Figure 10, Heatmap of how much evidence each role carries across the four registry kinds"><img src="../figures/role_coverage.png" style="width:80.0%" alt="Figure 10: Heatmap of how much evidence each role carries across the four registry kinds (cases, statutes, species, milestones), making the field’s case-driven, statute-driven, and history-driven corners visible at a glance. Read as: a role can be legally central even when its evidence is historical or statutory rather than case-law dense. Why it matters: the figure prevents case-counts from standing in for the whole legal architecture. Provenance: src.metrics.role_coverage_matrix(). Caveat: cell values are registry counts, not weights of legal importance." /><span class="figure-full-size-label" aria-hidden="true">Open full-size figure</span></a>
+<figcaption>Figure 10: Heatmap of how much evidence each role carries across the four registry kinds (cases, statutes, species, milestones), making the field’s case-driven, statute-driven, and history-driven corners visible at a glance. Read as: a role can be legally central even when its evidence is historical or statutory rather than case-law dense. Why it matters: the figure prevents case-counts from standing in for the whole legal architecture. Provenance: <code>src.metrics.role_coverage_matrix()</code>. Caveat: cell values are registry counts, not weights of legal importance.</figcaption>
+</figure>
+<p>The themes, and the roles each links, are catalogued below.</p>
+<div class="table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table data-responsive-table="true">
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr>
+<th>Theme</th>
+<th>Roles linked</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>The definitional problem</td>
+<td>Witness / evidence, Regulated threat, Protected subject, Property, Invention / product, Defendant, Moral patient, Weapon</td>
+<td>Entomological law is, at root, a series of fights over what category a bug belongs to: is a bumblebee a ‘fish’, a screwworm a ‘plant pest’, a fly ‘wildlife’, an insect ‘made by man’, a cricket ‘sentient’?</td>
+</tr>
+<tr>
+<td>Expert testimony binds forensic and regulatory law</td>
+<td>Witness / evidence, Regulated threat</td>
+<td>Proving invasive-pest causation requires the same entomological expertise as proving time of death — a tree-infestation suit failed for lack of an insect expert.</td>
+</tr>
+<tr>
+<td>Biotechnology is the pivot point</td>
+<td>Invention / product, Protected subject, Weapon, Moral patient</td>
+<td>GM and gene-drive insects are simultaneously regulated products, conservation tools or threats, potential weapons, and moral patients in farmed-welfare debates.</td>
+</tr>
+<tr>
+<td>Property and conservation are mirror images</td>
+<td>Property, Protected subject</td>
+<td>Roman and common-law bee possession rules sit opposite modern bumblebee protection under the same ferae naturae doctrine.</td>
+</tr>
+<tr>
+<td>The ancient and the cutting-edge rhyme</td>
+<td>Defendant, Protected subject, Moral patient</td>
+<td>Roman bee pursuit, Irish bee trespass, and the 1587 weevil preserve foreshadow modern fights over habitat, rights, and legally actionable insect status.</td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>The definitional problem</strong> runs through everything: is a bumblebee a “fish” (sec. <a href="manuscript__04_protected~4cc836d68e601c961d4b7f205ba0e3412f742c8cefb68d95f0522e840325f554.html#sec:protected">6</a>), a screwworm a “plant pest” (sec. <a href="manuscript__03_threat~b3254b583b8952cf6d707721ad93b1b3c50ac69327fdb5b740b735c118a7fcb9.html#sec:threat">5</a>), a fly “wildlife” (sec. <a href="manuscript__04_protected~4cc836d68e601c961d4b7f205ba0e3412f742c8cefb68d95f0522e840325f554.html#sec:protected">6</a>), an insect “made by man” and patentable (sec. <a href="manuscript__06_invention~7d11cae5ddddb98f80082a5aa71df1cd22a07705d048dfae50b5ab21317bd351.html#sec:invention">8</a>), or “sentient” (sec. <a href="manuscript__08_welfare~7cd3e3876663a8de922f16e58eda0339d445e23b1365eb7b3a77a4045100bdf9.html#sec:welfare">10</a>)? Entomological law is, at root, a series of fights over what category a bug belongs to.</li>
+<li><strong>Expert testimony binds forensic and regulatory law</strong>: proving invasive-pest causation requires the same entomological expertise as proving time of death (sec. <a href="manuscript__02_witness~3e037003b484dd3abb0921ac12de33976adbe6751c05f9d2f957e954d78ba539.html#sec:witness">4</a>, sec. <a href="manuscript__03_threat~b3254b583b8952cf6d707721ad93b1b3c50ac69327fdb5b740b735c118a7fcb9.html#sec:threat">5</a>).</li>
+<li><strong>Biotechnology is the pivot point</strong>: engineered and gene-drive insects are simultaneously regulated products, conservation tools or threats, potential weapons, and moral patients (sec. <a href="manuscript__06_invention~7d11cae5ddddb98f80082a5aa71df1cd22a07705d048dfae50b5ab21317bd351.html#sec:invention">8</a>, sec. <a href="manuscript__04_protected~4cc836d68e601c961d4b7f205ba0e3412f742c8cefb68d95f0522e840325f554.html#sec:protected">6</a>, sec. <a href="manuscript__09_weapon~a574013e507aebfc7dfc1d805fe88e666572de75532b9e2c63161e12de21ff64.html#sec:weapon">11</a>, sec. <a href="manuscript__08_welfare~7cd3e3876663a8de922f16e58eda0339d445e23b1365eb7b3a77a4045100bdf9.html#sec:welfare">10</a>).</li>
+<li><strong>Property and conservation are mirror images</strong>: the honeybee one can own (sec. <a href="manuscript__05_property~b359b83695e6e45adbab1798a83ebf3754d7ba18bd100c6179818391bc9cbcb7.html#sec:property">7</a>) and the bumblebee the state protects (sec. <a href="manuscript__04_protected~4cc836d68e601c961d4b7f205ba0e3412f742c8cefb68d95f0522e840325f554.html#sec:protected">6</a>) sit on opposite ends of the same <em>ferae naturae</em> doctrine, a line running from Hittite, rabbinic, Salic, Lombard, Rus’, Muscovite, and Irish bee clauses through Justinian, Fleta, and Blackstone to modern listing law <span class="citation" data-cites="hittite_laws_bees mishnah_bava_batra5_3_beehive lex_salica_bees edictum_rothari_bees ruskaia_pravda_bees sobornoe_ulozhenie1649_bees bechbretha_bee_judgments justinian533 fleta1290_bees blackstone1766_bees">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-hittite_laws_bees" role="doc-biblioref">Hittite Kingdom 1650 BC</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-mishnah_bava_batra5_3_beehive" role="doc-biblioref">Mishnah 200 ADb</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-lex_salica_bees" role="doc-biblioref">Salian Franks 507 AD</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-edictum_rothari_bees" role="doc-biblioref">Lombard Kingdom 643 AD</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-ruskaia_pravda_bees" role="doc-biblioref">Kievan Rus’ Princely Law 1050</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-sobornoe_ulozhenie1649_bees" role="doc-biblioref">Tsardom of Russia 1649</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-bechbretha_bee_judgments" role="doc-biblioref">Early Irish Law 700 AD</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-justinian533" role="doc-biblioref">Justinian 533 ADb</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-fleta1290_bees" role="doc-biblioref">Fleta 1290</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-blackstone1766_bees" role="doc-biblioref">Blackstone 1766</a>)</span>.</li>
+<li><strong>The ancient and the cutting-edge rhyme</strong>: Hittite hive theft, rabbinic bee nuisance, Roman bee pursuit, Irish bee trespass, Quintilian’s poisoned-flower bee claim, Chasseneuz’s insect-process consilium, and the St-Julien weevil proceedings all foreshadow modern fights over habitat, rights, and legally actionable insect status (sec. <a href="manuscript__07_defendant~21d8aa6550f8f4df7df89a09a04b93e2e5b4b8f55fbabab390672f20263347b1.html#sec:defendant">9</a>, sec. <a href="manuscript__04_protected~4cc836d68e601c961d4b7f205ba0e3412f742c8cefb68d95f0522e840325f554.html#sec:protected">6</a>, sec. <a href="manuscript__08_welfare~7cd3e3876663a8de922f16e58eda0339d445e23b1365eb7b3a77a4045100bdf9.html#sec:welfare">10</a>) <span class="citation" data-cites="hittite_laws_bees mishnah_bava_batra2_10_bees justinian_digest41 bechbretha_bee_judgments bechbretha1983 quintilian_decl13_bees chasseneuz1581_consilia bailly1668_monitoires_insectes menabrea1846_animal_judgments evans1884_bugs_beasts">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-hittite_laws_bees" role="doc-biblioref">Hittite Kingdom 1650 BC</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-mishnah_bava_batra2_10_bees" role="doc-biblioref">Mishnah 200 ADa</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-justinian_digest41" role="doc-biblioref">Justinian 533 ADa</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-bechbretha_bee_judgments" role="doc-biblioref">Early Irish Law 700 AD</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-bechbretha1983" role="doc-biblioref">Charles-Edwards and Kelly 1983</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-quintilian_decl13_bees" role="doc-biblioref">Quintilian 100 AD</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-chasseneuz1581_consilia" role="doc-biblioref">Chasseneuz 1581</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-bailly1668_monitoires_insectes" role="doc-biblioref">Bailly 1668</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-menabrea1846_animal_judgments" role="doc-biblioref">Ménabréa 1846</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-evans1884_bugs_beasts" role="doc-biblioref">Evans 1884</a>)</span>.</li>
+</ul>
+<p>The connective tissue is not metaphorical. It is a recurring translation from biological fact to legal status. A larva becomes a clock; a mosquito becomes either public-health infrastructure or a releaseable regulated article; a fly becomes wildlife; a cricket becomes food, feed, and possibly a welfare subject. That is why the same evidentiary problem appears in unrelated doctrinal settings: law needs science to produce action-ready, reviewable claims without pretending uncertainty has disappeared <span class="citation" data-cites="jasanoff2015serviceable">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-jasanoff2015serviceable" role="doc-biblioref">Jasanoff 2015</a>)</span>. The Delhi Sands flower-loving fly made that problem constitutional, the EU Union list makes it administrative, the gene-drive debate makes it anticipatory, and the farmed-insect welfare debate makes it industrial <span class="citation" data-cites="nagle1998delhi ec_ias2026 oye2014gene_drives barrett2023farmed_insect_welfare">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-nagle1998delhi" role="doc-biblioref">Nagle 1998</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-ec_ias2026" role="doc-biblioref">European Commission 2026b</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-oye2014gene_drives" role="doc-biblioref">Oye et al. 2014</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-barrett2023farmed_insect_welfare" role="doc-biblioref">Barrett and Fischer 2023</a>)</span>.</p>
+<p>The deeper arc is status migration. Wild animals begin as unowned things, become qualified property when captured, become protected subjects when scarcity matters, become products when engineered or eaten, and become rights candidates when sentience or ecological standing enters the frame. The pre-modern sources show that this migration is not new: bees were already stolen swarms, hive contents, neighbor-law hazards, marked-tree resources, tithable yields, trespassers, distrainable objects, and objects of neighborly remedy before modern conservation and biotech vocabularies existed, while colonial silk and wax instruments show insect-derived commodities becoming public economic policy before modern biotechnology law had a name <span class="citation" data-cites="hittite_laws_bees mishnah_bava_batra5_3_beehive mishnah_bava_batra2_10_bees lex_salica_bees edictum_rothari_bees ruskaia_pravda_bees sobornoe_ulozhenie1649_bees bechbretha_bee_judgments selden1618_tithes_bees elderfield1650_tythes_bees virginia_assembly1619_mulberry carolina_charter1663_silks_wax">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-hittite_laws_bees" role="doc-biblioref">Hittite Kingdom 1650 BC</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-mishnah_bava_batra5_3_beehive" role="doc-biblioref">Mishnah 200 ADb</a>, <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-mishnah_bava_batra2_10_bees" role="doc-biblioref">200 ADa</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-lex_salica_bees" role="doc-biblioref">Salian Franks 507 AD</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-edictum_rothari_bees" role="doc-biblioref">Lombard Kingdom 643 AD</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-ruskaia_pravda_bees" role="doc-biblioref">Kievan Rus’ Princely Law 1050</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-sobornoe_ulozhenie1649_bees" role="doc-biblioref">Tsardom of Russia 1649</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-bechbretha_bee_judgments" role="doc-biblioref">Early Irish Law 700 AD</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-selden1618_tithes_bees" role="doc-biblioref">Selden 1618</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-elderfield1650_tythes_bees" role="doc-biblioref">Elderfield 1650</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-virginia_assembly1619_mulberry" role="doc-biblioref">Virginia General Assembly 1619</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-carolina_charter1663_silks_wax" role="doc-biblioref">Charles II 1663</a>)</span>. The animal-trial sources add a separate lesson: legal procedure can organize a conflict around insects even when doctrine refuses to treat insects as morally accountable persons <span class="citation" data-cites="chasseneuz1581_consilia bailly1668_monitoires_insectes menabrea1846_animal_judgments evans1884_bugs_beasts">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-chasseneuz1581_consilia" role="doc-biblioref">Chasseneuz 1581</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-bailly1668_monitoires_insectes" role="doc-biblioref">Bailly 1668</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-menabrea1846_animal_judgments" role="doc-biblioref">Ménabréa 1846</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-evans1884_bugs_beasts" role="doc-biblioref">Evans 1884</a>)</span>. Legal scholarship on living property and standing for natural objects helps explain why insects are such good stress tests: they sit at the edge of every familiar boundary while remaining biologically central to ecosystems, agriculture, evidence, and public health <span class="citation" data-cites="favre2010living_property stone1972trees cardoso2020scientists_warning fao2013edible_insects">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-favre2010living_property" role="doc-biblioref">Favre 2010</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-stone1972trees" role="doc-biblioref">Stone 1972</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-cardoso2020scientists_warning" role="doc-biblioref"><span class="nocase">Cardoso et al.</span> 2020</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-fao2013edible_insects" role="doc-biblioref">Huis et al. 2013</a>)</span>.</p>
+<p>The hard cases also show why entomological law cannot be reduced to “nature law” or “animal law.” A quarantine officer, a forensic expert, a conservation biologist, a food regulator, and a welfare theorist are often looking at the same biological fact but asking different institutional questions: admissibility, movement risk, extinction risk, market authorization, or moral considerability. Scholarship on invasive-species risk analysis, insect conservation, comparative food-and-feed regulation, and invertebrate ethics supplies the missing bridge: each field has built a translation apparatus for moving from uncertain insect science to a legal decision <span class="citation" data-cites="lodge2016bioeconomics_invasive_species lugo2006insect_conservation_esa lahteenmaki2021insectfoodfeed mikhalevich2020minds">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-lodge2016bioeconomics_invasive_species" role="doc-biblioref"><span class="nocase">Lodge et al.</span> 2016</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-lugo2006insect_conservation_esa" role="doc-biblioref">Lugo 2006</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-lahteenmaki2021insectfoodfeed" role="doc-biblioref">Lähteenmäki-Uutela et al. 2021</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-mikhalevich2020minds" role="doc-biblioref">Mikhalevich and Powell 2020</a>)</span>. The pre-2000 layer now does analytic work across that bridge rather than serving as background color: Rus’ and Muscovite bee clauses show property law distinguishing colony, marked tree, and hive; the Russian Senate’s locust decree shows a swarm converted into provincial administrative work; Pallas shows Russian and Siberian insects becoming taxonomic objects; the Russian Entomological Society shows expert authority becoming chartered infrastructure; Keppen shows harmful insects being organized as a Department-of-Agriculture problem; Danilevsky’s phylloxera report turns eradication, customs control, host-plant destruction, and quarantine into a legal-political choice; Uvarov turns locust movement into a population-state and border-control problem; Markushkin shows beekeeping as Soviet legal advice; Pavlovsky turns arthropod vectors into landscape-governance units; Catts and Goff show witness science professionalizing before <em>Daubert</em>; the Plant Health Act shows pest-police powers being consolidated before contemporary biosecurity; FDA wheat-filth guidance and DeFoliart show edible insects divided between contaminant and resource; and Eisemann gives welfare law its pre-statute biological question <span class="citation" data-cites="ruskaia_pravda_bees sobornoe_ulozhenie1649_bees russian_senate1749_locust_belgorod pallas1781_icones_insectorum russian_entomological_society1864_charter keppen1881_harmful_insects danilevsky1882_phylloxera uvarov1921_locusta_phase snk_locust_afghanistan1934 markushkin1927_beekeeper_legal_handbook pavlovsky1939_natural_focality pavlovsky1946_vector_nidality catts_goff1992_forensic_entomology uk_plant_health1967 fda_cpg_wheat_filth1988 defoliart1999_insects_as_food eisemann1984_insect_pain">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-ruskaia_pravda_bees" role="doc-biblioref">Kievan Rus’ Princely Law 1050</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-sobornoe_ulozhenie1649_bees" role="doc-biblioref">Tsardom of Russia 1649</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-russian_senate1749_locust_belgorod" role="doc-biblioref">Governing Senate of the Russian Empire 1749</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-pallas1781_icones_insectorum" role="doc-biblioref">Pallas 1781</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-russian_entomological_society1864_charter" role="doc-biblioref">Russian Entomological Society 1864</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-keppen1881_harmful_insects" role="doc-biblioref">Keppen 1881</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-danilevsky1882_phylloxera" role="doc-biblioref">Danilevsky 1882</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-uvarov1921_locusta_phase" role="doc-biblioref">Uvarov 1921</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-snk_locust_afghanistan1934" role="doc-biblioref">Council of People’s Commissars of the USSR 1934</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-markushkin1927_beekeeper_legal_handbook" role="doc-biblioref">Markushkin 1927</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-pavlovsky1939_natural_focality" role="doc-biblioref">Pavlovsky 1939</a>, <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-pavlovsky1946_vector_nidality" role="doc-biblioref">1946</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-catts_goff1992_forensic_entomology" role="doc-biblioref">Catts and Goff 1992</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-uk_plant_health1967" role="doc-biblioref">United Kingdom Parliament 1967</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-fda_cpg_wheat_filth1988" role="doc-biblioref">U.S. Food and Drug Administration 1988</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-defoliart1999_insects_as_food" role="doc-biblioref">DeFoliart 1999</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-eisemann1984_insect_pain" role="doc-biblioref">Eisemann et al. 1984</a>)</span>.</p>
+<p>The newest sources sharpen that bridge. The Global Biodiversity Framework turns insect recovery into an indicator problem, because global targets cannot protect insects if monitoring systems do not detect insect-specific decline or recovery <span class="citation" data-cites="cbd_gbf2022 bladon2026gbf_insect_conservation">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-cbd_gbf2022" role="doc-biblioref">Convention on Biological Diversity 2022</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-bladon2026gbf_insect_conservation" role="doc-biblioref"><span class="nocase">Bladon et al.</span> 2026</a>)</span>. Utah’s alternative-protein labeling statute shows the same classification work in market form: a cricket or mealworm ingredient must be named differently from conventional meat before consumer-protection law can act on it <span class="citation" data-cites="utah_hb138_2025">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-utah_hb138_2025" role="doc-biblioref">Utah Legislature 2025</a>)</span>. In both settings, the legal question is not whether an insect exists; it is which institutional vocabulary makes the insect actionable.</p>
+<p>The registry itself makes that classification work explicit. Each row asks what role the insect is playing, which institution is authorized to notice it, and what legal consequence follows from that notice. That mirrors scholarship on classification infrastructure and science/society co-production: the categories do not merely describe insects after law has acted; they help determine which facts can become legal facts in the first place <span class="citation" data-cites="bowker1999sorting jasanoff2004states_of_knowledge">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-bowker1999sorting" role="doc-biblioref">Bowker and Star 1999</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-jasanoff2004states_of_knowledge" role="doc-biblioref">Jasanoff 2004</a>)</span>. The insect becomes legally real when the right boundary is drawn around the right expertise, whether that boundary is a Daubert hearing, a quarantine perimeter, a listing rule, a patent claim, or a welfare threshold <span class="citation" data-cites="gieryn1983boundary_work">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-gieryn1983boundary_work" role="doc-biblioref">Gieryn 1983</a>)</span>.</p>
+</main>
+</body>
+</html>

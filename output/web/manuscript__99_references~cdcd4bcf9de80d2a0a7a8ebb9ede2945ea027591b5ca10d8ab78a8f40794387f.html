@@ -1,0 +1,1362 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.15" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <meta name="author" content="Daniel Ari Friedman" />
+  <meta name="description" content="A Field Map of Insects as Evidence, Threat, Property, Product, Patient, and Weapon" />
+  <title>Entomological Law</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      color: light-dark(#1a1a1a, #fdfdfd);
+      background-color: #fdfdfd;
+      background-color: light-dark(#fdfdfd, #1a1a1a);
+      color-scheme: light dark;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a, a:visited {
+      color: inherit;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid;
+      border-color: #e6e6e6;
+      border-color: light-dark(#e6e6e6, #4c4c4c);
+      color: #606060;
+      color: light-dark(#606060, #b6b6b6);
+    }
+    code {
+      white-space: pre-wrap;
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid currentColor;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid currentColor;
+      border-bottom: 1px solid currentColor;
+    }
+    th {
+      border-top: 1px solid currentColor;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    @media print {
+      html {
+        color-scheme: light only;
+      }
+      html, body, pre, code {
+        background-color: transparent;
+      }
+      body, a, a:visited, blockquote {
+        color: black;
+      }
+      pre, code {
+        padding: 0;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    span.smallcaps{font-variant: small-caps;}
+    em, em em em, em em em em em {
+      font-style: italic;
+    }
+    em em, em em em em {
+      font-style: normal;
+    }
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    /* CSS for citations */
+    div.csl-bib-body { }
+    div.csl-entry {
+      clear: both;
+    }
+    .hanging-indent div.csl-entry {
+      margin-left:2em;
+      text-indent:-2em;
+    }
+    div.csl-left-margin {
+      min-width:2em;
+      float:left;
+    }
+    div.csl-right-inline {
+      margin-left:2em;
+      padding-left:1em;
+    }
+    div.csl-indent {
+      margin-left: 2em;
+    }  </style>
+  <script data-template-mathjax-config>
+window.MathJax = window.MathJax || {};
+window.MathJax.chtml = Object.assign({}, window.MathJax.chtml, {
+  fontURL: "https://cdn.jsdelivr.net/npm/@mathjax/mathjax-newcm-font@4.0.0/chtml/woff2",
+  dynamicPrefix: "https://cdn.jsdelivr.net/npm/@mathjax/mathjax-newcm-font@4.0.0/chtml/dynamic"
+});
+var templateMathOutput = window.MathJax.output || {};
+window.MathJax.output = Object.assign({}, templateMathOutput, {
+  displayOverflow: "scroll",
+  linebreaks: Object.assign({}, templateMathOutput.linebreaks, {
+    inline: false,
+    width: "100%",
+    lineleading: 0.5
+  })
+});
+var templateMathOptions = window.MathJax.options || {};
+window.MathJax.options = Object.assign({}, templateMathOptions, {
+  renderActions: Object.assign({}, templateMathOptions.renderActions, {
+    // Use the documented find action/MathItem extension point. MathJax 4.0.0's
+    // default finder spreads every DOM text run into push() arguments, exceeding
+    // the browser argument stack on large books even with very little math.
+    find: [10, function (doc) {
+      if (doc.processed.isSet("findMath")) return;
+      var adaptor = doc.adaptor;
+      adaptor.document = doc.document;
+      var containers = adaptor.getElements(
+        doc.options.elements || [adaptor.body(doc.document)], doc.document
+      );
+      // Retain the pinned HTMLDocument.findPosition source offsets/order
+      // (MathJax-src 4.0.0, ts/handlers/html/HTMLDocument.ts, Apache-2.0).
+      function position(nodes, item, location, delim) {
+        var parts = nodes[item.n];
+        var index = location.n;
+        var order = item.n;
+        var increment = 1 / (parts.length || 1);
+        for (var part of parts) {
+          if (index <= part[1] && adaptor.kind(part[0]) === "#text") {
+            return {i: order, node: part[0], n: Math.max(index, 0), delim: delim};
+          }
+          index -= part[1];
+          order += increment;
+        }
+        return {node: null, n: 0, delim: delim};
+      }
+      for (var jax of doc.inputJax) {
+        var list = new doc.options.MathList();
+        if (jax.processStrings) {
+          var strings = [];
+          var nodes = [];
+          for (var container of containers) {
+            var found = doc.domStrings.find(container);
+            // Append individually: neither DOM size nor expression count becomes
+            // a function argument count. Keep the scanner's complete run mapping.
+            for (var string of found[0]) strings.push(string);
+            for (var nodeList of found[1]) nodes.push(nodeList);
+          }
+          for (var item of jax.findMath(strings)) {
+            list.push(new doc.options.MathItem(
+              item.math, jax, item.display,
+              position(nodes, item, item.start, item.open),
+              position(nodes, item, item.end, item.close)
+            ));
+          }
+        } else {
+          for (var container of containers) {
+            for (var item of jax.findMath(container)) {
+              list.push(new doc.options.MathItem(
+                item.math, jax, item.display, item.start, item.end
+              ));
+            }
+          }
+        }
+        doc.math.merge(list);
+      }
+      doc.processed.set("findMath");
+    }, "", false]
+  })
+});
+window.normalizeTemplateMathJaxAria = function () {
+  document.querySelectorAll("mjx-speech[aria-roledescription]").forEach(function (node) {
+    var roleDescription = node.getAttribute("aria-roledescription") || "";
+    if (/[-]/.test(roleDescription)) {
+      node.setAttribute("aria-roledescription", "mathematical expression");
+    }
+  });
+};
+window.MathJax.startup = Object.assign({}, window.MathJax.startup, {
+  ready: function () {
+    var measuredWidth = document.documentElement.clientWidth;
+    var reflowQueued = false;
+    window.MathJax.startup.defaultReady();
+    window.templateMathJaxReflowPromise = window.MathJax.startup.promise.then(
+      window.normalizeTemplateMathJaxAria
+    );
+    function reflowDisplayMath() {
+      if (reflowQueued || document.documentElement.clientWidth === measuredWidth) return;
+      reflowQueued = true;
+      window.templateMathJaxReflowPromise = window.templateMathJaxReflowPromise
+        .catch(function () { /* A later resize may retry a failed render. */ })
+        .then(async function () {
+          var width = document.documentElement.clientWidth;
+          try {
+            // MathJax 4 MathItem.STATE.METRICS = 110. Restart from metrics
+            // after a viewport change rather than retaining old container widths.
+            await window.MathJax.startup.document.rerenderPromise(110);
+            window.normalizeTemplateMathJaxAria();
+            window.templateMathJaxReflowError = null;
+          } catch (error) {
+            window.templateMathJaxReflowError = String(error);
+            console.error("MathJax viewport reflow failed", error);
+            throw error;
+          } finally {
+            measuredWidth = width;
+            reflowQueued = false;
+          }
+        })
+        .then(reflowDisplayMath);
+      // Keep failure observable to callers without an unhandled rejection.
+      window.templateMathJaxReflowPromise.catch(function () {});
+    }
+    window.addEventListener("resize", reflowDisplayMath);
+    // Also cover a resize that happened during the initial asynchronous render.
+    window.templateMathJaxReflowPromise.then(reflowDisplayMath);
+  }
+});
+</script>
+<script defer=""  type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@4.0.0/tex-chtml.js" integrity="sha384-2BWc4dVaHADUocwKrUrK9u3iDwHxVMKXWEcoRmUkXYSFKhAsgVAYClu9ydNuo5Oz" crossorigin="anonymous"></script>
+
+<link data-template-favicon rel="icon" href="favicon.ico">
+
+<style>
+:root {
+  --brand-1: #5b6ee0;
+  --web-bg: #f8f8f8;
+  --web-surface: #ffffff;
+  --web-text: #2c3e50;
+  --web-border: #bdc3c7;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --brand-1: #7e8ce8;
+    --web-bg: #0f1420;
+    --web-surface: #161c2b;
+    --web-text: #e6eaf2;
+    --web-border: #2a3447;
+  }
+}
+.theorem-box {
+  border-left: 4px solid var(--brand-1);
+  background: var(--web-surface);
+  padding: 0.6em 1em;
+  margin: 1.1em 0;
+  border-radius: 0 4px 4px 0;
+}
+.theorem-box.definition { border-left-style: dashed; }
+.theorem-box > p:first-child { margin-top: 0; }
+.theorem-box > p:last-child { margin-bottom: 0; }
+.figure-long-description {
+  border: 1px solid var(--web-border);
+  border-radius: 4px;
+  margin-block: 0.75rem;
+  padding: 0.5rem 0.75rem;
+}
+.figure-long-description > summary { cursor: pointer; font-weight: 700; }
+.figure-long-description > p { max-width: 80ch; overflow-wrap: anywhere; }
+.figure-exact-values { max-width: 80ch; overflow-wrap: anywhere; }
+code { overflow-wrap: anywhere; word-break: break-word; }
+pre {
+  max-width: 100%;
+  overflow: visible;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+pre code { overflow-wrap: inherit; white-space: inherit; word-break: inherit; }
+div.sourceCode { max-width: 100%; overflow: visible; }
+pre.sourceCode { background: #2c3e50; color: #ecf0f1; }
+pre.sourceCode code,
+pre.sourceCode code span { color: inherit; font-style: inherit; font-weight: inherit; }
+blockquote { color: inherit; }
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span {
+  display: block;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+.math.inline {
+  display: inline-block;
+  max-width: 100%;
+  margin: 0;
+  overflow-x: auto;
+  vertical-align: middle;
+}
+mjx-container[display="true"] { max-width: 100%; overflow-x: auto; }
+.table-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scrollbar-gutter: stable;
+}
+.table-scroll:focus-visible {
+  outline: 3px solid var(--brand-1);
+  outline-offset: 3px;
+}
+.table-scroll > table { margin-block: 0; display: table; min-width: 0; width: 100%; }
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  max-width: 100%;
+}
+
+body {
+  font-family: 'Liberation Serif', 'Times New Roman', serif;
+  line-height: 1.6;
+  width: min(100%, 800px);
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #f8f8f8;
+  color: #1a1a1a;
+  overflow-wrap: break-word;
+}
+
+main,
+nav,
+section,
+article,
+figure,
+figcaption {
+  min-width: 0;
+}
+
+.skip-link {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  padding: 0.65rem 0.9rem;
+  transform: translateY(-120%);
+  background-color: #1a1a1a;
+  color: #ffffff;
+  font-family: sans-serif;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.skip-link:visited {
+  color: #ffffff;
+}
+
+.skip-link:focus,
+.skip-link:focus-visible {
+  transform: translateY(0);
+}
+
+@media (max-width: 600px) {
+  body {
+    width: 100%;
+    max-width: 100%;
+    padding: 16px;
+  }
+
+  figure img {
+    width: 100% !important;
+  }
+
+  .table-scroll > table {
+    table-layout: fixed;
+    width: 100%;
+  }
+
+  th, td {
+    padding: 4px 5px;
+    font-size: max(12px, 0.85em);
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  th code {
+    white-space: normal;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+}
+
+@media (max-width: 800px) {
+  body {
+    width: 100%;
+    max-width: 100vw;
+    margin: 0 auto;
+  }
+}
+
+@media screen and (max-width: 800px) {
+  /* Keep resized figures proportional when the reading column constrains their width. */
+  figure img:not(table img) {
+    height: auto !important;
+  }
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: #2c3e50;
+  border-bottom: 2px solid #3498db;
+  padding-bottom: 5px;
+  overflow-wrap: anywhere;
+}
+
+code {
+  /* Nested code inherits Pandoc's reduced mobile and table text sizes. */
+  font-size: max(12px, 0.85em);
+  background-color: #ecf0f1;
+  padding: 2px 4px;
+  border-radius: 3px;
+  font-family: 'Liberation Mono', 'Courier New', monospace;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+small, sub, sup {
+  font-size: max(12px, 0.75em);
+}
+
+pre {
+  background-color: #2c3e50;
+  color: #ecf0f1;
+  padding: 15px;
+  border-radius: 5px;
+  max-width: 100%;
+  overflow: visible;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+pre code {
+  background-color: transparent;
+  padding: 0;
+  border-radius: 0;
+  overflow-wrap: inherit;
+  white-space: inherit;
+  word-break: inherit;
+}
+
+div.sourceCode {
+  max-width: 100%;
+  overflow: visible;
+}
+
+pre.sourceCode {
+  background: #2c3e50;
+  color: #ecf0f1;
+}
+
+pre.sourceCode code,
+pre.sourceCode code span {
+  color: inherit;
+  font-style: inherit;
+  font-weight: inherit;
+}
+
+blockquote {
+  color: inherit;
+}
+
+pre > code.sourceCode {
+  white-space: pre-wrap;
+}
+
+pre > code.sourceCode > span {
+  display: block;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+table {
+  border-collapse: separate;
+  border-spacing: 0;
+  table-layout: fixed;
+  min-width: 0;
+  max-width: none;
+  width: 100%;
+  margin: 20px 0;
+}
+
+.table-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scrollbar-gutter: stable;
+}
+
+.table-scroll:focus-visible {
+  outline: 3px solid #1f6f8b;
+  outline-offset: 3px;
+}
+
+.table-scroll > table {
+  margin-block: 0;
+  display: table;
+  min-width: 0;
+  width: 100%;
+}
+
+figure {
+  max-width: 100%;
+  margin: 1.5rem 0;
+}
+
+th, td {
+  min-width: 0;
+  max-width: none;
+  border: 0;
+  box-shadow: inset 0 0 0 1px #bdc3c7;
+  overflow-wrap: anywhere;
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background-color: #1f6f8b;
+  color: white;
+}
+
+/* Preserve a complete inline-code header within the table's scroll region. */
+th code {
+  color: inherit;
+  background-color: transparent;
+  white-space: nowrap;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border: 0;
+  outline: 1px solid #bdc3c7;
+  margin: 20px 0;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+a {
+  color: #b91c1c;
+  text-decoration: underline;
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.14em;
+  overflow-wrap: anywhere;
+}
+
+a:visited {
+  color: #8f1d1d;
+}
+
+a:hover {
+  text-decoration-thickness: 0.14em;
+}
+
+a:focus-visible {
+  outline: 3px solid #1f6f8b;
+  outline-offset: 3px;
+}
+
+.toc {
+  background-color: #ecf0f1;
+  padding: 20px;
+  border-radius: 5px;
+  margin-bottom: 30px;
+}
+
+.toc a,
+#TOC a {
+  color: #b91c1c;
+  display: inline-block;
+  min-height: 28px;
+  line-height: 1.5;
+  padding-block: 2px;
+}
+
+.toc li,
+#TOC li {
+  margin-block: 1px;
+}
+
+.math {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 1.1em;
+}
+
+.math.inline {
+  display: inline-block;
+  max-width: 100%;
+  margin: 0;
+  overflow-x: auto;
+  vertical-align: middle;
+}
+
+mjx-container[display="true"] {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  padding-bottom: 0.25rem;
+}
+
+.figure {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.figure img {
+  max-width: 100%;
+  height: auto;
+  outline: 2px solid #3498db;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* A reading column keeps prose comfortable, but dense scientific figures need
+   a larger inspection surface.  The rendered image remains responsive and the
+   explicit link opens its source-resolution asset without changing the PDF. */
+.figure-full-size-link {
+  color: inherit;
+  display: block;
+  max-width: 100%;
+  text-align: center;
+}
+
+.figure-full-size-link img {
+  cursor: zoom-in;
+  margin-bottom: 0.45rem;
+}
+
+.figure-full-size-label {
+  color: #1f6f8b;
+  display: inline-block;
+  font-family: 'Liberation Sans', sans-serif;
+  font-size: 0.875rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+  text-decoration: underline;
+  text-underline-offset: 0.14em;
+}
+
+.figure-full-size-link:focus-visible {
+  outline: 3px solid #1f6f8b;
+  outline-offset: 4px;
+}
+
+@media (min-width: 1000px) {
+  /* Wide figure links stay within the viewport but extend beyond the prose
+     column. Do not clip their labels at the narrower body boundary. */
+  .figure-full-size-link {
+    left: 50%;
+    max-width: none;
+    position: relative;
+    transform: translateX(-50%);
+    width: min(1080px, calc(100vw - 3rem));
+  }
+}
+
+.figure-caption {
+  font-style: italic;
+  color: #4b5563;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.figure-long-description,
+.figure-exact-values {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+</style>
+<script data-template-source-font-loader src="assets/source-web-fonts.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<main id="main-content" tabindex="-1">
+<h1 data-number="15" id="sec:references"><span class="header-section-number">15</span> References: Sources Cited in the Field Map</h1>
+<div id="refs" class="references csl-bib-body hanging-indent" role="list">
+<div id="ref-amendt2007bestpractice" class="csl-entry" role="listitem">
+Amendt, Jens, Carlo P. Campobasso, Emmanuel Gaudry, Christian Reiter, Helene N. LeBlanc, and Martin J. R. Hall. 2007. <span>“Best Practice in Forensic Entomology–Standards and Guidelines.”</span> <em>International Journal of Legal Medicine</em> 121 (2): 90–104. <a href="https://doi.org/10.1007/s00414-006-0086-x">https://doi.org/10.1007/s00414-006-0086-x</a>.
+</div>
+<div id="ref-methods_aapor_nonprobability" class="csl-entry" role="listitem">
+American Association for Public Opinion Research. 2013. <em>Report of the AAPOR Task Force on Non-Probability Sampling</em>. <a href="https://aapor.org/wp-content/uploads/2022/11/NPS_TF_Report_Final_7_revised_FNL_6_22_13.pdf">https://aapor.org/wp-content/uploads/2022/11/NPS_TF_Report_Final_7_revised_FNL_6_22_13.pdf</a>.
+</div>
+<div id="ref-abfe_cert" class="csl-entry" role="listitem">
+American Board of Forensic Entomology. 2024. <em>Certification</em>. <a href="https://forensicentomologist.org" class="uri">Https://forensicentomologist.org</a>.
+</div>
+<div id="ref-uk_asc_definitions2026" class="csl-entry" role="listitem">
+Animal Sentience Committee. 2026. <em>Welfare Implications of Legislative Differences in the Definition of Animals</em>. <a href="https://www.gov.uk/government/publications/animal-sentience-committee-impact-of-definitions-of-animals-in-law/animal-sentience-committee-welfare-implications-of-legislative-differences-in-the-definition-of-animals" class="uri">Https://www.gov.uk/government/publications/animal-sentience-committee-impact-of-definitions-of-animals-in-law/animal-sentience-committee-welfare-implications-of-legislative-differences-in-the-definition-of-animals</a>.
+</div>
+<div id="ref-artstein2008" class="csl-entry" role="listitem">
+Artstein, Ron, and Massimo Poesio. 2008. <span>“Inter-Coder Agreement for Computational Linguistics.”</span> <em>Computational Linguistics</em> 34 (4): 555–96. <a href="https://doi.org/10.1162/coli.07-034-R2">https://doi.org/10.1162/coli.07-034-R2</a>.
+</div>
+<div id="ref-asthovector" class="csl-entry" role="listitem">
+ASTHO. 2020. <em>State Legal Authorities for Mosquito Control</em>.
+</div>
+<div id="ref-talmud_bava_batra18a_bees" class="csl-entry" role="listitem">
+Babylonian Talmud. 500 AD. <em>Bava Batra 18a: Bees and Mustard</em>. <a href="https://www.sefaria.org/Bava_Batra.18a?lang=bi" class="uri">Https://www.sefaria.org/Bava_Batra.18a?lang=bi</a>.
+</div>
+<div id="ref-bailly1668_monitoires_insectes" class="csl-entry" role="listitem">
+Bailly, Gaspard. 1668. <em>Trait<span>é</span> Des Monitoires, Avec Un Plaidoyer Contre Les Insectes Par g. Bally</em>. <a href="https://bm-grenoble.fr/Default/doc/SYRACUSE/1129810/traite-des-monitoires-avec-un-plaidoyer-contre-les-insectes-par-g-bally" class="uri">Https://bm-grenoble.fr/Default/doc/SYRACUSE/1129810/traite-des-monitoires-avec-un-plaidoyer-contre-les-insectes-par-g-bally</a>.
+</div>
+<div id="ref-barrett2023farmed_insect_welfare" class="csl-entry" role="listitem">
+Barrett, Meghan, and Bob Fischer. 2023. <span>“Challenges in Farmed Insect Welfare: Beyond the Question of Sentience.”</span> <em>Animal Welfare</em> 32: e4. <a href="https://doi.org/10.1017/awf.2022.5">https://doi.org/10.1017/awf.2022.5</a>.
+</div>
+<div id="ref-beirne1994_evans" class="csl-entry" role="listitem">
+Beirne, Piers. 1994. <span>“The Law Is an Ass: Reading e. P. Evans’ the Medieval Prosecution and Capital Punishment of Animals.”</span> <em>Society &amp; Animals</em> 2 (1): 27–46.
+</div>
+<div id="ref-bergeret1855_infanticide" class="csl-entry" role="listitem">
+Bergeret, Louis François Étienne. 1855. <span>“Infanticide. Momification Naturelle Du Cadavre. D<span>é</span>couverte Du Cadavre d’un Enfant Nouveau-n<span>é</span> Dans Une Chemin<span>é</span>e o<span>ù</span> Il s’<span>é</span>tait Momifi<span>é</span>. D<span>é</span>termination de l’<span>é</span>poque de La Naissance Par La Pr<span>é</span>sence de Nymphes et de Larves d’insectes Dans Le Cadavre et Par l’<span>é</span>tude de Leurs m<span>é</span>tamorphoses.”</span> <em>Annales d’hygi<span>è</span>ne Publique et de m<span>é</span>decine l<span>é</span>gale</em>, 2nd series, no. 4: 442–52.
+</div>
+<div id="ref-lse_birch2021" class="csl-entry" role="listitem">
+<span class="nocase">Birch, Jonathan et al.</span> 2021. <em>Review of the Evidence of Sentience in Cephalopod Molluscs and Decapod Crustaceans</em>. <a href="https://www.lse.ac.uk/business/consulting/reports/review-of-the-evidence-of-sentiences-in-cephalopod-molluscs-and-decapod-crustaceans" class="uri">Https://www.lse.ac.uk/business/consulting/reports/review-of-the-evidence-of-sentiences-in-cephalopod-molluscs-and-decapod-crustaceans</a>; London School of Economics.
+</div>
+<div id="ref-blackstone1766_bees" class="csl-entry" role="listitem">
+Blackstone, William. 1766. <em>Commentaries on the Laws of England, Book II: Of the Rights of Things</em>. Clarendon Press.
+</div>
+<div id="ref-bladon2026gbf_insect_conservation" class="csl-entry" role="listitem">
+<span class="nocase">Bladon, Andrew J., Perpetra Akite, Shawan Chowdhury, et al.</span> 2026. <span>“Global Biodiversity Framework Targets Can Drive Action on Insect Declines, but Lack Robust Indicators to Prove Their Effectiveness.”</span> <em>Conservation Letters</em> 19 (2): e70025. <a href="https://doi.org/10.1111/con4.70025">https://doi.org/10.1111/con4.70025</a>.
+</div>
+<div id="ref-blake1790_marriage" class="csl-entry" role="listitem">
+Blake, William. 1790. <em>The Marriage of Heaven and Hell</em>. <a href="https://www.gutenberg.org/ebooks/45315" class="uri">Https://www.gutenberg.org/ebooks/45315</a>.
+</div>
+<div id="ref-exparteallen1987" class="csl-entry" role="listitem">
+Board of Patent Appeals. 1987. <em>Ex Parte Allen, 2 USPQ2d 1425</em>.
+</div>
+<div id="ref-bowker1999sorting" class="csl-entry" role="listitem">
+Bowker, Geoffrey C., and Susan Leigh Star. 1999. <em>Sorting Things out: Classification and Its Consequences</em>. <a href="https://doi.org/10.7551/mitpress/6352.001.0001" class="uri">Https://doi.org/10.7551/mitpress/6352.001.0001</a>; MIT Press. <a href="https://doi.org/10.7551/mitpress/6352.001.0001">https://doi.org/10.7551/mitpress/6352.001.0001</a>.
+</div>
+<div id="ref-bracton_bees_thorne" class="csl-entry" role="listitem">
+Bracton, Henry de. 1250. <em>De Legibus et Consuetudinibus Angliae: When Bees Are in Hives</em>. Edited by Samuel E. Thorne. <a href="https://amesfoundation.law.harvard.edu/Bracton/Unframed/English/v2/43.htm" class="uri">Https://amesfoundation.law.harvard.edu/Bracton/Unframed/English/v2/43.htm</a>; Harvard Law School Library.
+</div>
+<div id="ref-depth_almond" class="csl-entry" role="listitem">
+California Court of Appeal, Third Appellate District. 2022. <em>Almond Alliance of California v. Fish and Game Commission, C093542</em>. <a href="https://law.stanford.edu/wp-content/uploads/2022/06/2022-05-31-Almond-Alliance-Opinion.pdf">https://law.stanford.edu/wp-content/uploads/2022/06/2022-05-31-Almond-Alliance-Opinion.pdf</a>.
+</div>
+<div id="ref-california_horticulture1897" class="csl-entry" role="listitem">
+California Legislature. 1897. <em>An Act to Promote the Horticultural Interests of the State by Providing County Boards of Horticulture</em>. <a href="https://upload.wikimedia.org/wikipedia/commons/2/25/Recent_laws_against_injurious_insects_in_North_America_-_together_with_the_laws_relative_to_foul_brood_%28IA_recentlawsagains13howa%29.pdf" class="uri">Https://upload.wikimedia.org/wikipedia/commons/2/25/Recent_laws_against_injurious_insects_in_North_America_-_together_with_the_laws_relative_to_foul_brood_%28IA_recentlawsagains13howa%29.pdf</a>.
+</div>
+<div id="ref-ca_vector_hsc2001" class="csl-entry" role="listitem">
+California Legislature. 1915. <em>Cal. Health &amp; Safety Code <span>§</span> 2001 (Mosquito Abatement and Vector Control)</em>. <a href="https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=HSC&amp;division=3.&amp;title=&amp;part=&amp;chapter=1.&amp;article=1." class="uri">Https://leginfo.legislature.ca.gov/faces/codes_displayText.xhtml?lawCode=HSC&amp;division=3.&amp;title=&amp;part=&amp;chapter=1.&amp;article=1.</a>
+</div>
+<div id="ref-cardoso2020scientists_warning" class="csl-entry" role="listitem">
+<span class="nocase">Cardoso, Pedro, Philip S. Barton, Klaus Birkhofer, et al.</span> 2020. <span>“Scientists’ Warning to Humanity on Insect Extinctions.”</span> <em>Biological Conservation</em> 242: 108426. <a href="https://doi.org/10.1016/j.biocon.2020.108426">https://doi.org/10.1016/j.biocon.2020.108426</a>.
+</div>
+<div id="ref-catts_goff1992_forensic_entomology" class="csl-entry" role="listitem">
+Catts, E. P., and M. L. Goff. 1992. <span>“Forensic Entomology in Criminal Investigations.”</span> <em>Annual Review of Entomology</em> 37: 253–72. <a href="https://doi.org/10.1146/annurev.en.37.010192.001345">https://doi.org/10.1146/annurev.en.37.010192.001345</a>.
+</div>
+<div id="ref-carolina_charter1663_silks_wax" class="csl-entry" role="listitem">
+Charles II. 1663. <em>Charter of Carolina: Customs Privilege for Silks and Wax</em>. <a href="https://archive.org/stream/bim_eighteenth-century_the-laws-of-the-province_south-carolina_1736_1/bim_eighteenth-century_the-laws-of-the-province_south-carolina_1736_1_djvu.txt" class="uri">Https://archive.org/stream/bim_eighteenth-century_the-laws-of-the-province_south-carolina_1736_1/bim_eighteenth-century_the-laws-of-the-province_south-carolina_1736_1_djvu.txt</a>.
+</div>
+<div id="ref-bechbretha1983" class="csl-entry" role="listitem">
+Charles-Edwards, T. M., and Fergus Kelly. 1983. <em>Bechbretha: An Old Irish Law-Tract on Bee-Keeping</em>. Dublin Institute for Advanced Studies.
+</div>
+<div id="ref-chasseneuz1581_consilia" class="csl-entry" role="listitem">
+Chasseneuz, Barthelemy de. 1581. <em>Responsa Seu Consilia</em>. <a href="https://books.google.com/books?id=ZGxGAAAAcAAJ" class="uri">Https://books.google.com/books?id=ZGxGAAAAcAAJ</a>; Apud Philippum et Iacobum Iuntam.
+</div>
+<div id="ref-songci1247" class="csl-entry" role="listitem">
+Ci, Song. 1247. <em>Xi Yuan Ji Lu (the Washing Away of Wrongs)</em>. <a href="https://www.loc.gov/resource/gdcwdl.wdl_17865/?st=list" class="uri">Https://www.loc.gov/resource/gdcwdl.wdl_17865/?st=list</a>.
+</div>
+<div id="ref-songci_mcknight1981" class="csl-entry" role="listitem">
+Ci, Song. 1981. <em>The Washing Away of Wrongs: Forensic Medicine in Thirteenth-Century China</em>. Edited by D. Brian E. McKnight. <a href="https://archive.org/details/washingawayofwro0000song" class="uri">Https://archive.org/details/washingawayofwro0000song</a>; Center for Chinese Studies, University of Michigan.
+</div>
+<div id="ref-cites1973" class="csl-entry" role="listitem">
+CITES Parties. 1973. <em>Convention on International Trade in Endangered Species of Wild Fauna and Flora</em>. <a href="https://cites.org" class="uri">Https://cites.org</a>.
+</div>
+<div id="ref-cites_checklist2026" class="csl-entry" role="listitem">
+CITES Secretariat and UNEP-WCMC. 2026. <em>Checklist of CITES Species: Ornithoptera Alexandrae</em>. <a href="https://www.speciesplus.net/checklist/taxon_concepts?scientific_name=Ornithoptera+alexandrae&amp;locale=en&amp;page=1&amp;per_page=10" class="uri">Https://www.speciesplus.net/checklist/taxon_concepts?scientific_name=Ornithoptera+alexandrae&amp;locale=en&amp;page=1&amp;per_page=10</a>.
+</div>
+<div id="ref-co_hb24_1117" class="csl-entry" role="listitem">
+Colorado General Assembly. 2024. <em>HB24-1117 Invertebrates and Rare Plants Parks and Wildlife Commission</em>. <a href="https://leg.colorado.gov/bills/hb24-1117" class="uri">Https://leg.colorado.gov/bills/hb24-1117</a>.
+</div>
+<div id="ref-welsh_laws1841_bees" class="csl-entry" role="listitem">
+Commissioners on the Public Records of the Kingdom. 1841. <em>Ancient Laws and Institutes of Wales: Of the Bees</em>. Edited by Aneurin Owen. <a href="https://archive.org/details/bub_gb_zYZCAAAAcAAJ" class="uri">Https://archive.org/details/bub_gb_zYZCAAAAcAAJ</a>; Public Record Commission.
+</div>
+<div id="ref-crs_lacey" class="csl-entry" role="listitem">
+Congressional Research Service. 2018. <em>The Lacey Act’s Injurious-Species Provisions (R43258)</em>. <a href="https://nationalaglawcenter.org/wp-content/uploads/assets/crs/R43258.pdf" class="uri">Https://nationalaglawcenter.org/wp-content/uploads/assets/crs/R43258.pdf</a>.
+</div>
+<div id="ref-cartagena2000" class="csl-entry" role="listitem">
+Convention on Biological Diversity. 2000. <em>Cartagena Protocol on Biosafety</em>.
+</div>
+<div id="ref-nagoya2010" class="csl-entry" role="listitem">
+Convention on Biological Diversity. 2010. <em>Nagoya Protocol on Access and Benefit-Sharing</em>.
+</div>
+<div id="ref-cbd_gbf2022" class="csl-entry" role="listitem">
+Convention on Biological Diversity. 2022. <em>Kunming-Montreal Global Biodiversity Framework</em>. <a href="https://www.cbd.int/gbf/targets" class="uri">Https://www.cbd.int/gbf/targets</a>.
+</div>
+<div id="ref-cornell_fre702" class="csl-entry" role="listitem">
+Cornell Legal Information Institute. 2024a. <em>Federal Rule of Evidence 702</em>. <a href="https://www.law.cornell.edu/rules/fre/rule_702" class="uri">Https://www.law.cornell.edu/rules/fre/rule_702</a>.
+</div>
+<div id="ref-cornell_frye" class="csl-entry" role="listitem">
+Cornell Legal Information Institute. 2024b. <em>Frye Standard</em>. <a href="https://www.law.cornell.edu/wex/frye_standard" class="uri">Https://www.law.cornell.edu/wex/frye_standard</a>.
+</div>
+<div id="ref-snk_locust_afghanistan1934" class="csl-entry" role="listitem">
+Council of People’s Commissars of the USSR. 1934. <em>Postanovlenie o Bor’be s Saranchoi v Pogranichnykh Raionakh SSSR i Afganistana</em>. <a href="https://docs.historyrussia.org/ru/nodes/290164-postanovlenie-soveta-narodnyh-komissarov-soyuza-ssr-o-borbe-s-saranchoy-v-pogranichnyh-rayonah-sssr-i-afganistana-19-dekabrya-1934-g" class="uri">Https://docs.historyrussia.org/ru/nodes/290164-postanovlenie-soveta-narodnyh-komissarov-soyuza-ssr-o-borbe-s-saranchoy-v-pogranichnyh-rayonah-sssr-i-afganistana-19-dekabrya-1934-g</a>.
+</div>
+<div id="ref-truscott2007" class="csl-entry" role="listitem">
+Court of Appeal for Ontario. 2007. <em>R. V. Truscott, 2007 ONCA 575</em>.
+</div>
+<div id="ref-crump2023insectwelfare" class="csl-entry" role="listitem">
+Crump, Andrew, Matilda Gibbons, Megan Barrett, Jonathan Birch, and Lars Chittka. 2023. <span>“Is It Time for Insect Researchers to Consider Their Subjects’ Welfare?”</span> <em>PLOS Biology</em> 21 (6): e3002138. <a href="https://doi.org/10.1371/journal.pbio.3002138">https://doi.org/10.1371/journal.pbio.3002138</a>.
+</div>
+<div id="ref-danilevsky1882_phylloxera" class="csl-entry" role="listitem">
+Danilevsky, Nikolai Ya. 1882. <em>O Sposobakh Bor’by s Fillokseroyu</em>. <a href="https://danilevsky.ru/tvorcheskoe-nasledie-danilevskogo/po-hronologii-napisaniya/o-sposobah-borbyi-s-fillokseroyu/" class="uri">Https://danilevsky.ru/tvorcheskoe-nasledie-danilevskogo/po-hronologii-napisaniya/o-sposobah-borbyi-s-fillokseroyu/</a>.
+</div>
+<div id="ref-frye1923" class="csl-entry" role="listitem">
+D.C. Circuit. 1923. <em>Frye v. United States, 293 f. 1013</em>.
+</div>
+<div id="ref-homebuilders1997" class="csl-entry" role="listitem">
+D.C. Circuit. 1997. <em>National Association of Home Builders v. Babbitt, 130 f.3d 1041</em>.
+</div>
+<div id="ref-amazon2024" class="csl-entry" role="listitem">
+D.C. Circuit. 2024. <em>Amazon Services LLC v. USDA, No. 22-1052</em>. <a href="https://media.cadc.uscourts.gov/opinions/docs/2024/07/22-1052-2066738.pdf" class="uri">Https://media.cadc.uscourts.gov/opinions/docs/2024/07/22-1052-2066738.pdf</a>.
+</div>
+<div id="ref-food_insects_newsletter1988" class="csl-entry" role="listitem">
+DeFoliart, Gene R. 1988. <em>Food Insects Newsletter Archive</em>. <a href="https://insectsasfood.russell.wisc.edu/newsletter-archive/" class="uri">Https://insectsasfood.russell.wisc.edu/newsletter-archive/</a>.
+</div>
+<div id="ref-defoliart1999_insects_as_food" class="csl-entry" role="listitem">
+DeFoliart, Gene R. 1999. <span>“Insects as Food: Why the Western Attitude Is Important.”</span> <em>Annual Review of Entomology</em> 44: 21–50. <a href="https://doi.org/10.1146/annurev.ento.44.1.21">https://doi.org/10.1146/annurev.ento.44.1.21</a>.
+</div>
+<div id="ref-demirel2022_hittite_apiculture" class="csl-entry" role="listitem">
+Demirel, Serkan. 2022. <span>“Apiculture in Hittite Cuneiform Texts.”</span> <em>The European Zoological Journal</em> 89 (1): 1215–22. <a href="https://doi.org/10.1080/24750263.2022.2135782">https://doi.org/10.1080/24750263.2022.2135782</a>.
+</div>
+<div id="ref-bechbretha_bee_judgments" class="csl-entry" role="listitem">
+Early Irish Law. 700 AD. <em>Bechbretha: Bee Judgments</em>. <a href="https://archive.org/details/bechbrethaoldiri01thom" class="uri">Https://archive.org/details/bechbrethaoldiri01thom</a>.
+</div>
+<div id="ref-egmont_georgia_trustees1736" class="csl-entry" role="listitem">
+Egmont, John Perceval. 1962. <em>The Journal of the Earl of Egmont: Abstract of the Trustees Proceedings for Establishing the Colony of Georgia, 1732–1738</em>. Edited by E. M. Coulter. <a href="https://ugapress.manifoldapp.org/read/the-journal-of-the-earl-of-egmont-abstract-of-the-trustees-proceedings-for-establishing-the-colony-of-georgia-1732-1738/section/c7c13a6e-bfbf-4011-a74a-0ffa5c8d6d2d" class="uri">Https://ugapress.manifoldapp.org/read/the-journal-of-the-earl-of-egmont-abstract-of-the-trustees-proceedings-for-establishing-the-colony-of-georgia-1732-1738/section/c7c13a6e-bfbf-4011-a74a-0ffa5c8d6d2d</a>; University of Georgia Press.
+</div>
+<div id="ref-eisemann1984_insect_pain" class="csl-entry" role="listitem">
+Eisemann, C. H., W. K. Jorgensen, D. J. Merritt, et al. 1984. <span>“Do Insects Feel Pain? A Biological View.”</span> <em>Experientia</em> 40: 164–67. <a href="https://doi.org/10.1007/BF01963580">https://doi.org/10.1007/BF01963580</a>.
+</div>
+<div id="ref-elderfield1650_tythes_bees" class="csl-entry" role="listitem">
+Elderfield, Christopher. 1650. <em>The Civil Right of Tythes: De Apibus</em>. <a href="https://archive.org/download/bim_early-english-books-1641-1700_the-civil-right-of-tythe_elderfield-christopher_1650/bim_early-english-books-1641-1700_the-civil-right-of-tythe_elderfield-christopher_1650_djvu.txt" class="uri">Https://archive.org/download/bim_early-english-books-1641-1700_the-civil-right-of-tythe_elderfield-christopher_1650/bim_early-english-books-1641-1700_the-civil-right-of-tythe_elderfield-christopher_1650_djvu.txt</a>.
+</div>
+<div id="ref-methods_entman_framing" class="csl-entry" role="listitem">
+Entman, Robert M. 1993. <span>“Framing: Toward Clarification of a Fractured Paradigm.”</span> <em>Journal of Communication</em> 43 (4): 51–58. <a href="https://doi.org/10.1111/j.1460-2466.1993.tb01304.x">https://doi.org/10.1111/j.1460-2466.1993.tb01304.x</a>.
+</div>
+<div id="ref-esa_position2021" class="csl-entry" role="listitem">
+Entomological Society of America. 2021. <em>Position Statement: Endangered Insect Species</em>.
+</div>
+<div id="ref-ec_insect_novel_foods2026" class="csl-entry" role="listitem">
+European Commission. 2026a. <em>Approval of Insect-Derived Food as a Novel Food</em>. <a href="https://food.ec.europa.eu/food-safety/novel-food/authorisations/approval-insect-novel-food_en" class="uri">Https://food.ec.europa.eu/food-safety/novel-food/authorisations/approval-insect-novel-food_en</a>.
+</div>
+<div id="ref-ec_ias2026" class="csl-entry" role="listitem">
+European Commission. 2026b. <em>Invasive Alien Species</em>. <a href="https://environment.ec.europa.eu/topics/nature-and-biodiversity/invasive-alien-species_en" class="uri">Https://environment.ec.europa.eu/topics/nature-and-biodiversity/invasive-alien-species_en</a>.
+</div>
+<div id="ref-ec_pollinators2026" class="csl-entry" role="listitem">
+European Commission. 2026c. <em>Pollinators</em>. <a href="https://environment.ec.europa.eu/topics/nature-and-biodiversity/pollinators_en" class="uri">Https://environment.ec.europa.eu/topics/nature-and-biodiversity/pollinators_en</a>.
+</div>
+<div id="ref-tfeu_art13" class="csl-entry" role="listitem">
+European Union. 2007. <em>Treaty on the Functioning of the European Union, Art. 13</em>.
+</div>
+<div id="ref-eudir2010_63" class="csl-entry" role="listitem">
+European Union. 2010. <em>Directive 2010/63/EU on the Protection of Animals Used for Scientific Purposes</em>.
+</div>
+<div id="ref-eu1143_2014" class="csl-entry" role="listitem">
+European Union. 2014. <em>Regulation (EU) 1143/2014 on Invasive Alien Species</em>. <a href="https://eur-lex.europa.eu/eli/reg/2014/1143/oj" class="uri">Https://eur-lex.europa.eu/eli/reg/2014/1143/oj</a>.
+</div>
+<div id="ref-eu2015_2283" class="csl-entry" role="listitem">
+European Union. 2015. <em>Regulation (EU) 2015/2283 on Novel Foods</em>. <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32015R2283" class="uri">Https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32015R2283</a>.
+</div>
+<div id="ref-eu2016_2031" class="csl-entry" role="listitem">
+European Union. 2016. <em>Regulation (EU) 2016/2031 (Plant Health Law)</em>. <a href="https://eur-lex.europa.eu/eli/reg/2016/2031/oj" class="uri">Https://eur-lex.europa.eu/eli/reg/2016/2031/oj</a>.
+</div>
+<div id="ref-eu2017_893" class="csl-entry" role="listitem">
+European Union. 2017. <em>Regulation (EU) 2017/893 (Processed Insect Protein in Aquaculture Feed)</em>.
+</div>
+<div id="ref-eu_nature_restoration2024" class="csl-entry" role="listitem">
+European Union. 2024. <em>Regulation (EU) 2024/1991 on Nature Restoration</em>. <a href="https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R1991" class="uri">Https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX%3A32024R1991</a>.
+</div>
+<div id="ref-evans1884_bugs_beasts" class="csl-entry" role="listitem">
+Evans, E. P. 1884. <span>“Bugs and Beasts before the Law.”</span> <em>The Atlantic Monthly</em>.
+</div>
+<div id="ref-evans1906" class="csl-entry" role="listitem">
+Evans, E. P. 1906. <em>The Criminal Prosecution and Capital Punishment of Animals</em>. <a href="https://www.gutenberg.org/ebooks/43286" class="uri">Https://www.gutenberg.org/ebooks/43286</a>; William Heinemann.
+</div>
+<div id="ref-favre2010living_property" class="csl-entry" role="listitem">
+Favre, David S. 2010. <span>“Living Property: A New Status for Animals within the Legal System.”</span> <em>Marquette Law Review</em> 93: 1021–71.
+</div>
+<div id="ref-fisher2018genedrives" class="csl-entry" role="listitem">
+Fisher, Erik. 2018. <span>“Gene Drives and the Expanding Horizon of Governance.”</span> <em>Journal of Responsible Innovation</em> 5 (sup1): S1–3. <a href="https://doi.org/10.1080/23299460.2017.1422378">https://doi.org/10.1080/23299460.2017.1422378</a>.
+</div>
+<div id="ref-fleta1290_bees" class="csl-entry" role="listitem">
+Fleta. 1290. <em>Fleta Seu Commentarius Juris Anglicani: Bee Swarms and Occupation</em>. <a href="https://archive.org/stream/bub_gb_giYJpDjKlo0C/bub_gb_giYJpDjKlo0C_djvu.txt" class="uri">Https://archive.org/stream/bub_gb_giYJpDjKlo0C/bub_gb_giYJpDjKlo0C_djvu.txt</a>.
+</div>
+<div id="ref-ferreira1963" class="csl-entry" role="listitem">
+Florida District Court of Appeal. 1963. <em>Ferreira v. D’asaro, 152 so. 2d 736</em>.
+</div>
+<div id="ref-gibbons2022" class="csl-entry" role="listitem">
+<span class="nocase">Gibbons, Matilda et al.</span> 2022. <span>“Can Insects Feel Pain? A Review of the Neural and Behavioural Evidence.”</span> <em>Advances in Insect Physiology</em>, ahead of print. <a href="https://doi.org/10.1016/bs.aiip.2022.10.001">https://doi.org/10.1016/bs.aiip.2022.10.001</a>.
+</div>
+<div id="ref-gieryn1983boundary_work" class="csl-entry" role="listitem">
+Gieryn, Thomas F. 1983. <span>“Boundary-Work and the Demarcation of Science from Non-Science: Strains and Interests in Professional Ideologies of Scientists.”</span> <em>American Sociological Review</em> 48 (6): 781–95. <a href="https://doi.org/10.2307/2095325">https://doi.org/10.2307/2095325</a>.
+</div>
+<div id="ref-russian_senate1749_locust_belgorod" class="csl-entry" role="listitem">
+Governing Senate of the Russian Empire. 1749. <em>O Sposobakh k Iskoreneniiu Saranchi v Belogorodskoi Gubernii</em>. <a href="https://ru.wikisource.org/w/index.php?curid=121399" class="uri">Https://ru.wikisource.org/w/index.php?curid=121399</a>.
+</div>
+<div id="ref-greenberg2004" class="csl-entry" role="listitem">
+Greenberg, Bernard, and John Charles Kunich. 2004. <em>Entomology and the Law: Flies as Forensic Indicators</em>. Cambridge University Press.
+</div>
+<div id="ref-methods_grimmer_stewart" class="csl-entry" role="listitem">
+Grimmer, Justin, and Brandon M. Stewart. 2013. <span>“Text as Data: The Promise and Pitfalls of Automatic Content Analysis Methods for Political Texts.”</span> <em>Political Analysis</em> 21 (3): 267–97. <a href="https://doi.org/10.1093/pan/mps028">https://doi.org/10.1093/pan/mps028</a>.
+</div>
+<div id="ref-hallmann2017" class="csl-entry" role="listitem">
+<span class="nocase">Hallmann, Caspar A. et al.</span> 2017. <span>“More than 75 Percent Decline over 27 Years in Total Flying Insect Biomass.”</span> <em>PLoS ONE</em>.
+</div>
+<div id="ref-hartlib1655_silkworm" class="csl-entry" role="listitem">
+Hartlib, Samuel. 1655. <em>The Reformed Virginian Silk-Worm</em>. <a href="https://www.virtualjamestown.org/exist/cocoon/jamestown/fha/J1075" class="uri">Https://www.virtualjamestown.org/exist/cocoon/jamestown/fha/J1075</a>; Giles Calvert.
+</div>
+<div id="ref-hittite_laws_bees" class="csl-entry" role="listitem">
+Hittite Kingdom. 1650 BC. <em>Hittite Laws: Bees and Bee Hives</em>. Edited by Martha T. Roth. Translated by Harry A. Jr. Hoffner. <a href="https://e-edu.nbu.bg/pluginfile.php/743607/mod_resource/content/1/Hittite%20Laws.pdf" class="uri">Https://e-edu.nbu.bg/pluginfile.php/743607/mod_resource/content/1/Hittite%20Laws.pdf</a>.
+</div>
+<div id="ref-howard1898_injurious_insect_laws" class="csl-entry" role="listitem">
+Howard, L. O. 1898. <em>Recent Laws against Injurious Insects in North America, Together with the Laws Relative to Foul Brood</em>. <a href="https://upload.wikimedia.org/wikipedia/commons/2/25/Recent_laws_against_injurious_insects_in_North_America_-_together_with_the_laws_relative_to_foul_brood_%28IA_recentlawsagains13howa%29.pdf" class="uri">Https://upload.wikimedia.org/wikipedia/commons/2/25/Recent_laws_against_injurious_insects_in_North_America_-_together_with_the_laws_relative_to_foul_brood_%28IA_recentlawsagains13howa%29.pdf</a>; <span>U.S. Department of Agriculture, Division of Entomology</span>.
+</div>
+<div id="ref-vanhuis2021welfare" class="csl-entry" role="listitem">
+Huis, Arnold van. 2021. <span>“Welfare of Farmed Insects.”</span> <em>Journal of Insects as Food and Feed</em> 7 (5): 573–84. <a href="https://doi.org/10.3920/JIFF2020.0061">https://doi.org/10.3920/JIFF2020.0061</a>.
+</div>
+<div id="ref-fao2013edible_insects" class="csl-entry" role="listitem">
+Huis, Arnold van, Joost Van Itterbeeck, Harmke Klunder, et al. 2013. <em>Edible Insects: Future Prospects for Food and Feed Security</em>. <a href="https://www.fao.org/4/i3253e/i3253e.pdf" class="uri">Https://www.fao.org/4/i3253e/i3253e.pdf</a>; Food; Agriculture Organization of the United Nations.
+</div>
+<div id="ref-india_destructive_insects1914" class="csl-entry" role="listitem">
+India Legislative Department. 1914. <em>The Destructive Insects and Pests Act, 1914</em>. <a href="https://www.indiacode.nic.in/bitstream/123456789/2354/1/A1914-02.pdf" class="uri">Https://www.indiacode.nic.in/bitstream/123456789/2354/1/A1914-02.pdf</a>.
+</div>
+<div id="ref-innocence_lobato" class="csl-entry" role="listitem">
+Innocence Project. 2018. <em>Kirstin Lobato Exonerated after Nearly 16 Years</em>. <a href="https://innocenceproject.org/news/kirstin-lobato-exonerated-today-after-wrongly-serving-nearly-16-years/" class="uri">Https://innocenceproject.org/news/kirstin-lobato-exonerated-today-after-wrongly-serving-nearly-16-years/</a>.
+</div>
+<div id="ref-ippc_ispm" class="csl-entry" role="listitem">
+IPPC. 2026a. <em>Adopted Standards (International Standards for Phytosanitary Measures)</em>. <a href="https://www.ippc.int/en/core-activities/standards-setting/ispms/" class="uri">Https://www.ippc.int/en/core-activities/standards-setting/ispms/</a>.
+</div>
+<div id="ref-ippc_ispm8" class="csl-entry" role="listitem">
+IPPC. 2026b. <em>ISPM 8: Determination of Pest Status in an Area</em>. <a href="https://www.ippc.int/en/publications/determination-pest-status-area/" class="uri">Https://www.ippc.int/en/publications/determination-pest-status-area/</a>.
+</div>
+<div id="ref-james2023gene_drive_policy" class="csl-entry" role="listitem">
+James, Stephanie L., Brinda Dass, and Hector M. Quemada. 2023. <span>“Regulatory and Policy Considerations for the Implementation of Gene Drive-Modified Mosquitoes to Prevent Malaria Transmission.”</span> <em>Transgenic Research</em> 32: 17–32. <a href="https://doi.org/10.1007/s11248-023-00335-z">https://doi.org/10.1007/s11248-023-00335-z</a>.
+</div>
+<div id="ref-jasanoff2004states_of_knowledge" class="csl-entry" role="listitem">
+Jasanoff, Sheila, ed. 2004. <em>States of Knowledge: The Co-Production of Science and Social Order</em>. <a href="https://doi.org/10.4324/9780203413845" class="uri">Https://doi.org/10.4324/9780203413845</a>; Routledge. <a href="https://doi.org/10.4324/9780203413845">https://doi.org/10.4324/9780203413845</a>.
+</div>
+<div id="ref-jasanoff2015serviceable" class="csl-entry" role="listitem">
+Jasanoff, Sheila. 2015. <span>“Serviceable Truths: Science for Action in Law and Policy.”</span> <em>Texas Law Review</em> 93 (7): 1723–49.
+</div>
+<div id="ref-johnson2023honeybeebiology" class="csl-entry" role="listitem">
+Johnson, Brian R. 2023. <em>Honey Bee Biology</em>. <a href="https://press.princeton.edu/books/hardcover/9780691204888/honey-bee-biology" class="uri">Https://press.princeton.edu/books/hardcover/9780691204888/honey-bee-biology</a>; Princeton University Press.
+</div>
+<div id="ref-joseph2018_comparative_bee_law" class="csl-entry" role="listitem">
+Joseph, Brian D. 2018. <span>“Comparative Perspectives on Bee Law in Indo-European.”</span> <em>Chatreššar</em> 2: 16–25.
+</div>
+<div id="ref-methods_ca_judicial_access" class="csl-entry" role="listitem">
+Judicial Council of California. 2026. <em>California Rules of Court, Rule 10.500: Public Access to Judicial Administrative Records</em>. <a href="https://courts.ca.gov/cms/rules/index/ten/rule10_500">https://courts.ca.gov/cms/rules/index/ten/rule10_500</a>.
+</div>
+<div id="ref-justinian_digest41" class="csl-entry" role="listitem">
+Justinian. 533 ADa. <em>Digest 41.1.5 (Bee Swarms, Sight, and Pursuit)</em>. Translated by S. P. Scott.
+</div>
+<div id="ref-justinian533" class="csl-entry" role="listitem">
+Justinian. 533 ADb. <em>Institutes 2.1.14 (Ferae Naturae; Bees)</em>. Translated by J. B. Moyle. <a href="https://droitromain.univ-grenoble-alpes.fr/Anglica/just2_Moyle.htm" class="uri">Https://droitromain.univ-grenoble-alpes.fr/Anglica/just2_Moyle.htm</a>.
+</div>
+<div id="ref-horsch1993" class="csl-entry" role="listitem">
+Kansas Court of Appeals. 1993. <em>Horsch v. Terminex International Co., 19 Kan. App. 2d 134</em>.
+</div>
+<div id="ref-keppen1881_harmful_insects" class="csl-entry" role="listitem">
+Keppen, Fedor P. 1881. <em>Vrednye Nasekomye</em>. <a href="https://kp.rusneb.ru/item/material/vrednye-nasekomye-soch-fedora-keppena-t-1-obshchaya-chast-vvedenie-v-etimologiyu" class="uri">Https://kp.rusneb.ru/item/material/vrednye-nasekomye-soch-fedora-keppena-t-1-obshchaya-chast-vvedenie-v-etimologiyu</a>; <span>Department of Agriculture and Rural Industry</span>.
+</div>
+<div id="ref-ruskaia_pravda_bees" class="csl-entry" role="listitem">
+Kievan Rus’ Princely Law. 1050. <em>Ruskaia Pravda: Bort Signs, Bee Trees, and Removed Bees</em>. <a href="https://nnov.hse.ru/ba/law/igpr/ruspravda" class="uri">Https://nnov.hse.ru/ba/law/igpr/ruspravda</a>.
+</div>
+<div id="ref-kearry1939" class="csl-entry" role="listitem">
+King’s Bench. 1939. <em>Kearry v. Pattinson, [1939] 1 KB 471</em>.
+</div>
+<div id="ref-kotze2021case_report" class="csl-entry" role="listitem">
+Kotzé, Zanthé, Sylvain Aimar, Jens Amendt, et al. 2021. <span>“The Forensic Entomology Case Report: A Global Perspective.”</span> <em>Insects</em> 12 (4): 283. <a href="https://doi.org/10.3390/insects12040283">https://doi.org/10.3390/insects12040283</a>.
+</div>
+<div id="ref-lahteenmaki2021insectfoodfeed" class="csl-entry" role="listitem">
+Lähteenmäki-Uutela, A., S. B. Marimuthu, and N. Meijer. 2021. <span>“Regulations on Insects as Food and Feed: A Global Comparison.”</span> <em>Journal of Insects as Food and Feed</em> 7 (5): 849–56. <a href="https://doi.org/10.3920/JIFF2020.0066">https://doi.org/10.3920/JIFF2020.0066</a>.
+</div>
+<div id="ref-depth_oncomouse" class="csl-entry" role="listitem">
+Leder, Philip, and Timothy A. Stewart. 1988. <em>Transgenic Non-Human Mammals: U.s. Patent 4,736,866</em>. <a href="https://patentimages.storage.googleapis.com/76/f3/a5/16327b79a973e5/US4736866.pdf">https://patentimages.storage.googleapis.com/76/f3/a5/16327b79a973e5/US4736866.pdf</a>.
+</div>
+<div id="ref-lodge2016bioeconomics_invasive_species" class="csl-entry" role="listitem">
+<span class="nocase">Lodge, David M., Paul W. Simonin, Stanley W. Burgiel, et al.</span> 2016. <span>“Risk Analysis and Bioeconomics of Invasive Species to Inform Policy and Management.”</span> <em>Annual Review of Environment and Resources</em> 41 (1): 453–88. <a href="https://doi.org/10.1146/annurev-environ-110615-085532">https://doi.org/10.1146/annurev-environ-110615-085532</a>.
+</div>
+<div id="ref-edictum_rothari_bees" class="csl-entry" role="listitem">
+Lombard Kingdom. 643 AD. <em>Edictum Rothari: De Apes and Marked Trees</em>. <a href="https://www.documentacatholicaomnia.eu/03d/0643-0643%2C_Rothari%2C_Edictus%2C_LT.pdf" class="uri">Https://www.documentacatholicaomnia.eu/03d/0643-0643%2C_Rothari%2C_Edictus%2C_LT.pdf</a>.
+</div>
+<div id="ref-losey2006economic_value_insects" class="csl-entry" role="listitem">
+Losey, John E., and Mace Vaughan. 2006. <span>“The Economic Value of Ecological Services Provided by Insects.”</span> <em>BioScience</em> 56 (4): 311–23. <a href="https://doi.org/10.1641/0006-3568(2006)56[311:TEVOES]2.0.CO;2">https://doi.org/10.1641/0006-3568(2006)56[311:TEVOES]2.0.CO;2</a>.
+</div>
+<div id="ref-lugo2006insect_conservation_esa" class="csl-entry" role="listitem">
+Lugo, Ezequiel. 2006. <span>“Insect Conservation under the Endangered Species Act.”</span> <em>UCLA Journal of Environmental Law and Policy</em> 25 (1). <a href="https://doi.org/10.5070/l5251019538">https://doi.org/10.5070/l5251019538</a>.
+</div>
+<div id="ref-magana2019bibliometric" class="csl-entry" role="listitem">
+<span class="nocase">Magaña, Carlos et al.</span> 2019. <span>“A Bibliometric Analysis of Forensic (Legal) Entomology Research.”</span> <em>Forensic Science International</em>.
+</div>
+<div id="ref-markushkin1927_beekeeper_legal_handbook" class="csl-entry" role="listitem">
+Markushkin, I. T. 1927. <em>Iuridicheskii Spravochnik Dlia Pchelovoda</em>. <a href="https://guides.library.cornell.edu/rarerus/context" class="uri">Https://guides.library.cornell.edu/rarerus/context</a>.
+</div>
+<div id="ref-marsh2020_england_virginia_sericulture" class="csl-entry" role="listitem">
+Marsh, Ben. 2020a. <span>“England and Virginia.”</span> In <em>Unravelled Dreams: Silk and the Atlantic World, c. 1500–1840</em>. <a href="https://www.cambridge.org/core/books/unravelled-dreams/england-and-virginia/41FDBCFBBB908A32A69A0439E7C8BBC5" class="uri">Https://www.cambridge.org/core/books/unravelled-dreams/england-and-virginia/41FDBCFBBB908A32A69A0439E7C8BBC5</a>; Cambridge University Press. <a href="https://doi.org/10.1017/9781108289672.003">https://doi.org/10.1017/9781108289672.003</a>.
+</div>
+<div id="ref-marsh2020_lower_south_sericulture" class="csl-entry" role="listitem">
+Marsh, Ben. 2020b. <span>“Lower South: South Carolina and Georgia.”</span> In <em>Unravelled Dreams: Silk and the Atlantic World, c. 1500–1840</em>. <a href="https://www.cambridge.org/core/books/unravelled-dreams/lower-south-south-carolina-and-georgia/743F8F9FE07F9A6FFE2F0ABCF708C20D" class="uri">Https://www.cambridge.org/core/books/unravelled-dreams/lower-south-south-carolina-and-georgia/743F8F9FE07F9A6FFE2F0ABCF708C20D</a>; Cambridge University Press. <a href="https://doi.org/10.1017/9781108289672.006">https://doi.org/10.1017/9781108289672.006</a>.
+</div>
+<div id="ref-martinez_jimenez2022_apiculture_law" class="csl-entry" role="listitem">
+Martinez Jimenez, Javier. 2022. <span>“Appiaria Vel in Civitate Vel in Villa: Apiculture in the Early Medieval West.”</span> In <em>New Approaches to the Archaeology of Beekeeping</em>, edited by D. Wallace-Hare. <a href="https://api.repository.cam.ac.uk/server/api/core/bitstreams/5da00259-4c38-4ccf-97d0-bddb467c46cd/content" class="uri">Https://api.repository.cam.ac.uk/server/api/core/bitstreams/5da00259-4c38-4ccf-97d0-bddb467c46cd/content</a>; Archaeopress.
+</div>
+<div id="ref-megnin1894" class="csl-entry" role="listitem">
+Mégnin, Jean-Pierre. 1894. <em>La Faune Des Cadavres: Application de l’entomologie <span class="nocase">à</span> La m<span>é</span>decine l<span>é</span>gale</em>. <a href="https://archive.org/details/28421710R.nlm.nih.gov" class="uri">Https://archive.org/details/28421710R.nlm.nih.gov</a>; Masson et Gauthier-Villars.
+</div>
+<div id="ref-menabrea1846_animal_judgments" class="csl-entry" role="listitem">
+Ménabréa, Léon. 1846. <em>De l’origine, de La Forme et de l’esprit Des Jugements Rendus Au Moyen-Age Contre Les Animaux, Avec Des Documents in<span>é</span>dits</em>. <a href="https://www.academiesavoie.org/images/memoires/serie1/Memoires_Academie_de_Savoie_serie1-tome-12.pdf" class="uri">Https://www.academiesavoie.org/images/memoires/serie1/Memoires_Academie_de_Savoie_serie1-tome-12.pdf</a>; Puthod.
+</div>
+<div id="ref-mikhalevich2020minds" class="csl-entry" role="listitem">
+Mikhalevich, Irina, and Russell Powell. 2020. <span>“Minds without Spines: Evolutionarily Inclusive Animal Ethics.”</span> <em>Animal Sentience</em> 29 (1). <a href="https://doi.org/10.51291/2377-7478.1527">https://doi.org/10.51291/2377-7478.1527</a>.
+</div>
+<div id="ref-minnlawyer_lac" class="csl-entry" role="listitem">
+Minnesota Lawyer. 2024. <em>Court Turns Away Tree-Infestation Case for Lack of Insect Expert</em>. <a href="https://minnlawyer.com/2024/01/29/court-turns-away-tree-infestation-case-because-it-lacked-insect-expert-opinion/" class="uri">Https://minnlawyer.com/2024/01/29/court-turns-away-tree-infestation-case-because-it-lacked-insect-expert-opinion/</a>.
+</div>
+<div id="ref-mishnah_bava_batra2_10_bees" class="csl-entry" role="listitem">
+Mishnah. 200 ADa. <em>Mishnah Bava Batra 2:10: Mustard from Bees</em>. <a href="https://www.sefaria.org/Mishnah_Bava_Batra.2.10?lang=bi" class="uri">Https://www.sefaria.org/Mishnah_Bava_Batra.2.10?lang=bi</a>.
+</div>
+<div id="ref-mishnah_bava_batra5_3_beehive" class="csl-entry" role="listitem">
+Mishnah. 200 ADb. <em>Mishnah Bava Batra 5:3: Sale of a Beehive</em>. <a href="https://www.sefaria.org/Mishnah_Bava_Batra.5.3?lang=bi" class="uri">Https://www.sefaria.org/Mishnah_Bava_Batra.5.3?lang=bi</a>.
+</div>
+<div id="ref-nagle1998delhi" class="csl-entry" role="listitem">
+Nagle, John Copeland. 1998. <span>“The Commerce Clause Meets the Delhi Sands Flower-Loving Fly.”</span> <em>Michigan Law Review</em> 97: 174–223.
+</div>
+<div id="ref-nasem2016genedrives" class="csl-entry" role="listitem">
+National Academies of Sciences, Engineering, and Medicine. 2016. <em>Gene Drives on the Horizon: Advancing Science, Navigating Uncertainty, and Aligning Research with Public Values</em>. <a href="https://nap.nationalacademies.org/catalog/23405/gene-drives-on-the-horizon-advancing-science-navigating-uncertainty-and" class="uri">Https://nap.nationalacademies.org/catalog/23405/gene-drives-on-the-horizon-advancing-science-navigating-uncertainty-and</a>; National Academies Press. <a href="https://doi.org/10.17226/23405">https://doi.org/10.17226/23405</a>.
+</div>
+<div id="ref-nas2009forensic" class="csl-entry" role="listitem">
+National Research Council. 2009. <em>Strengthening Forensic Science in the United States: A Path Forward</em>. <a href="https://www.nationalacademies.org/projects/STLP-Q-06-03-A/publication/12589" class="uri">Https://www.nationalacademies.org/projects/STLP-Q-06-03-A/publication/12589</a>.
+</div>
+<div id="ref-nhm_maggots" class="csl-entry" role="listitem">
+Natural History Museum. 2023. <em>Murder, Maggots and Forensic Entomology</em>. <a href="https://www.nhm.ac.uk/discover/murder-maggots-forensic-entomology.html" class="uri">Https://www.nhm.ac.uk/discover/murder-maggots-forensic-entomology.html</a>.
+</div>
+<div id="ref-goff1836" class="csl-entry" role="listitem">
+New York Supreme Court. 1836. <em>Goff v. Kilts, 15 Wend. 550</em>. <a href="https://www.courtlistener.com/c/wend/15/" class="uri">Https://www.courtlistener.com/c/wend/15/</a>.
+</div>
+<div id="ref-coordinated1986" class="csl-entry" role="listitem">
+Office of Science and Technology Policy. 1986. <em>Coordinated Framework for Regulation of Biotechnology</em>.
+</div>
+<div id="ref-osac2025entomological_evidence" class="csl-entry" role="listitem">
+Organization of Scientific Area Committees for Forensic Science. 2025. <em>OSAC 2022-n-0039: Standard for the Collection and Preservation of Entomological Evidence from a Terrestrial Environment</em>. <a href="https://www.nist.gov/document/osac-2022-n-0039-standard-collection-and-preservation-entomological-evidence-terrestrial" class="uri">Https://www.nist.gov/document/osac-2022-n-0039-standard-collection-and-preservation-entomological-evidence-terrestrial</a>.
+</div>
+<div id="ref-oye2014gene_drives" class="csl-entry" role="listitem">
+Oye, Kenneth A., Kevin Esvelt, Evan Appleton, et al. 2014. <span>“Regulating Gene Drives.”</span> <em>Science</em> 345 (6197): 626–28. <a href="https://doi.org/10.1126/science.1254287">https://doi.org/10.1126/science.1254287</a>.
+</div>
+<div id="ref-pallas1781_icones_insectorum" class="csl-entry" role="listitem">
+Pallas, Peter Simon. 1781. <em>Icones Insectorum Praesertim Rossiae Sibiriaeque Peculiarium</em>. <a href="https://www.biodiversitylibrary.org/bibliography/15809" class="uri">Https://www.biodiversitylibrary.org/bibliography/15809</a>; Sumptu Wolfgangi Waltheri.
+</div>
+<div id="ref-csb1948" class="csl-entry" role="listitem">
+Parliament of India. 1948. <em>Central Silk Board Act, 1948 (India)</em>.
+</div>
+<div id="ref-pavlovsky1939_natural_focality" class="csl-entry" role="listitem">
+Pavlovsky, Evgenii N. 1939. <span>“O Prirodnoi Ochagovosti Infektsionnykh i Parazitarnykh Boleznei.”</span> <em>Vestnik Akademii Nauk SSSR</em>, no. 10: 98–108.
+</div>
+<div id="ref-pavlovsky1946_vector_nidality" class="csl-entry" role="listitem">
+Pavlovsky, Evgenii N. 1946. <span>“Osnovy Ucheniia o Prirodnoi Ochagovosti Transmissivnykh Boleznei Cheloveka.”</span> <em>Zhurnal Obshchei Biologii</em> 7 (1): 3–33.
+</div>
+<div id="ref-quintilian_decl13_bees" class="csl-entry" role="listitem">
+Quintilian. 100 AD. <em>Declamatio Maior XIII: Damni per Iniuriam Dati Sit Actio</em>. <a href="https://www.thelatinlibrary.com/quintilian/quintilian.decl.mai13.shtml" class="uri">Https://www.thelatinlibrary.com/quintilian/quintilian.decl.mai13.shtml</a>.
+</div>
+<div id="ref-reddy2024insect_agriculture" class="csl-entry" role="listitem">
+Reddy, Rajesh K. 2024. <span>“Shutting the Gate on Insect-Based Agriculture.”</span> <em>Environmental Law</em> 54: 573–630.
+</div>
+<div id="ref-reddy2025insect_law" class="csl-entry" role="listitem">
+Reddy, Rajesh K. 2025. <span>“Insect Law.”</span> In <em>Elgar Concise Encyclopedia of Animal Law</em>, edited by Joan E. Schaffner. <a href="https://www.elgaronline.com/display/book/9781803923673/chapter54.xml" class="uri">Https://www.elgaronline.com/display/book/9781803923673/chapter54.xml</a>; Edward Elgar Publishing.
+</div>
+<div id="ref-science2018insectallies" class="csl-entry" role="listitem">
+<span class="nocase">Reeves, R. G. et al.</span> 2018. <span>“Agricultural Research, or a New Bioweapon System? (DARPA Insect Allies).”</span> <em>Science</em>.
+</div>
+<div id="ref-rethink_farmed_insects" class="csl-entry" role="listitem">
+Rethink Priorities. 2026. <em>Insects Raised for Food and Feed</em>. <a href="https://rethinkpriorities.org/research-area/insects-raised-for-food-and-feed/" class="uri">Https://rethinkpriorities.org/research-area/insects-raised-for-food-and-feed/</a>.
+</div>
+<div id="ref-rose1985possession_property" class="csl-entry" role="listitem">
+Rose, Carol M. 1985. <span>“Possession as the Origin of Property.”</span> <em>The University of Chicago Law Review</em> 52 (1): 73–88. <a href="https://doi.org/10.2307/1599571">https://doi.org/10.2307/1599571</a>.
+</div>
+<div id="ref-rowe2025insect_ai_personhood" class="csl-entry" role="listitem">
+Rowe, Lizzie. 2025. <span>“Insects, AI Systems, and the Future of Legal Personhood.”</span> <em>Animal Law Review</em>.
+</div>
+<div id="ref-russian_entomological_society1864_charter" class="csl-entry" role="listitem">
+Russian Entomological Society. 1864. <em>Ustav Russkogo Entomologicheskogo Obshchestva</em>. <a href="https://docs.historyrussia.org/ru/nodes/428505-1864-yanvarya-3-ustav-russkogo-entomologicheskogo-obschestva" class="uri">Https://docs.historyrussia.org/ru/nodes/428505-1864-yanvarya-3-ustav-russkogo-entomologicheskogo-obschestva</a>.
+</div>
+<div id="ref-lex_salica_bees" class="csl-entry" role="listitem">
+Salian Franks. 507 AD. <em>Lex Salica: De Apibus Furatis</em>. <a href="https://archive.org/stream/lexsalica00sali/lexsalica00sali_djvu.txt" class="uri">Https://archive.org/stream/lexsalica00sali/lexsalica00sali_djvu.txt</a>.
+</div>
+<div id="ref-sanchezbayo2019" class="csl-entry" role="listitem">
+Sánchez-Bayo, Francisco, and Kris A. G. Wyckhuys. 2019. <span>“Worldwide Decline of the Entomofauna: A Review of Its Drivers.”</span> <em>Biological Conservation</em>.
+</div>
+<div id="ref-selden1618_tithes_bees" class="csl-entry" role="listitem">
+Selden, John. 1618. <em>The Historie of Tithes: De Apibus</em>. <a href="https://archive.org/download/bim_early-english-books-1475-1640_the-historie-of-tithes-_selden-john_1618/bim_early-english-books-1475-1640_the-historie-of-tithes-_selden-john_1618_djvu.txt" class="uri">Https://archive.org/download/bim_early-english-books-1475-1640_the-historie-of-tithes-_selden-john_1618/bim_early-english-books-1475-1640_the-historie-of-tithes-_selden-john_1618_djvu.txt</a>.
+</div>
+<div id="ref-shirey2025invertebrate_esa" class="csl-entry" role="listitem">
+Shirey, Vaughn M., Jayme M. M. Lewthwaite, Ann Marie Gawel, and Laura Melissa Guzman. 2025. <span>“50 Years of Invertebrate Conservation under the United States Endangered Species Act–History and Threats to Species.”</span> <em>Frontiers in Conservation Science</em> 6: 1505451. <a href="https://doi.org/10.3389/fcosc.2025.1505451">https://doi.org/10.3389/fcosc.2025.1505451</a>.
+</div>
+<div id="ref-desouzavalente2025invertebrate_sentience" class="csl-entry" role="listitem">
+Souza Valente, Cecilia de. 2025. <span>“Rethinking Sentience: Invertebrates as Worthy of Moral Consideration.”</span> <em>Journal of Agricultural and Environmental Ethics</em> 38 (1): 3. <a href="https://doi.org/10.1007/s10806-024-09940-2">https://doi.org/10.1007/s10806-024-09940-2</a>.
+</div>
+<div id="ref-bwc1972" class="csl-entry" role="listitem">
+States Parties to the Biological Weapons Convention. 1972. <em>Convention on the Prohibition of Biological and Toxin Weapons</em>. <a href="https://disarmament.unoda.org/biological-weapons/" class="uri">Https://disarmament.unoda.org/biological-weapons/</a>.
+</div>
+<div id="ref-stone1972trees" class="csl-entry" role="listitem">
+Stone, Christopher D. 1972. <span>“Should Trees Have Standing? Toward Legal Rights for Natural Objects.”</span> <em>Southern California Law Review</em> 45: 450–501.
+</div>
+<div id="ref-depth_westerfield" class="csl-entry" role="listitem">
+Supreme Court of California. 2019. <em>People v. Westerfield, S112691</em>. <a href="https://www.courts.ca.gov/opinions/archive/S112691.PDF">https://www.courts.ca.gov/opinions/archive/S112691.PDF</a>.
+</div>
+<div id="ref-auker1996" class="csl-entry" role="listitem">
+Supreme Court of Pennsylvania. 1996. <em>Commonwealth v. Auker, 545 Pa. 521</em>. <a href="https://law.justia.com/cases/pennsylvania/supreme-court/1996/545-pa-521-0.html" class="uri">Https://law.justia.com/cases/pennsylvania/supreme-court/1996/545-pa-521-0.html</a>.
+</div>
+<div id="ref-tahc_nws2026" class="csl-entry" role="listitem">
+Texas Animal Health Commission. 2026. <em>New World Screwworms</em>. <a href="https://www.tahc.texas.gov/emergency/nws.html" class="uri">Https://www.tahc.texas.gov/emergency/nws.html</a>.
+</div>
+<div id="ref-caseofswans1592" class="csl-entry" role="listitem">
+<em>The Case of Swans, 77 ER 435</em>. 1592. <a href="https://www.bailii.org/ew/cases/EWHC/KB/1592/J93.html" class="uri">Https://www.bailii.org/ew/cases/EWHC/KB/1592/J93.html</a>.
+</div>
+<div id="ref-guardian_hornet" class="csl-entry" role="listitem">
+The Guardian. 2024. <em>’Murder Hornet’ Eradicated in the US</em>. <a href="https://www.theguardian.com/us-news/2024/dec/19/murder-hornet-eradicated-us-washington" class="uri">Https://www.theguardian.com/us-news/2024/dec/19/murder-hornet-eradicated-us-washington</a>.
+</div>
+<div id="ref-tomberlin2011roadmap" class="csl-entry" role="listitem">
+Tomberlin, Jeffery K., Rachel Mohr, M. Eric Benbow, Aaron M. Tarone, and Sherah VanLaerhoven. 2011. <span>“A Roadmap for Bridging Basic and Applied Research in Forensic Entomology.”</span> <em>Annual Review of Entomology</em> 56: 401–21. <a href="https://doi.org/10.1146/annurev-ento-051710-103143">https://doi.org/10.1146/annurev-ento-051710-103143</a>.
+</div>
+<div id="ref-sobornoe_ulozhenie1649_bees" class="csl-entry" role="listitem">
+Tsardom of Russia. 1649. <em>Sobornoe Ulozhenie: Chapter x, Articles 218–219, on Bees and Bee Trees</em>. <a href="https://www.hist.msu.ru/ER/Etext/1649/10.htm" class="uri">Https://www.hist.msu.ru/ER/Etext/1649/10.htm</a>.
+</div>
+<div id="ref-uisin2026_yuce" class="csl-entry" role="listitem">
+Uisin, Aset. 2026. <em>YuCe: A Deterministic Evidence Control Kernel for AI Agent Teams (V0.3.1)</em>. <a href="https://github.com/OrganeticSphere/yuce" class="uri">Https://github.com/OrganeticSphere/yuce</a>.
+</div>
+<div id="ref-uksentience2022" class="csl-entry" role="listitem">
+UK Parliament. 2022. <em>Animal Welfare (Sentience) Act 2022 (c. 22)</em>. <a href="https://www.legislation.gov.uk/ukpga/2022/22/contents/enacted" class="uri">Https://www.legislation.gov.uk/ukpga/2022/22/contents/enacted</a>.
+</div>
+<div id="ref-destructive_insects1877" class="csl-entry" role="listitem">
+United Kingdom Parliament. 1877. <em>Destructive Insects Act 1877, 40 &amp; 41 Vict. C. 68</em>. <a href="https://www.legislation.gov.uk/ukpga/Vict/40-41/68/pdfs/ukpga_18770068_en.pdf" class="uri">Https://www.legislation.gov.uk/ukpga/Vict/40-41/68/pdfs/ukpga_18770068_en.pdf</a>.
+</div>
+<div id="ref-uk_plant_health1967" class="csl-entry" role="listitem">
+United Kingdom Parliament. 1967. <em>Plant Health Act 1967, c. 8</em>. <a href="https://www.legislation.gov.uk/ukpga/1967/8" class="uri">Https://www.legislation.gov.uk/ukpga/1967/8</a>.
+</div>
+<div id="ref-methods_doj_foia_scope" class="csl-entry" role="listitem">
+United States Department of Justice. 2026. <em>Department of Justice Freedom of Information Act Reference Guide</em>. <a href="https://www.justice.gov/oip/department-justice-freedom-information-act-reference-guide">https://www.justice.gov/oip/department-justice-freedom-information-act-reference-guide</a>.
+</div>
+<div id="ref-lacey42" class="csl-entry" role="listitem">
+U.S. Congress. 1900. <em>Lacey Act Injurious-Species Provision, 18 u.s.c. <span>§</span> 42</em>.
+</div>
+<div id="ref-federal_insecticide1910" class="csl-entry" role="listitem">
+U.S. Congress. 1910. <em>Federal Insecticide Act of 1910, 36 Stat. 331</em>. <a href="https://www.govinfo.gov/link/statute/36/331" class="uri">Https://www.govinfo.gov/link/statute/36/331</a>.
+</div>
+<div id="ref-plant_quarantine1912" class="csl-entry" role="listitem">
+U.S. Congress. 1912. <em>Plant Quarantine Act of 1912, 37 Stat. 315</em>. <a href="https://www.govinfo.gov/link/statute/37/315" class="uri">Https://www.govinfo.gov/link/statute/37/315</a>.
+</div>
+<div id="ref-honeybee1922" class="csl-entry" role="listitem">
+U.S. Congress. 1922. <em>Honeybee Act of 1922, 7 u.s.c. <span>§</span><span>§</span> 281–286</em>.
+</div>
+<div id="ref-ffdca342" class="csl-entry" role="listitem">
+U.S. Congress. 1938. <em>Federal Food, Drug, and Cosmetic Act, 21 u.s.c. <span>§</span> 342 (Adulteration)</em>.
+</div>
+<div id="ref-usc16_1532" class="csl-entry" role="listitem">
+U.S. Congress. 1973a. <em>16 u.s.c. <span>§</span> 1532 (Definitions; "Fish or Wildlife")</em>. <a href="https://www.law.cornell.edu/uscode/text/16/1532" class="uri">Https://www.law.cornell.edu/uscode/text/16/1532</a>.
+</div>
+<div id="ref-esa1973" class="csl-entry" role="listitem">
+U.S. Congress. 1973b. <em>Endangered Species Act of 1973, 16 u.s.c. <span>§</span> 1531 et Seq.</em>
+</div>
+<div id="ref-usc7_7712" class="csl-entry" role="listitem">
+U.S. Congress. 2000a. <em>7 u.s.c. <span>§</span> 7712 (Prohibition and Quarantine Authority)</em>. <a href="https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title7-section7712" class="uri">Https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title7-section7712</a>.
+</div>
+<div id="ref-ppa2000" class="csl-entry" role="listitem">
+U.S. Congress. 2000b. <em>Plant Protection Act, 7 u.s.c. <span>§</span><span>§</span> 7701–7786</em>. <a href="https://www.law.cornell.edu/uscode/text/7/chapter-104" class="uri">Https://www.law.cornell.edu/uscode/text/7/chapter-104</a>.
+</div>
+<div id="ref-agbioterror2002" class="csl-entry" role="listitem">
+U.S. Congress. 2002. <em>Agricultural Bioterrorism Protection Act of 2002, 7 u.s.c. <span>§</span> 8401</em>.
+</div>
+<div id="ref-oxitec_epa" class="csl-entry" role="listitem">
+U.S. Environmental Protection Agency. 2020. <em>Oxitec OX5034 Mosquito Experimental Use Permit</em>. <a href="https://www.epa.gov" class="uri">Https://www.epa.gov</a>.
+</div>
+<div id="ref-epa_ge_mosquito_sap2025" class="csl-entry" role="listitem">
+U.S. Environmental Protection Agency. 2025. <em>EPA Releases Documents on Genetically Engineered Mosquitoes for Public Comment and Peer Review</em>. <a href="https://www.epa.gov/pesticides/epa-releases-documents-genetically-engineered-mosquitoes-public-comment-and-peer-review" class="uri">Https://www.epa.gov/pesticides/epa-releases-documents-genetically-engineered-mosquitoes-public-comment-and-peer-review</a>.
+</div>
+<div id="ref-epa_ge_mosquito_factcheck2026" class="csl-entry" role="listitem">
+U.S. Environmental Protection Agency. 2026. <em>FACT CHECK: The Release of Genetically Engineered Mosquitoes Is Not Authorized by EPA</em>. <a href="https://www.epa.gov/newsreleases/fact-check-release-genetically-engineered-mosquitoes-not-authorized-epa" class="uri">Https://www.epa.gov/newsreleases/fact-check-release-genetically-engineered-mosquitoes-not-authorized-epa</a>.
+</div>
+<div id="ref-fws2024monarch" class="csl-entry" role="listitem">
+U.S. Fish and Wildlife Service. 2024. <em>Proposed Listing of the Monarch Butterfly</em>. <a href="https://www.fws.gov/species/monarch-butterfly-danaus-plexippus" class="uri">Https://www.fws.gov/species/monarch-butterfly-danaus-plexippus</a>.
+</div>
+<div id="ref-fws_monarch_status" class="csl-entry" role="listitem">
+U.S. Fish and Wildlife Service. 2026. <em>Save the Monarch Butterfly: Status and Proposed Listing Process</em>. <a href="https://www.fws.gov/initiative/pollinators/save-monarch" class="uri">Https://www.fws.gov/initiative/pollinators/save-monarch</a>.
+</div>
+<div id="ref-fda_cpg_wheat_filth1988" class="csl-entry" role="listitem">
+U.S. Food and Drug Administration. 1988. <em>CPG Sec. 578.300 Wheat: Adulteration by Insect and Rodent Filth</em>. <a href="https://www.hhs.gov/guidance/document/cpg-sec-578300-wheat-adulteration-insect-and-rodent-filth" class="uri">Https://www.hhs.gov/guidance/document/cpg-sec-578300-wheat-adulteration-insect-and-rodent-filth</a>.
+</div>
+<div id="ref-fda_defect_levels" class="csl-entry" role="listitem">
+U.S. Food and Drug Administration. 2018. <em>Food Defect Levels Handbook</em>. <a href="https://www.fda.gov/food/ingredients-additives-gras-packaging-guidance-documents-regulatory-information/food-defect-levels-handbook" class="uri">Https://www.fda.gov/food/ingredients-additives-gras-packaging-guidance-documents-regulatory-information/food-defect-levels-handbook</a>.
+</div>
+<div id="ref-depth_phsmou" class="csl-entry" role="listitem">
+U.S. Public Health Service and E. I. du Pont de Nemours and Company. n.d. <em>Memorandum of Understanding Concerning OncoMouse</em>. <a href="https://www.techtransfer.nih.gov/sites/default/files/documents/pdfs/oncomouse.pdf">https://www.techtransfer.nih.gov/sites/default/files/documents/pdfs/oncomouse.pdf</a>.
+</div>
+<div id="ref-chakrabarty1980" class="csl-entry" role="listitem">
+U.S. Supreme Court. 1980. <em>Diamond v. Chakrabarty, 447 u.s. 303</em>.
+</div>
+<div id="ref-daubert1993" class="csl-entry" role="listitem">
+U.S. Supreme Court. 1993. <em>Daubert v. Merrell Dow Pharmaceuticals, Inc., 509 u.s. 579</em>. <a href="https://supreme.justia.com/cases/federal/us/509/579/" class="uri">Https://supreme.justia.com/cases/federal/us/509/579/</a>.
+</div>
+<div id="ref-sweethome1995" class="csl-entry" role="listitem">
+U.S. Supreme Court. 1995. <em>Babbitt v. Sweet Home Chapter of Communities for a Great Oregon, 515 u.s. 687</em>.
+</div>
+<div id="ref-kumho1999" class="csl-entry" role="listitem">
+U.S. Supreme Court. 1999. <em>Kumho Tire Co. V. Carmichael, 526 u.s. 137</em>.
+</div>
+<div id="ref-aphis_slf" class="csl-entry" role="listitem">
+USDA APHIS. 2026. <em>Spotted Lanternfly</em>. <a href="https://www.aphis.usda.gov/plant-pests-diseases/slf" class="uri">Https://www.aphis.usda.gov/plant-pests-diseases/slf</a>.
+</div>
+<div id="ref-usda_awa2026" class="csl-entry" role="listitem">
+USDA National Agricultural Library. 2026. <em>Animal Welfare Act</em>. <a href="https://www.nal.usda.gov/animal-health-and-welfare/animal-welfare-act" class="uri">Https://www.nal.usda.gov/animal-health-and-welfare/animal-welfare-act</a>.
+</div>
+<div id="ref-utah_hb138_2025" class="csl-entry" role="listitem">
+Utah Legislature. 2025. <em>H.b. 138 Food Amendments</em>. <a href="https://le.utah.gov/~2025/bills/static/HB0138.html" class="uri">Https://le.utah.gov/~2025/bills/static/HB0138.html</a>.
+</div>
+<div id="ref-uvarov1921_locusta_phase" class="csl-entry" role="listitem">
+Uvarov, Boris P. 1921. <span>“A Revision of the Genus Locusta, l. (= Pachytylus, Fieb.), with a New Theory as to the Periodicity and Migrations of Locusts.”</span> <em>Bulletin of Entomological Research</em> 12: 135–63.
+</div>
+<div id="ref-virginia_assembly1619_mulberry" class="csl-entry" role="listitem">
+Virginia General Assembly. 1619. <em>Acts of the First General Assembly of Virginia: Plantation of Mulberry Trees and Silke-Flaxe</em>. <a href="https://www.gutenberg.org/cache/epub/45757/pg45757-images.html" class="uri">Https://www.gutenberg.org/cache/epub/45757/pg45757-images.html</a>.
+</div>
+<div id="ref-virginia_mulberry1658" class="csl-entry" role="listitem">
+Virginia Grand Assembly. 1658. <em>Act VIII: Concerning Planting of Mullberry Trees</em>. <a href="https://archive.org/details/statutesatlargeb01virg" class="uri">Https://archive.org/details/statutesatlargeb01virg</a>.
+</div>
+<div id="ref-wagner2021insectdecline" class="csl-entry" role="listitem">
+Wagner, David L., Eliza M. Grames, Matthew L. Forister, May R. Berenbaum, and David Stopak. 2021. <span>“Insect Decline in the Anthropocene: Death by a Thousand Cuts.”</span> <em>Proceedings of the National Academy of Sciences</em> 118 (2): e2023989118. <a href="https://doi.org/10.1073/pnas.2023989118">https://doi.org/10.1073/pnas.2023989118</a>.
+</div>
+<div id="ref-pnas2026insects" class="csl-entry" role="listitem">
+Walsh, Wes, and Laura L. Figueroa. 2026. <span>“Data Deficiency, Taxonomic Bias, and Economic Interests Curtail Insect and Arachnid Conservation in the United States.”</span> <em>Proceedings of the National Academy of Sciences</em> 123 (10): e2522779123. <a href="https://doi.org/10.1073/pnas.2522779123">https://doi.org/10.1073/pnas.2522779123</a>.
+</div>
+<div id="ref-who_gm_mosquitoes2021" class="csl-entry" role="listitem">
+World Health Organization. 2021. <em>WHO Issues New Guidance for Research on Genetically Modified Mosquitoes to Fight Malaria and Other Vector-Borne Diseases</em>. <a href="https://www.who.int/news/item/19-05-2021-who-issues-new-guidance-for-research-on-genetically-modified-mosquitoes-to-fight-malaria-and-other-vector-borne-diseases" class="uri">Https://www.who.int/news/item/19-05-2021-who-issues-new-guidance-for-research-on-genetically-modified-mosquitoes-to-fight-malaria-and-other-vector-borne-diseases</a>.
+</div>
+<div id="ref-woah_vector_surveillance" class="csl-entry" role="listitem">
+World Organisation for Animal Health. 2026. <em>Terrestrial Animal Health Code Chapter 1.5: Surveillance for Arthropod Vectors of Animal Diseases</em>. <a href="https://www.woah.org/fileadmin/Home/eng/Health_standards/tahc/current/en_chapitre_surveillance_vector.htm" class="uri">Https://www.woah.org/fileadmin/Home/eng/Health_standards/tahc/current/en_chapitre_surveillance_vector.htm</a>.
+</div>
+<div id="ref-ziety2026_insect_farming_barriers" class="csl-entry" role="listitem">
+Ziety, Jakub Jan, Elzbieta Malgorzata Zebek, Ewelina Olba-Ziety, Michal Krzyzaniak, and Mariusz Jerzy Stolarski. 2026. <span>“Identification of Legal Barriers to the Rearing and Processing of Insects in the EU: Implications Based on a Case Study.”</span> <em>Insects</em> 17 (3): 319. <a href="https://doi.org/10.3390/insects17030319">https://doi.org/10.3390/insects17030319</a>.
+</div>
+</div>
+</main>
+</body>
+</html>

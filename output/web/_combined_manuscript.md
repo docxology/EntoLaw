@@ -1,3 +1,7 @@
+```{=html}
+<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-0-start-->
+```
+
 ```{=latex}
 \thispagestyle{empty}
 \setlength{\parskip}{0pt}
@@ -6,39 +10,33 @@
 \scriptsize
 ```
 
-```{=latex}
-\section*{BEGINNING OF TRANSMISSION}\label{beginning-of-transmission}
-```
+# BEGINNING OF TRANSMISSION {#beginning-of-transmission .unnumbered .unlisted}
 
 **State:** unpublished / pending pairing
 
 **Pairing:** pending — unresolved:
-- ✗ GitHub release URL: `pending`
-- ✗ PDF SHA-256: `pending`
 
-```{=latex}
-\subsubsection*{Release metadata}
-```
+- GitHub release URL: `pending`
+- PDF SHA-256: `pending`
+
+### Release metadata {.unnumbered .unlisted}
 
 | Field | Value |
 | --- | --- |
 | Title | Entomological Law |
-| Version | 1.0.0 |
+| Version | 1.1.0 |
 | Concept DOI | 10.5281/zenodo.21137276 |
 | GitHub | docxology/EntoLaw |
 | Zenodo | [https://zenodo.org/records/21137276](https://zenodo.org/records/21137276) |
 | SHA-256 | pending |
 | SHA-512 | pending |
 
-```{=latex}
-\subsubsection*{How to verify}
-```
+### How to verify {.unnumbered .unlisted}
 
 - Scan **Integrity** QR and compare the embedded SHA-256 prefix to the table above.
 - Scan **Zenodo** / **GitHub** QR codes and confirm they resolve to this release pairing.
 - Full hashes and structured fields: `../data/transmission_manifest.json`.
 
-![Integrity QR strip](../figures/transmission_integrity_strip.png){width=98%}
 
 Structured manifest: `../data/transmission_manifest.json`
 
@@ -52,11 +50,19 @@ Structured manifest: `../data/transmission_manifest.json`
 
 <!-- BEGINNING OF TRANSMISSION -->
 
+```{=html}
+<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-0-end-->
+```
+
 
 
 ---
 
 
+
+```{=html}
+<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-1-start-->
+```
 
 # Abstract: A Source-Anchored Map of Entomological Law {#sec:abstract}
 
@@ -72,12 +78,15 @@ A selected chronology and entity index from the public case, patent, agreement a
 
 **Selected chronology (4 event rows)**
 
-- 1988-04-12 (day, reported) — Patent and agreement — Transgenic-mammal patent issued — source Targeted public reading ledger.
-- 1999-07-01 (day, reported) — Patent and agreement — PHS and DuPont agreement effective — source Targeted public reading ledger.
-- 2019-02-04 (day, reported) — Court opinions — Westerfield appellate opinion — source Targeted public reading ledger.
-- 2022-05-31 (day, reported) — Court opinions — Almond Alliance appellate opinion — source Targeted public reading ledger.
+**Patent and agreement (2 events)**
+- 1988-04-12 (day, reported) — Transgenic-mammal patent issued — source Targeted public reading ledger.
+- 1999-07-01 (day, reported) — PHS and DuPont agreement effective — source Targeted public reading ledger.
 
-Rows follow the start of each stated date interval. Spacing is ordinal. The order of overlapping intervals is uncertain. Undated rows are separate.
+**Court opinions (2 events)**
+- 2019-02-04 (day, reported) — Westerfield appellate opinion — source Targeted public reading ledger.
+- 2022-05-31 (day, reported) — Almond Alliance appellate opinion — source Targeted public reading ledger.
+
+Rows within one lane follow the start of each stated date interval; spacing is ordinal and the order of overlapping intervals is uncertain. Undated rows close their lane.
 
 **Selected entities by evidence role (7 rows)**
 
@@ -91,11 +100,19 @@ Rows follow the start of each stated date interval. Spacing is ordinal. The orde
 
 The dates and actor labels describe curated records and leave biological categories, method validity and current legal treatment outside scope.
 
+```{=html}
+<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-1-end-->
+```
+
 
 
 ---
 
 
+
+```{=html}
+<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-2-start-->
+```
 
 # Mapping Entomological Law: Roles, Evidence, and Limits {#sec:introduction}
 
@@ -122,13 +139,13 @@ The field has no master statute and no single agency, yet it coheres. Its organi
 | Moral patient | Emerging welfare & sentience law | Can an insect be wronged? |
 | Weapon | International humanitarian law & biosecurity | May insects be used in war? |
 
-![The 8 registered legal roles an insect can occupy in this release, with the case, statute, species, and milestone evidence encoded for each. Read as: the field is not one doctrine but a set of recurring legal positions that biology can trigger. Why it matters: the figure sets the manuscript's organizing grammar before the doctrinal sections specialize it. Provenance: `src/roles.py` and `src.metrics.role_coverage_matrix()`. Caveat: counts describe the encoded registries, not the entirety of each legal sub-field.](../figures/roles_overview.png){#fig:roles_overview width=95%}
+![The 8 registered legal roles an insect can occupy in this release, with the case, statute, species, and milestone evidence encoded for each. Read as: the field is not one doctrine but a set of recurring legal positions that biology can trigger. Why it matters: the figure sets the manuscript's organizing grammar before the doctrinal sections specialize it. Provenance: `src/roles.py` and `src.metrics.role_coverage_matrix()`. Caveat: counts describe the encoded registries, not the entirety of each legal sub-field.](../../output/figures/roles_overview.png){#fig:roles_overview width=95%}
 
 ## How the roles cohere: a preview
 
 The 8 roles above are not silos; the registry also encodes 5 recurring themes that cut across them, and that synthesis is worth seeing before the per-role sections rather than only after them. The network below previews the connective tissue @sec:interconnections unpacks in full: it is the map the rest of this reference keeps returning to, so it is placed here as an orientation figure rather than left to surface only at the end.
 
-![Network of the 5 recurring themes that link the legal roles — the definitional problem, the expert-testimony bridge, the biotechnology pivot, the property/conservation mirror, and the ancient/modern rhyme. Edge bundles share a theme colour. Read as: category changes, not species names, are what move a dispute from one legal regime into another. Provenance: `src/interconnections.py`. Why it matters: the synthesis depends on transfers among categories rather than parallel lists of topics. Caveat: the graph encodes declared thematic links, not statistical association.](../figures/role_interconnections.png){#fig:role_interconnections width=85%}
+![Network of the 5 recurring themes that link the legal roles — the definitional problem, the expert-testimony bridge, the biotechnology pivot, the property/conservation mirror, and the ancient/modern rhyme. Edge bundles share a theme colour. Read as: category changes, not species names, are what move a dispute from one legal regime into another. Provenance: `src/interconnections.py`. Why it matters: the synthesis depends on transfers among categories rather than parallel lists of topics. Caveat: the graph encodes declared thematic links, not statistical association.](../../output/figures/role_interconnections.png){#fig:role_interconnections width=85%}
 
 ## Why the registry comes first
 
@@ -138,15 +155,19 @@ A typical survey of this material mixes prose summaries of statutes with anecdot
 
 The field is old in more than one way. Its property lineage now reaches back before Rome: the Hittite Laws tariff stolen bees and bee hives, Mishnah Bava Batra treats bees as both beehive property and neighbor-law risk, and Roman law then turns swarms into the classic problem of wildness, sight, and pursuit [@hittite_laws_bees; @mishnah_bava_batra2_10_bees; @mishnah_bava_batra5_3_beehive; @justinian533; @justinian_digest41]. That lineage also passes through successor-kingdom and East Slavic tariff law: the Salic Law makes stolen bees a named theft subject, Rothari's Lombard code distinguishes an apiary vessel from bees taken out of a marked tree, and *Ruskaia Pravda* protects bort signs, bee trees, and removed bees as legally priced forest-apiculture injuries [@lex_salica_bees; @edictum_rothari_bees; @ruskaia_pravda_bees]. Muscovite law then makes the valuation still more granular: the 1649 *Sobornoe Ulozhenie* separately prices bee trees with and without bees, removed colonies, stolen hives, and deliberate destruction [@sobornoe_ulozhenie1649_bees]. Medieval English restatements such as *Fleta* then carry the occupation problem forward, while the evidentiary lineage begins with the 1235 Sickle Murder recounted by Song Ci in *The Washing Away of Wrongs* (1247), where flies settling on an apparently clean blade exposed invisible blood and forced a confession; the claim is bound here both to a Library of Congress record for the Chinese text and to McKnight's scholarly English translation [@fleta1290_bees; @songci1247; @songci_mcknight1981]. Its product-law lineage is old as well: early colonial instruments treated mulberries, silk inputs, silks, and wax as objects of public economic policy rather than merely private agricultural choices [@virginia_assembly1619_mulberry; @carolina_charter1663_silks_wax]. A Russian and Russian-Imperial threat-law lineage also begins before professional society infrastructure: a 1749 Senate decree made locust extermination a provincial administrative duty, Pallas's 1781 *Icones Insectorum* made insects of Russia and Siberia a taxonomic object, and later the chartered Russian Entomological Society, Keppen's harmful-insect compendium, and Danilevsky's phylloxera commission report show insect expertise entering administrative governance before modern plant-health law [@russian_senate1749_locust_belgorod; @pallas1781_icones_insectorum; @russian_entomological_society1864_charter; @keppen1881_harmful_insects; @danilevsky1882_phylloxera]. From there the registry traces 44 milestones across 3676 years — bee property, medieval animal trials, colonial silk policy, succession-based time-of-death estimation, eighteenth- and nineteenth-century pest administration, twentieth-century conservation and biotechnology statutes, and twenty-first-century sentience and gene-drive debates shown in the timeline figure.
 
-![Selected milestones of entomological law across the 3676-year span the registry encodes, from early bee-theft and bee-property rules to the 2026 monarch-listing suit, coloured by legal role. Read as: old evidentiary and property problems keep reappearing inside new biotechnology, welfare, and conservation disputes. Why it matters: the chronology shows recurrence rather than novelty as the field's basic pattern. Provenance: `src/timeline.py`. Caveat: a selected chronology, not a comprehensive history.](../figures/timeline.png){#fig:timeline width=98%}
+![Selected milestones of entomological law across the 3676-year span the registry encodes, from early bee-theft and bee-property rules to the 2026 monarch-listing suit, coloured by legal role. Read as: old evidentiary and property problems keep reappearing inside new biotechnology, welfare, and conservation disputes. Why it matters: the chronology shows recurrence rather than novelty as the field's basic pattern. Provenance: `src/timeline.py`. Caveat: a selected chronology, not a comprehensive history.](../../output/figures/timeline.png){#fig:timeline width=98%}
 
 The same arc appears twice in this reference, for two different reasons. The timeline above shows the milestones the law itself created; the figure below shows the sources that document them — every bibliography entry with a parseable date, not just the ones that became milestones. Reading the two side by side up front makes an honesty point before any doctrinal argument starts: the evidence base is not a thin modern layer with a few decorative antiquities, it has real pre-modern depth, and @sec:methods explains exactly how that bibliography is validated.
 
-![Date distribution for every bibliography entry with a parseable year, split into broad bands and individual source-date strips with pre-1700 and 1700-1999 layers separated from the 2000+ consolidation, including labelled pre-1800 Rus', Muscovite, and Russian-Imperial legal/scientific sources plus pre-1950 Russian and Soviet entomology/legal sources. Read as: EntoLaw's evidence base is anchored by early legal, regulatory, and treatise sources but interpreted through modern scholarship, cases, statutes, and official materials. Why it matters: the figure makes the historical depth of the citation stack visible instead of leaving it implicit in the reference list. Provenance: `docs/manuscript/references.bib` parsed by `legal_informatics.viz_citation_dates`. Caveat: the date is the bibliography year, so modern editions appear at edition date unless the bibliography declares a source-date anchor. The PHS-DuPont memorandum has no stated publication year; it stays n.d. in the bibliography and is not placed on the date axis.](../figures/citation_dates.png){#fig:citation_dates width=95%}
+![Date distribution for every bibliography entry with a parseable year, split into broad bands and individual source-date strips with pre-1700 and 1700-1999 layers separated from the 2000+ consolidation, including labelled pre-1800 Rus', Muscovite, and Russian-Imperial legal/scientific sources plus pre-1950 Russian and Soviet entomology/legal sources. Read as: EntoLaw's evidence base is anchored by early legal, regulatory, and treatise sources but interpreted through modern scholarship, cases, statutes, and official materials. Why it matters: the figure makes the historical depth of the citation stack visible instead of leaving it implicit in the reference list. Provenance: `docs/manuscript/references.bib` parsed by `legal_informatics.viz_citation_dates`. Caveat: the date is the bibliography year, so modern editions appear at edition date unless the bibliography declares a source-date anchor. The PHS-DuPont memorandum has no stated publication year; it stays n.d. in the bibliography and is not placed on the date axis.](../../output/figures/citation_dates.png){#fig:citation_dates width=95%}
 
 ## Boundaries of the field map
 
 This reference is a map, not a treatise. The registries are curated to anchor each role with its leading authorities, not to enumerate every decision, instrument, or species; the figures throughout describe the *encoded registries*, and their captions state that scope explicitly. Sections @sec:witness through @sec:weapon treat each role in turn; @sec:interconnections revisits the synthesis figure above in full, theme by theme; and @sec:methods documents the reproducibility contract, the claim ledger, and the honesty boundary behind the citation-date figure above.
+
+```{=html}
+<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-2-end-->
+```
 
 
 
@@ -154,13 +175,17 @@ This reference is a map, not a treatise. The registries are curated to anchor ea
 
 
 
+```{=html}
+<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-3-start-->
+```
+
 # The Insect as Witness: Forensic Entomology in Court {#sec:witness}
 
 Forensic entomology is the oldest evidentiary and most legally mature corner of the field: the use of arthropod evidence — chiefly necrophagous blow flies (Calliphoridae) colonizing remains — to estimate the **post-mortem interval (PMI)**, detect corpse movement, prove neglect, and recover toxicology from larvae. Of the 8 legal roles, the witness role is the most case-driven: 5 of the roles carry modern reporter case law, and the witness role alone accounts for 6 of the 18 registered case and patent entries, as shown in the case-by-role and jurisdiction figures.
 
-![The 18 curated case and patent entries grouped by their registered legal role. This mixed frame includes judicial decisions, an administrative patent appeal and an issued patent. Read as: composition of the selected registry, not litigation rates or doctrinal prevalence. Why it matters: different instrument types require separate legal-effect analysis. Provenance: `src/cases.py` via `src.metrics`. Caveat: an empty role is no evidence that relevant law or records do not exist.](../figures/cases_by_role.png){#fig:cases_by_role width=85%}
+![The 18 curated case and patent entries grouped by their registered legal role. This mixed frame includes judicial decisions, an administrative patent appeal and an issued patent. Read as: composition of the selected registry, not litigation rates or doctrinal prevalence. Why it matters: different instrument types require separate legal-effect analysis. Provenance: `src/cases.py` via `src.metrics`. Caveat: an empty role is no evidence that relevant law or records do not exist.](../../output/figures/cases_by_role.png){#fig:cases_by_role width=85%}
 
-![The selected case and patent entries by their declared jurisdiction, including court systems and the U.S. patent system. Read as: registry composition; an issued patent and a court judgment are not equivalent legal acts. Why it matters: no frequency of litigation or common rule is inferred from this grouping. Provenance: `src/cases.py`. Caveat: the selected frame supplies neither an exhaustive doctrinal census nor a uniform judicial-holding denominator.](../figures/cases_by_jurisdiction.png){#fig:cases_by_jurisdiction width=80%}
+![The selected case and patent entries by their declared jurisdiction, including court systems and the U.S. patent system. Read as: registry composition; an issued patent and a court judgment are not equivalent legal acts. Why it matters: no frequency of litigation or common rule is inferred from this grouping. Provenance: `src/cases.py`. Caveat: the selected frame supplies neither an exhaustive doctrinal census nor a uniform judicial-holding denominator.](../../output/figures/cases_by_jurisdiction.png){#fig:cases_by_jurisdiction width=80%}
 
 ## From larvae to minimum postmortem interval
 
@@ -178,17 +203,25 @@ The registry pins the field's evidentiary arc from the 1235 Sickle Murder forwar
 
 Certification in North America runs through the American Board of Forensic Entomology (ABFE) [@abfe_cert]. The registry encodes 4 forensic-entomology institutions, including the ABFE, the European Association for Forensic Entomology (EAFE), the North American Forensic Entomology Association (NAFEA), and the National Institute of Standards and Technology (NIST) Organization of Scientific Area Committees (OSAC) task group. The National Research Council's 2009 report discusses the scientific basis of forensic methods, validation and performance, error assessment, peer review and bias [@nas2009forensic]. The targeted publisher extracts support those methodological concerns; they establish no comparative validation ranking for entomology against pattern-matching disciplines. In this project, a review should record which biological model was validated, under what conditions, with what uncertainty and how it was applied. No current field-wide level of compliance with those requirements is established here. EAFE's peer-reviewed best-practice guideline and field-wide research roadmaps frame the remaining work as a chain-of-custody, sampling, preservation, identification, reporting, and basic-to-applied research problem rather than a single admissibility rule [@amendt2007bestpractice; @tomberlin2011roadmap]. Recent global case-report scholarship makes the same point in procedural form: forensic entomology needs comparable reports because litigation turns on whether biological inference can be audited after the fact [@kotze2021case_report]. OSAC's proposed standard for collecting and preserving terrestrial entomological evidence makes the same standardization frontier concrete, shifting the problem from whether protocols can be specified to how consistently investigators apply them [@osac2025entomological_evidence].
 
+```{=html}
+<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-3-end-->
+```
+
 
 
 ---
 
 
 
+```{=html}
+<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-4-start-->
+```
+
 # The Insect as Threat: Quarantine, Invasion, and Vector Control {#sec:threat}
 
 Where forensic law asks insects to *speak*, regulatory law tries to *stop them from moving*. The architecture is dense and federal. In the registry the threat role is statute-driven rather than case-driven: it is anchored by 18 instruments spanning the quarantine and public-health categories, summarized in the statutes-by-category figure.
 
-![The 43 registered instruments grouped across 9 structural categories — forensic, quarantine, conservation, property, biotech/IP, food, welfare, public-health, and warfare. Read as: regulation follows the legal problem insects pose, not insect taxonomy itself. Why it matters: it shows why the same organism can move between food, biosecurity, conservation, and weapons law. Provenance: `src/statutes.py` via `src.metrics`. Caveat: a representative backbone, not every instrument in each category.](../figures/statutes_by_category.png){#fig:statutes_by_category width=85%}
+![The 43 registered instruments grouped across 9 structural categories — forensic, quarantine, conservation, property, biotech/IP, food, welfare, public-health, and warfare. Read as: regulation follows the legal problem insects pose, not insect taxonomy itself. Why it matters: it shows why the same organism can move between food, biosecurity, conservation, and weapons law. Provenance: `src/statutes.py` via `src.metrics`. Caveat: a representative backbone, not every instrument in each category.](../../output/figures/statutes_by_category.png){#fig:statutes_by_category width=85%}
 
 ## US quarantine authority and plant-pest movement
 
@@ -212,17 +245,25 @@ The Lacey Act's injurious-species provision at 18 U.S.C. § 42 is a strict-liabi
 
 The same regulatory logic extends to insects as disease vectors. California has operated mosquito-abatement and vector-control districts since 1915 under a statute declaring organized public programs the best protection against vector-borne disease [@ca_vector_hsc2001], and federal mosquito-control funding has been advanced as national public-health law [@asthovector]. International animal-health law adds a standards layer: WOAH's Terrestrial Code includes a chapter on surveillance for arthropod vectors of animal diseases, showing how vector law crosses animal health, human health, and trade [@woah_vector_surveillance]. This vector-control strand is where the threat role brushes against the weapon role of @sec:weapon.
 
+```{=html}
+<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-4-end-->
+```
+
 
 
 ---
 
 
 
+```{=html}
+<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-5-start-->
+```
+
 # The Insect as Protected Subject: Conservation and Recovery Law {#sec:protected}
 
 The mirror image of quarantine law: instead of exterminating insects, the state guarantees their survival. The species registry encodes 6 taxa in the protected role — from the Schaus swallowtail, among the first insects ever listed, to the rusty patched bumble bee, the monarch, and the American burying beetle, summarized in the species-by-role figure.
 
-![The 24 registered taxa grouped by the legal role they illustrate, from forensic blow flies to quarantined pests, listed species, owned honey bees, engineered and edible insects, the trial weevils, and a weaponized flea. Read as: the same biological class can become evidence, asset, enemy, product, or rights candidate depending on legal context. Why it matters: legal role, not species identity alone, determines which institution acts. Provenance: `src/species.py`. Caveat: an illustrative set chosen to anchor each role, not a taxonomic survey.](../figures/species_by_role.png){#fig:species_by_role width=85%}
+![The 24 registered taxa grouped by the legal role they illustrate, from forensic blow flies to quarantined pests, listed species, owned honey bees, engineered and edible insects, the trial weevils, and a weaponized flea. Read as: the same biological class can become evidence, asset, enemy, product, or rights candidate depending on legal context. Why it matters: legal role, not species identity alone, determines which institution acts. Provenance: `src/species.py`. Caveat: an illustrative set chosen to anchor each role, not a taxonomic survey.](../../output/figures/species_by_role.png){#fig:species_by_role width=85%}
 
 ## The ESA definition that reaches arthropods
 
@@ -242,11 +283,19 @@ The Convention on International Trade in Endangered Species of Wild Fauna and Fl
 
 The legal difficulty is that insect value is often infrastructural rather than charismatic. Pollination, pest suppression, nutrient cycling, waste processing, and food-web support are ecological services before they are individualized legal interests, which means law must translate diffuse background work into administrable species, habitat, trade, and take decisions [@losey2006economic_value_insects]. That translation explains why this role touches both property and threat: the same insect can be valuable enough to protect in one setting and disruptive enough to suppress in another.
 
+```{=html}
+<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-5-end-->
+```
+
 
 
 ---
 
 
+
+```{=html}
+<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-6-start-->
+```
 
 # The Insect as Property: Bees, Specimens, and Qualified Possession {#sec:property}
 
@@ -268,11 +317,19 @@ The neighbor-injury pattern is much older than modern apiary statutes. Mishnah B
 
 The honeybee one can own and the rusty patched bumble bee the state now protects (@sec:protected) sit on opposite ends of the same *ferae naturae* doctrine — a mirror symmetry taken up directly in @sec:interconnections.
 
+```{=html}
+<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-6-end-->
+```
+
 
 
 ---
 
 
+
+```{=html}
+<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-7-start-->
+```
 
 # The Insect as Invention and Product: Biotech, Food, Feed, and Silk {#sec:invention}
 
@@ -284,7 +341,7 @@ The registry anchors this role in *Diamond v. Chakrabarty*, cited at 447 U.S. 30
 
 ## Engineered mosquitoes and gene drives
 
-The 1986 Coordinated Framework splits jurisdiction over genetically modified insects among the Environmental Protection Agency (EPA), APHIS, and the Food and Drug Administration (FDA) [@coordinated1986]. The flagship case is Oxitec's engineered *Aedes aegypti*, released in the Florida Keys under an EPA experimental-use permit [@oxitec_epa]. WHO guidance now supplies the public-health testing baseline for genetically modified mosquitoes, emphasizing safe, ethical, and rigorous staged evaluation before deployment [@who_gm_mosquitoes2021]. EPA's current pesticide-law posture is correspondingly procedural and risk-pathway specific: its FIFRA Scientific Advisory Panel materials ask how to determine the absence of novel proteins in the saliva of genetically engineered female mosquitoes, while a May 27, 2026 EPA fact check stated that the prior experimental-use permit had expired and that no genetically engineered mosquito releases were then authorized in the United States [@epa_ge_mosquito_sap2025; @epa_ge_mosquito_factcheck2026]. **Gene drives** — constructs that force inheritance through wild populations — are governed by general biosafety and biotechnology instruments rather than a deployment-specific insect regime, a governance mismatch emphasized by early regulatory proposals, consensus reports, and responsible-innovation scholarship [@oye2014gene_drives; @cartagena2000; @nasem2016genedrives; @fisher2018genedrives]. A later implementation review for gene-drive modified mosquitoes sharpens the institutional point: product definition, transboundary movement, market entry, and the role of national, regional, and multinational authorities are design questions, not late-stage paperwork [@james2023gene_drive_policy]. The Sterile Insect Technique underpins the screwworm-eradication program, which re-entered the U.S. legal and veterinary agenda when New World screwworm was confirmed in a calf in Zavala County, Texas, on June 3, 2026; the Texas Animal Health Commission later described an established infested zone, quarantine limits on movement of warm-blooded animals, and joint federal-state surveillance and response work [@tahc_nws2026].
+The 1986 Coordinated Framework splits jurisdiction over genetically modified insects among the Environmental Protection Agency (EPA), APHIS, and the Food and Drug Administration (FDA) [@coordinated1986]. The flagship case is Oxitec's engineered *Aedes aegypti*, released in the Florida Keys under an EPA experimental-use permit [@oxitec_epa]. WHO guidance now supplies the public-health testing baseline for genetically modified mosquitoes, emphasizing safe, ethical, and rigorous staged evaluation before deployment [@who_gm_mosquitoes2021]. EPA's current pesticide-law posture is correspondingly procedural and risk-pathway specific: its FIFRA Scientific Advisory Panel materials ask how to determine the absence of novel proteins in the saliva of genetically engineered female mosquitoes, while a May 27, 2026 EPA fact check stated that the prior experimental-use permit had expired and that no genetically engineered mosquito releases were then authorized in the United States [@epa_ge_mosquito_sap2025; @epa_ge_mosquito_factcheck2026]. **Gene drives** — constructs that force inheritance through wild populations — are governed by general biosafety and biotechnology instruments rather than a deployment-specific insect regime, a governance mismatch emphasized by early regulatory proposals, consensus reports, and responsible-innovation scholarship [@oye2014gene_drives; @cartagena2000; @nasem2016genedrives; @fisher2018genedrives]. A later implementation review for gene-drive modified mosquitoes sharpens the institutional point: product definition, transboundary movement, market entry, and the role of national, regional, and multinational authorities are design questions, not late-stage paperwork [@james2023gene_drive_policy]. The Sterile Insect Technique underpins the screwworm-eradication program, which re-entered the U.S. legal and veterinary agenda when New World screwworm was confirmed in a calf in Zavala County, Texas, on June 3, 2026; the Texas Animal Health Commission later described an established infested zone, movement restrictions requiring prior authorization before moving warm-blooded animals out of an infested zone (initially framed on its emergency page as a quarantine before shifting to movement-restriction wording by July 2026), and joint federal-state surveillance and response work [@tahc_nws2026].
 
 ## Insect food and feed as regulated markets
 
@@ -294,11 +351,19 @@ The EU leads via the Novel Food Regulation, cited at Regulation (EU) 2015/2283, 
 
 Bioprospecting insect venom peptides, antimicrobials, and silk proteins implicates the Nagoya Protocol's sovereignty and benefit-sharing duties [@nagoya2010]. Sericulture is a historically deep regulatory domain in its own right: Virginia's first assembly already made mulberry planting and silk-flax work a legal development duty, Hartlib's Virginian silk-worm pamphlet framed silkworm rearing and mulberry planting as public industry, Virginia's later mulberry-tree act continued that statutory infrastructure, and the Carolina charter treated silks and wax as duty-favored colonial commodities [@virginia_assembly1619_mulberry; @hartlib1655_silkworm; @virginia_mulberry1658; @carolina_charter1663_silks_wax]. Georgia Trustee records show the same administrative impulse in practice, tracking public mulberry nurseries and settler progress in silk culture, while Atlantic-world sericulture scholarship explains why imperial administrators kept trying to make silkworm cultivation a development program [@egmont_georgia_trustees1736; @marsh2020_england_virginia_sericulture; @marsh2020_lower_south_sericulture]. India's Central Silk Board Act continues that pattern by making quality-controlled silkworm biology a matter of statutory public interest [@csb1948]. This domain loops back to conservation (the biotechnology value of species was a Commerce Clause hook in @sec:protected) and forward to welfare (@sec:welfare), since industrial insect farming raises animals at a scale no prior welfare regime contemplated.
 
+```{=html}
+<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-7-end-->
+```
+
 
 
 ---
 
 
+
+```{=html}
+<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-8-start-->
+```
 
 # The Insect as Defendant: Animal Trials and Legal Ritual {#sec:defendant}
 
@@ -312,11 +377,19 @@ The jurist Bartholomew Chassenée built his career defending vermin and wrote th
 
 These trials are not merely curiosities. They separate **procedure** from **personhood** with unusual clarity: the court can stage notice, representation, and sentence around an insect population without deciding that insects possess moral agency or ordinary legal capacity. That is why the defendant role matters to modern law. The 1587 offer of a land preserve for the weevils foreshadows modern **critical-habitat designation** (@sec:protected), and the medieval debate over whether an animal can be a defendant prefigures the modern debate over whether it can be a *rights-holder* (@sec:welfare). Entomological law repeatedly uses legal form to manage biological agency: the insect can be summoned, protected, patented, quarantined, or excluded before the legal system has a stable theory of what kind of subject it is. The defendant role is thus the historical hinge of the field's two most forward-looking questions, a connection drawn out in @sec:interconnections.
 
+```{=html}
+<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-8-end-->
+```
+
 
 
 ---
 
 
+
+```{=html}
+<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-9-start-->
+```
 
 # The Insect as Moral Patient: Sentience, Welfare, and Legal Standing {#sec:welfare}
 
@@ -330,11 +403,19 @@ The pre-2000 baseline was already explicit but cautious: Eisemann and coauthors 
 
 EU law shows the same exclusion. Directive 2010/63/EU, governing animals in scientific procedures, systematically leaves out insects [@eudir2010_63], and the Treaty on the Functioning of the European Union (TFEU)'s recognition of animals as "sentient beings" is not self-executing and in practice protects almost exclusively vertebrates [@tfeu_art13]. The stakes are scale: Rethink Priorities estimates that roughly 1 trillion to 1.2 trillion insects are raised on farms annually for food and feed, prompting farmed-insect welfare proposals that must move beyond sentience alone to slaughter, stocking density, handling, and environmental conditions [@rethink_farmed_insects; @vanhuis2021welfare; @barrett2023farmed_insect_welfare]. Animal-law critique of insect-based agriculture adds a second warning: sustainability framing can obscure industrial scale, feed-chain substitution, and welfare costs rather than resolving them [@reddy2024insect_agriculture]. The legal imagination is broader still: the path from property to personhood runs through proposals for living-property status, rights for natural objects, legal personhood at the boundaries of biological and artificial agency, and evolutionarily inclusive ethics [@favre2010living_property; @stone1972trees; @rowe2025insect_ai_personhood; @mikhalevich2020minds]. This domain is the philosophical counterweight to the commercialization of @sec:invention — the same industrial farming that food and feed law encourages is what welfare law now scrutinizes.
 
+```{=html}
+<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-9-end-->
+```
+
 
 
 ---
 
 
+
+```{=html}
+<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-10-start-->
+```
 
 # The Insect as Weapon: Vectors, Crops, and International Humanitarian Law {#sec:weapon}
 
@@ -348,17 +429,25 @@ Japan's Unit 731 conducted plague-flea air-drops; the Ningbo attack of 1940 alon
 
 The Biological Weapons Convention (BWC), cited at Biological Weapons Convention (1972), treats insect vectors as covered means of delivery under its General Purpose Criterion, though ambiguity persists around uninfected insects used in crop warfare [@bwc1972]. That ambiguity erupted publicly over the Defense Advanced Research Projects Agency (DARPA)'s "Insect Allies" program, which proposed using insects to deliver protective genes to crops; a 2018 critique in *Science* argued the dual-use technology risked violating the Convention, a charge the program disputed [@science2018insectallies]. Domestically, the Agricultural Bioterrorism Protection Act classifies certain plant pests as select agents subject to stringent possession and transfer rules [@agbioterror2002]. Insect-warfare law thus connects to the gene-drive debates of @sec:invention — the same biotechnology read alternately as agriculture and as weapon, and loosely overseen by the Cartagena Protocol [@cartagena2000].
 
+```{=html}
+<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-10-end-->
+```
+
 
 
 ---
 
 
 
+```{=html}
+<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-11-start-->
+```
+
 # Interconnections: How Insects Move Between Legal Roles {#sec:interconnections}
 
 The 8 roles are not silos. They share recurring legal machinery, encoded as the 5 themes previewed in the interconnections network figure at the start of this reference and unpacked theme by theme below. The role-coverage matrix makes the field's structure visible at a glance: some roles are case-driven, some statute-driven, and some — the defendant and the weapon — almost entirely history-driven.
 
-![Heatmap of how much evidence each role carries across the four registry kinds (cases, statutes, species, milestones), making the field's case-driven, statute-driven, and history-driven corners visible at a glance. Read as: a role can be legally central even when its evidence is historical or statutory rather than case-law dense. Why it matters: the figure prevents case-counts from standing in for the whole legal architecture. Provenance: `src.metrics.role_coverage_matrix()`. Caveat: cell values are registry counts, not weights of legal importance.](../figures/role_coverage.png){#fig:role_coverage width=80%}
+![Heatmap of how much evidence each role carries across the four registry kinds (cases, statutes, species, milestones), making the field's case-driven, statute-driven, and history-driven corners visible at a glance. Read as: a role can be legally central even when its evidence is historical or statutory rather than case-law dense. Why it matters: the figure prevents case-counts from standing in for the whole legal architecture. Provenance: `src.metrics.role_coverage_matrix()`. Caveat: cell values are registry counts, not weights of legal importance.](../../output/figures/role_coverage.png){#fig:role_coverage width=80%}
 
 The themes, and the roles each links, are catalogued below.
 
@@ -386,29 +475,37 @@ The newest sources sharpen that bridge. The Global Biodiversity Framework turns 
 
 The registry itself makes that classification work explicit. Each row asks what role the insect is playing, which institution is authorized to notice it, and what legal consequence follows from that notice. That mirrors scholarship on classification infrastructure and science/society co-production: the categories do not merely describe insects after law has acted; they help determine which facts can become legal facts in the first place [@bowker1999sorting; @jasanoff2004states_of_knowledge]. The insect becomes legally real when the right boundary is drawn around the right expertise, whether that boundary is a Daubert hearing, a quarantine perimeter, a listing rule, a patent claim, or a welfare threshold [@gieryn1983boundary_work].
 
+```{=html}
+<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-11-end-->
+```
+
 
 
 ---
 
 
 
+```{=html}
+<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-12-start-->
+```
+
 # Methods: Registry-First, Claim-Ledgered Legal Synthesis {#sec:methods}
 
 This reference is built so that the map and the evidence cannot drift apart. All domain knowledge lives in 7 source-of-truth registries under `src/` — roles, cases, statutes, species, institutions, timeline, and interconnections — and every reader-facing artifact is regenerated from them, as shown in the architecture figure.
 
-![How 7 source-owned registries become reproducible outputs. Pure generator methods — metrics, validation, manuscript-variable generation, and figure rendering — turn registry data into inventories, reports, figures, and the rendered manuscript itself. Read as: the package treats the manuscript as a compiled artifact, not as the source of legal facts. Why it matters: readers can audit whether prose, visuals, and counts share the same inputs. Provenance: `src/viz.py`. Caveat: a local build-pipeline description, not a deployment diagram.](../figures/architecture.png){#fig:architecture width=95%}
+![How 7 source-owned registries become reproducible outputs. Pure generator methods — metrics, validation, manuscript-variable generation, and figure rendering — turn registry data into inventories, reports, figures, and the rendered manuscript itself. Read as: the package treats the manuscript as a compiled artifact, not as the source of legal facts. Why it matters: readers can audit whether prose, visuals, and counts share the same inputs. Provenance: `src/viz.py`. Caveat: a local build-pipeline description, not a deployment diagram.](../../output/figures/architecture.png){#fig:architecture width=95%}
 
 ## Token closure: every count comes from code
 
 Every magnitude-bearing number in this prose is a double-brace token (a `TOKEN` wrapped in doubled braces) resolved at build time by `src.manuscript_variables.generate_variables`. The closure test asserts that every token referenced in the manuscript is generated and that the generator emits no orphan, so a registry edit that changes a count (say, adding a case) updates the prose automatically, and a hand-typed count that drifts from its registry fails the build. The 43 statutes span 10 jurisdictions, shown in the statutes-by-jurisdiction figure; that number, like the 18 registry entries and the 14 registered inventory figures, is generated, never typed.
 
-![The same 43 instruments partitioned by issuing jurisdiction — US-federal, US-state, US-colonial, UK, India, Muscovy, Russian Empire, USSR, EU, and international — showing the field's multi-level legal architecture. Read as: insect law is built through stacked authority, with local movement rules, national statutes, and international instruments all operating at once. Why it matters: no single legal layer owns the field's risk decisions. Provenance: `src/statutes.py`. Caveat: jurisdiction is the issuing level, not a measure of reach or enforcement.](../figures/statutes_by_jurisdiction.png){#fig:statutes_by_jurisdiction width=80%}
+![The same 43 instruments partitioned by issuing jurisdiction — US-federal, US-state, US-colonial, UK, India, Muscovy, Russian Empire, USSR, EU, and international — showing the field's multi-level legal architecture. Read as: insect law is built through stacked authority, with local movement rules, national statutes, and international instruments all operating at once. Why it matters: no single legal layer owns the field's risk decisions. Provenance: `src/statutes.py`. Caveat: jurisdiction is the issuing level, not a measure of reach or enforcement.](../../output/figures/statutes_by_jurisdiction.png){#fig:statutes_by_jurisdiction width=80%}
 
 ## Claim ledger, validation, and reproducibility
 
-Counts come from the registries; *external* and volatile current-status claims do not. Each externally-sourced statistic written as a numeral, and each date-sensitive status claim that the manuscript needs to preserve, is registered in `data/claim_ledger.yaml` with a verification record: the source URL, a verbatim supporting quote, an as-of date, a confidence label, and the date the check was last run. The current ledger contains 20 quote-backed entries, with section coverage shown in the claim-ledger coverage figure. Two oracles bind these claims. The **offline** oracle (`src.claim_ledger.validate_claim_ledger`) proves each claim is attributed to a real bibliography key, anchored to a declared section, and carries a complete, fail-closed verification block — it cannot prove a number is *true*. The **live** oracle (`tests/test_live_claim_sources.py`, run with `-m live`) fetches each source URL and confirms the recorded quotes appear, so "verified" is a re-runnable fact rather than an assertion. This boundary is deliberate and documented: the green offline gate guarantees *shape and attribution*; only the live oracle guarantees *correspondence to the source*.
+Counts come from the registries; *external* and volatile current-status claims do not. Each externally-sourced statistic written as a numeral, and each date-sensitive status claim that the manuscript needs to preserve, is registered in `data/claim_ledger.yaml` with a verification record: the source URL, a verbatim supporting quote, an as-of date, a confidence label, the date the check was last run, and optionally a Web Archive snapshot URL (`archive_url`) and normalized plain-text SHA-256 digest (`source_text_sha256`) so a later page change immediately identifies every claim resting on the superseded version [@uisin2026_yuce]. The current ledger contains 20 quote-backed entries, with section coverage shown in the claim-ledger coverage figure. Two oracles bind these claims. The **offline** oracle (`src.claim_ledger.validate_claim_ledger`) proves each claim is attributed to a real bibliography key, anchored to a declared section, and carries a complete, fail-closed verification block — it cannot prove a number is *true*. The **live** oracle (`tests/test_live_claim_sources.py`, run with `-m live`) fetches each source URL and confirms the recorded quotes appear, so "verified" is a re-runnable fact rather than an assertion. This boundary is deliberate and documented: the green offline gate guarantees *shape and attribution*; only the live oracle guarantees *correspondence to the source*.
 
-![Coverage of the 20 live-checkable claim-ledger entries by declared manuscript section. Provenance: `src.claim_ledger.claim_coverage_by_anchor()`. Read as: volatile current-status and external magnitude claims are isolated where live evidence, not registry counts, carries the truth burden. Why it matters: it makes the manuscript's fact-checking boundary auditable by section. Caveat: a section with zero entries may still contain registry-derived facts or qualitative cited claims; this figure shows external/current claims that require a quote-backed verification block.](../figures/claim_ledger_coverage.png){#fig:claim_ledger_coverage width=80%}
+![Coverage of the 20 live-checkable claim-ledger entries by declared manuscript section. Provenance: `src.claim_ledger.claim_coverage_by_anchor()`. Read as: volatile current-status and external magnitude claims are isolated where live evidence, not registry counts, carries the truth burden. Why it matters: it makes the manuscript's fact-checking boundary auditable by section. Caveat: a section with zero entries may still contain registry-derived facts or qualitative cited claims; this figure shows external/current claims that require a quote-backed verification block.](../../output/figures/claim_ledger_coverage.png){#fig:claim_ledger_coverage width=80%}
 
 Citations, cross-references, and statistics all pass through their own validation gates. A cross-registry validator fails closed on a malformed citation, an out-of-vocabulary role or category, a duplicate slug, or an empty required field, and writes its findings to `output/reports/validation.json`. A separate gate scans the manuscript for any numeral-form magnitude that is neither a generated token nor a value present in the claim ledger, with a negative control proving the detector fires on a planted statistic. Together these gates make the reference's central promise machine-checkable: no numeral-form statistic reaches the page unbacked. The bibliography is also treated as data. The citation-date figure, previewed at the start of this reference, parses `references.bib` directly, so the reader can see where the source base is early legal text, where it is modern scholarship, and where it is official current-status material.
 
@@ -416,11 +513,11 @@ Citations, cross-references, and statistics all pass through their own validatio
 
 A separate, clearly-bounded pass runs alongside the registries above: `scripts/fetch_case_candidate_queries.py` submits 14 declared CourtListener opinion-search queries (`config/case_candidate_queries.yaml`) against the 8 legal issues in `config/legal_issues.yaml`, and `scripts/generate_case_candidates.py` rebuilds `data/case_candidates.yaml` deterministically, offline, from the recorded responses. **Every one of the 176 rows that register holds is an unreviewed search hit, not a finding**: each carries `status: candidate`, meaning CourtListener returned it for a declared query and nothing about it has been read, weighed, or admitted. No candidate has entered `references.bib`, `data/claim_ledger.yaml`, or `src/case_records.py` by virtue of appearing here, and no function in `src/case_candidates.py` can write anything but `candidate` into that field. 7 of the 8 declared issues have at least one surfaced candidate so far, shown below by conservatively-derived court level, with filings by decade alongside.
 
-![The 176 CourtListener case CANDIDATES the candidate-query pipeline has surfaced so far, grouped by declared legal issue and a conservatively-derived court level (supreme, appellate, trial, other/unknown), with filings by decade in the side panel. Read as: this is a lead list, not a finding -- every bar counts an unreviewed CourtListener opinion-search hit that `status: candidate` in `data/case_candidates.yaml` records and nothing more. Why it matters: it shows where the case law the manuscript has not yet reviewed is concentrated, without letting a search hit stand in for a verified authority. Provenance: `src.case_candidate_metrics` over `data/case_candidates.yaml` and `config/legal_issues.yaml`. Caveat: court level is derived from the court name string alone and is conservative -- a name this rule cannot place stays other/unknown rather than guessed; see `docs/CASE_CANDIDATES.md`.](../figures/case_candidates_by_issue.png){#fig:case_candidates_by_issue width=90%}
+![The 176 CourtListener case CANDIDATES the candidate-query pipeline has surfaced so far, grouped by declared legal issue and a conservatively-derived court level (supreme, appellate, trial, other/unknown), with filings by decade in the side panel. Read as: this is a lead list, not a finding -- every bar counts an unreviewed CourtListener opinion-search hit that `status: candidate` in `data/case_candidates.yaml` records and nothing more. Why it matters: it shows where the case law the manuscript has not yet reviewed is concentrated, without letting a search hit stand in for a verified authority. Provenance: `src.case_candidate_metrics` over `data/case_candidates.yaml` and `config/legal_issues.yaml`. Caveat: court level is derived from the court name string alone and is conservative -- a name this rule cannot place stays other/unknown rather than guessed; see `docs/CASE_CANDIDATES.md`.](../../output/figures/case_candidates_by_issue.png){#fig:case_candidates_by_issue width=90%}
 
 Promoting a candidate into an actual citation, claim, or case-record entry is a human decision made after reading the opinion, never a pipeline step — see `docs/CASE_CANDIDATES.md` for the promotion path and the boundary `tests/test_case_candidates.py` enforces around it.
 
-Finally, this build carries its own provenance: generated on `Darwin arm64` under Python `3.15.2` from configuration hash `1ec3a8837d9f0773`, with build stamp `2026-07-02T00:00:00Z`. The stamp is not the wall clock: it is `SOURCE_DATE_EPOCH` when an outer build pins one, and otherwise the manuscript's declared date, so the same version-controlled inputs on the same platform regenerate the inventories, the figures, the manuscript variables, and this document's text and LaTeX source byte-for-byte. One exception remains outside this project: the rendering template's bookend integrity strip still stamps its barcode from the wall clock, so the rendered PDF differs between builds on its first and last pages only and is not kept under version control.
+Finally, this build carries its own provenance: generated under the declared Python `3.15.2` from configuration hash `a71202b22b3c6908`, with build stamp `2026-11-29T00:00:00Z`. The stamp is not the wall clock: it is `SOURCE_DATE_EPOCH` when an outer build pins one, and otherwise the manuscript's declared date, so the same version-controlled inputs on the same platform regenerate the inventories, the figures, the manuscript variables, and this document's text and LaTeX source byte-for-byte. One exception remains outside this project: the rendering template's bookend integrity strip still stamps its barcode from the wall clock, so the rendered PDF differs between builds on its first and last pages only and is not kept under version control.
 
 ## Selected-frame statistics and visible limits
 
@@ -433,7 +530,7 @@ fields to jurisdiction and registered role, and source digests. A year in the
 registry retains year precision; it is not a request, event or production date.
 No disclosure rate, response duration or agency comparison is inferred.
 
-![Read as: jurisdiction by principal registered role for the selected curated decision/patent frame. Cells show exact entry counts; the adjacent JSON table retains member identifiers, denominators and source hashes. A zero means no encoded entry, not absence of doctrine or records. Why it matters: the joint table exposes the registry composition hidden by separate role and jurisdiction totals. Provenance: src/registry_analysis.py over src/case_records.py and src/roles.py through the shared descriptive engine. Caveat: authored summaries and year-only dates are not new opinion readings, request durations or a representative sample of legal disputes.](../figures/registry_frame.png){#fig:registry_frame width=95%}
+![Read as: jurisdiction by principal registered role for the selected curated decision/patent frame. Cells show exact entry counts; the adjacent JSON table retains member identifiers, denominators and source hashes. A zero means no encoded entry, not absence of doctrine or records. Why it matters: the joint table exposes the registry composition hidden by separate role and jurisdiction totals. Provenance: src/registry_analysis.py over src/case_records.py and src/roles.py through the shared descriptive engine. Caveat: authored summaries and year-only dates are not new opinion readings, request durations or a representative sample of legal disputes.](../../output/figures/registry_frame.png){#fig:registry_frame width=95%}
 
 The cross-tab exposes the joint composition hidden by separate role and
 jurisdiction totals. A zero cell describes the encoded frame, not absence of
@@ -661,11 +758,19 @@ No independent coding pair declared; no agreement or kappa is estimated.
 
 ![Complete-case contingency cells for each declared independent coder pair and code, with paired/eligible counts. Each pair remains separate; shared units are not independent replications. Kappa and observed agreement concern coding reproducibility only, not rhetorical validity, intent, legal adequacy or compliance. A missing review is not zero agreement.](../figures/coding_review_v1_agreement.png){#fig:coding_review_v1_agreement width=0.95\textwidth}
 
+```{=html}
+<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-12-end-->
+```
+
 
 
 ---
 
 
+
+```{=html}
+<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-13-start-->
+```
 
 # Conclusion: Entomological Law as a Field Map {#sec:conclusion}
 
@@ -679,22 +784,42 @@ That is why the field deserves a shared name. "Entomological law" is not a claim
 
 The contribution of this reference is not a new doctrine but a new *substrate*: a registry-first, claim-sourced map in which every count is regenerated from source, legal propositions are source-bound in the bibliography, and every externally-sourced numeral is bound to a quotable, re-checkable source. The field has lacked its own treatise; what it most needs first is a machine-readable spine that future scholarship can extend without the map and the territory drifting apart. That spine is what this project supplies, and @sec:methods documents exactly how far its guarantees reach — and where they stop.
 
+## Acknowledgments
+
+We thank Aset Uisin (OrganeticSphere) for an independent deterministic evidence-kernel audit using YuCe (`yuce` v0.3.1) across Web Archive snapshots and the live Texas Animal Health Commission screwworm page, which surfaced the summer 2026 wording shift in `new-world-screwworm-spread-2026` and motivated adding optional archive-URL and normalized-page-digest pinning (`archive_url`, `source_text_sha256`) to the claim ledger [@uisin2026_yuce].
+
+```{=html}
+<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-13-end-->
+```
+
 
 
 ---
 
 
+
+```{=html}
+<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-14-start-->
+```
 
 # References: Sources Cited in the Field Map {#sec:references}
 
 ::: {#refs}
 :::
 
+```{=html}
+<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-14-end-->
+```
+
 
 
 ---
 
 
+
+```{=html}
+<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-15-start-->
+```
 
 ```{=latex}
 % transmission-end-bookend
@@ -706,13 +831,10 @@ The contribution of this reference is not a new doctrine but a new *substrate*: 
 \scriptsize
 ```
 
-```{=latex}
-\section*{END OF TRANSMISSION}\label{end-of-transmission}
-```
+# END OF TRANSMISSION {#end-of-transmission .unnumbered .unlisted}
 
-**Release:** v1.0.0 · DOI `10.5281/zenodo.21137276` · SHA-256 `pending…` · pairing pending
+**Release:** v1.1.0 · DOI `10.5281/zenodo.21137276` · SHA-256 `pending…` · pairing pending
 
-![Integrity QR strip](../figures/transmission_integrity_strip.png){width=88%}
 
 **Prior:** `v1.0.0` · `10.5281/zenodo.21137277` · `5a189170…`
 
@@ -722,3 +844,7 @@ The contribution of this reference is not a new doctrine but a new *substrate*: 
 
 
 <!-- END OF TRANSMISSION -->
+
+```{=html}
+<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-15-end-->
+```
