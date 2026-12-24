@@ -1,0 +1,816 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.15" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <meta name="author" content="Daniel Ari Friedman" />
+  <meta name="description" content="A Field Map of Insects as Evidence, Threat, Property, Product, Patient, and Weapon" />
+  <title>Entomological Law</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      color: light-dark(#1a1a1a, #fdfdfd);
+      background-color: #fdfdfd;
+      background-color: light-dark(#fdfdfd, #1a1a1a);
+      color-scheme: light dark;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a, a:visited {
+      color: inherit;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid;
+      border-color: #e6e6e6;
+      border-color: light-dark(#e6e6e6, #4c4c4c);
+      color: #606060;
+      color: light-dark(#606060, #b6b6b6);
+    }
+    code {
+      white-space: pre-wrap;
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid currentColor;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid currentColor;
+      border-bottom: 1px solid currentColor;
+    }
+    th {
+      border-top: 1px solid currentColor;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    @media print {
+      html {
+        color-scheme: light only;
+      }
+      html, body, pre, code {
+        background-color: transparent;
+      }
+      body, a, a:visited, blockquote {
+        color: black;
+      }
+      pre, code {
+        padding: 0;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    span.smallcaps{font-variant: small-caps;}
+    em, em em em, em em em em em {
+      font-style: italic;
+    }
+    em em, em em em em {
+      font-style: normal;
+    }
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    /* CSS for citations */
+    div.csl-bib-body { }
+    div.csl-entry {
+      clear: both;
+    }
+    .hanging-indent div.csl-entry {
+      margin-left:2em;
+      text-indent:-2em;
+    }
+    div.csl-left-margin {
+      min-width:2em;
+      float:left;
+    }
+    div.csl-right-inline {
+      margin-left:2em;
+      padding-left:1em;
+    }
+    div.csl-indent {
+      margin-left: 2em;
+    }  </style>
+  <script data-template-mathjax-config>
+window.MathJax = window.MathJax || {};
+window.MathJax.chtml = Object.assign({}, window.MathJax.chtml, {
+  fontURL: "https://cdn.jsdelivr.net/npm/@mathjax/mathjax-newcm-font@4.0.0/chtml/woff2",
+  dynamicPrefix: "https://cdn.jsdelivr.net/npm/@mathjax/mathjax-newcm-font@4.0.0/chtml/dynamic"
+});
+var templateMathOutput = window.MathJax.output || {};
+window.MathJax.output = Object.assign({}, templateMathOutput, {
+  displayOverflow: "scroll",
+  linebreaks: Object.assign({}, templateMathOutput.linebreaks, {
+    inline: false,
+    width: "100%",
+    lineleading: 0.5
+  })
+});
+var templateMathOptions = window.MathJax.options || {};
+window.MathJax.options = Object.assign({}, templateMathOptions, {
+  renderActions: Object.assign({}, templateMathOptions.renderActions, {
+    // Use the documented find action/MathItem extension point. MathJax 4.0.0's
+    // default finder spreads every DOM text run into push() arguments, exceeding
+    // the browser argument stack on large books even with very little math.
+    find: [10, function (doc) {
+      if (doc.processed.isSet("findMath")) return;
+      var adaptor = doc.adaptor;
+      adaptor.document = doc.document;
+      var containers = adaptor.getElements(
+        doc.options.elements || [adaptor.body(doc.document)], doc.document
+      );
+      // Retain the pinned HTMLDocument.findPosition source offsets/order
+      // (MathJax-src 4.0.0, ts/handlers/html/HTMLDocument.ts, Apache-2.0).
+      function position(nodes, item, location, delim) {
+        var parts = nodes[item.n];
+        var index = location.n;
+        var order = item.n;
+        var increment = 1 / (parts.length || 1);
+        for (var part of parts) {
+          if (index <= part[1] && adaptor.kind(part[0]) === "#text") {
+            return {i: order, node: part[0], n: Math.max(index, 0), delim: delim};
+          }
+          index -= part[1];
+          order += increment;
+        }
+        return {node: null, n: 0, delim: delim};
+      }
+      for (var jax of doc.inputJax) {
+        var list = new doc.options.MathList();
+        if (jax.processStrings) {
+          var strings = [];
+          var nodes = [];
+          for (var container of containers) {
+            var found = doc.domStrings.find(container);
+            // Append individually: neither DOM size nor expression count becomes
+            // a function argument count. Keep the scanner's complete run mapping.
+            for (var string of found[0]) strings.push(string);
+            for (var nodeList of found[1]) nodes.push(nodeList);
+          }
+          for (var item of jax.findMath(strings)) {
+            list.push(new doc.options.MathItem(
+              item.math, jax, item.display,
+              position(nodes, item, item.start, item.open),
+              position(nodes, item, item.end, item.close)
+            ));
+          }
+        } else {
+          for (var container of containers) {
+            for (var item of jax.findMath(container)) {
+              list.push(new doc.options.MathItem(
+                item.math, jax, item.display, item.start, item.end
+              ));
+            }
+          }
+        }
+        doc.math.merge(list);
+      }
+      doc.processed.set("findMath");
+    }, "", false]
+  })
+});
+window.normalizeTemplateMathJaxAria = function () {
+  document.querySelectorAll("mjx-speech[aria-roledescription]").forEach(function (node) {
+    var roleDescription = node.getAttribute("aria-roledescription") || "";
+    if (/[-]/.test(roleDescription)) {
+      node.setAttribute("aria-roledescription", "mathematical expression");
+    }
+  });
+};
+window.MathJax.startup = Object.assign({}, window.MathJax.startup, {
+  ready: function () {
+    var measuredWidth = document.documentElement.clientWidth;
+    var reflowQueued = false;
+    window.MathJax.startup.defaultReady();
+    window.templateMathJaxReflowPromise = window.MathJax.startup.promise.then(
+      window.normalizeTemplateMathJaxAria
+    );
+    function reflowDisplayMath() {
+      if (reflowQueued || document.documentElement.clientWidth === measuredWidth) return;
+      reflowQueued = true;
+      window.templateMathJaxReflowPromise = window.templateMathJaxReflowPromise
+        .catch(function () { /* A later resize may retry a failed render. */ })
+        .then(async function () {
+          var width = document.documentElement.clientWidth;
+          try {
+            // MathJax 4 MathItem.STATE.METRICS = 110. Restart from metrics
+            // after a viewport change rather than retaining old container widths.
+            await window.MathJax.startup.document.rerenderPromise(110);
+            window.normalizeTemplateMathJaxAria();
+            window.templateMathJaxReflowError = null;
+          } catch (error) {
+            window.templateMathJaxReflowError = String(error);
+            console.error("MathJax viewport reflow failed", error);
+            throw error;
+          } finally {
+            measuredWidth = width;
+            reflowQueued = false;
+          }
+        })
+        .then(reflowDisplayMath);
+      // Keep failure observable to callers without an unhandled rejection.
+      window.templateMathJaxReflowPromise.catch(function () {});
+    }
+    window.addEventListener("resize", reflowDisplayMath);
+    // Also cover a resize that happened during the initial asynchronous render.
+    window.templateMathJaxReflowPromise.then(reflowDisplayMath);
+  }
+});
+</script>
+<script defer=""  type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@4.0.0/tex-chtml.js" integrity="sha384-2BWc4dVaHADUocwKrUrK9u3iDwHxVMKXWEcoRmUkXYSFKhAsgVAYClu9ydNuo5Oz" crossorigin="anonymous"></script>
+
+<link data-template-favicon rel="icon" href="favicon.ico">
+
+<style>
+:root {
+  --brand-1: #5b6ee0;
+  --web-bg: #f8f8f8;
+  --web-surface: #ffffff;
+  --web-text: #2c3e50;
+  --web-border: #bdc3c7;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --brand-1: #7e8ce8;
+    --web-bg: #0f1420;
+    --web-surface: #161c2b;
+    --web-text: #e6eaf2;
+    --web-border: #2a3447;
+  }
+}
+.theorem-box {
+  border-left: 4px solid var(--brand-1);
+  background: var(--web-surface);
+  padding: 0.6em 1em;
+  margin: 1.1em 0;
+  border-radius: 0 4px 4px 0;
+}
+.theorem-box.definition { border-left-style: dashed; }
+.theorem-box > p:first-child { margin-top: 0; }
+.theorem-box > p:last-child { margin-bottom: 0; }
+.figure-long-description {
+  border: 1px solid var(--web-border);
+  border-radius: 4px;
+  margin-block: 0.75rem;
+  padding: 0.5rem 0.75rem;
+}
+.figure-long-description > summary { cursor: pointer; font-weight: 700; }
+.figure-long-description > p { max-width: 80ch; overflow-wrap: anywhere; }
+.figure-exact-values { max-width: 80ch; overflow-wrap: anywhere; }
+code { overflow-wrap: anywhere; word-break: break-word; }
+pre {
+  max-width: 100%;
+  overflow: visible;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+pre code { overflow-wrap: inherit; white-space: inherit; word-break: inherit; }
+div.sourceCode { max-width: 100%; overflow: visible; }
+pre.sourceCode { background: #2c3e50; color: #ecf0f1; }
+pre.sourceCode code,
+pre.sourceCode code span { color: inherit; font-style: inherit; font-weight: inherit; }
+blockquote { color: inherit; }
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span {
+  display: block;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+.math.inline {
+  display: inline-block;
+  max-width: 100%;
+  margin: 0;
+  overflow-x: auto;
+  vertical-align: middle;
+}
+mjx-container[display="true"] { max-width: 100%; overflow-x: auto; }
+.table-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scrollbar-gutter: stable;
+}
+.table-scroll:focus-visible {
+  outline: 3px solid var(--brand-1);
+  outline-offset: 3px;
+}
+.table-scroll > table { margin-block: 0; display: table; min-width: 0; width: 100%; }
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  max-width: 100%;
+}
+
+body {
+  font-family: 'Liberation Serif', 'Times New Roman', serif;
+  line-height: 1.6;
+  width: min(100%, 800px);
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #f8f8f8;
+  color: #1a1a1a;
+  overflow-wrap: break-word;
+}
+
+main,
+nav,
+section,
+article,
+figure,
+figcaption {
+  min-width: 0;
+}
+
+.skip-link {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  padding: 0.65rem 0.9rem;
+  transform: translateY(-120%);
+  background-color: #1a1a1a;
+  color: #ffffff;
+  font-family: sans-serif;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.skip-link:visited {
+  color: #ffffff;
+}
+
+.skip-link:focus,
+.skip-link:focus-visible {
+  transform: translateY(0);
+}
+
+@media (max-width: 600px) {
+  body {
+    width: 100%;
+    max-width: 100%;
+    padding: 16px;
+  }
+
+  figure img {
+    width: 100% !important;
+  }
+
+  .table-scroll > table {
+    table-layout: fixed;
+    width: 100%;
+  }
+
+  th, td {
+    padding: 4px 5px;
+    font-size: max(12px, 0.85em);
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  th code {
+    white-space: normal;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+}
+
+@media (max-width: 800px) {
+  body {
+    width: 100%;
+    max-width: 100vw;
+    margin: 0 auto;
+  }
+}
+
+@media screen and (max-width: 800px) {
+  /* Keep resized figures proportional when the reading column constrains their width. */
+  figure img:not(table img) {
+    height: auto !important;
+  }
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: #2c3e50;
+  border-bottom: 2px solid #3498db;
+  padding-bottom: 5px;
+  overflow-wrap: anywhere;
+}
+
+code {
+  /* Nested code inherits Pandoc's reduced mobile and table text sizes. */
+  font-size: max(12px, 0.85em);
+  background-color: #ecf0f1;
+  padding: 2px 4px;
+  border-radius: 3px;
+  font-family: 'Liberation Mono', 'Courier New', monospace;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+small, sub, sup {
+  font-size: max(12px, 0.75em);
+}
+
+pre {
+  background-color: #2c3e50;
+  color: #ecf0f1;
+  padding: 15px;
+  border-radius: 5px;
+  max-width: 100%;
+  overflow: visible;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+pre code {
+  background-color: transparent;
+  padding: 0;
+  border-radius: 0;
+  overflow-wrap: inherit;
+  white-space: inherit;
+  word-break: inherit;
+}
+
+div.sourceCode {
+  max-width: 100%;
+  overflow: visible;
+}
+
+pre.sourceCode {
+  background: #2c3e50;
+  color: #ecf0f1;
+}
+
+pre.sourceCode code,
+pre.sourceCode code span {
+  color: inherit;
+  font-style: inherit;
+  font-weight: inherit;
+}
+
+blockquote {
+  color: inherit;
+}
+
+pre > code.sourceCode {
+  white-space: pre-wrap;
+}
+
+pre > code.sourceCode > span {
+  display: block;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+table {
+  border-collapse: separate;
+  border-spacing: 0;
+  table-layout: fixed;
+  min-width: 0;
+  max-width: none;
+  width: 100%;
+  margin: 20px 0;
+}
+
+.table-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scrollbar-gutter: stable;
+}
+
+.table-scroll:focus-visible {
+  outline: 3px solid #1f6f8b;
+  outline-offset: 3px;
+}
+
+.table-scroll > table {
+  margin-block: 0;
+  display: table;
+  min-width: 0;
+  width: 100%;
+}
+
+figure {
+  max-width: 100%;
+  margin: 1.5rem 0;
+}
+
+th, td {
+  min-width: 0;
+  max-width: none;
+  border: 0;
+  box-shadow: inset 0 0 0 1px #bdc3c7;
+  overflow-wrap: anywhere;
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background-color: #1f6f8b;
+  color: white;
+}
+
+/* Preserve a complete inline-code header within the table's scroll region. */
+th code {
+  color: inherit;
+  background-color: transparent;
+  white-space: nowrap;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border: 0;
+  outline: 1px solid #bdc3c7;
+  margin: 20px 0;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+a {
+  color: #b91c1c;
+  text-decoration: underline;
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.14em;
+  overflow-wrap: anywhere;
+}
+
+a:visited {
+  color: #8f1d1d;
+}
+
+a:hover {
+  text-decoration-thickness: 0.14em;
+}
+
+a:focus-visible {
+  outline: 3px solid #1f6f8b;
+  outline-offset: 3px;
+}
+
+.toc {
+  background-color: #ecf0f1;
+  padding: 20px;
+  border-radius: 5px;
+  margin-bottom: 30px;
+}
+
+.toc a,
+#TOC a {
+  color: #b91c1c;
+  display: inline-block;
+  min-height: 28px;
+  line-height: 1.5;
+  padding-block: 2px;
+}
+
+.toc li,
+#TOC li {
+  margin-block: 1px;
+}
+
+.math {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 1.1em;
+}
+
+.math.inline {
+  display: inline-block;
+  max-width: 100%;
+  margin: 0;
+  overflow-x: auto;
+  vertical-align: middle;
+}
+
+mjx-container[display="true"] {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  padding-bottom: 0.25rem;
+}
+
+.figure {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.figure img {
+  max-width: 100%;
+  height: auto;
+  outline: 2px solid #3498db;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* A reading column keeps prose comfortable, but dense scientific figures need
+   a larger inspection surface.  The rendered image remains responsive and the
+   explicit link opens its source-resolution asset without changing the PDF. */
+.figure-full-size-link {
+  color: inherit;
+  display: block;
+  max-width: 100%;
+  text-align: center;
+}
+
+.figure-full-size-link img {
+  cursor: zoom-in;
+  margin-bottom: 0.45rem;
+}
+
+.figure-full-size-label {
+  color: #1f6f8b;
+  display: inline-block;
+  font-family: 'Liberation Sans', sans-serif;
+  font-size: 0.875rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+  text-decoration: underline;
+  text-underline-offset: 0.14em;
+}
+
+.figure-full-size-link:focus-visible {
+  outline: 3px solid #1f6f8b;
+  outline-offset: 4px;
+}
+
+@media (min-width: 1000px) {
+  /* Wide figure links stay within the viewport but extend beyond the prose
+     column. Do not clip their labels at the narrower body boundary. */
+  .figure-full-size-link {
+    left: 50%;
+    max-width: none;
+    position: relative;
+    transform: translateX(-50%);
+    width: min(1080px, calc(100vw - 3rem));
+  }
+}
+
+.figure-caption {
+  font-style: italic;
+  color: #4b5563;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.figure-long-description,
+.figure-exact-values {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+</style>
+<script data-template-source-font-loader src="assets/source-web-fonts.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<main id="main-content" tabindex="-1">
+<h1 data-number="4" id="sec:witness"><span class="header-section-number">4</span> The Insect as Witness: Forensic Entomology in Court</h1>
+<p>Forensic entomology is the oldest evidentiary and most legally mature corner of the field: the use of arthropod evidence — chiefly necrophagous blow flies (Calliphoridae) colonizing remains — to estimate the <strong>post-mortem interval (PMI)</strong>, detect corpse movement, prove neglect, and recover toxicology from larvae. Of the 8 legal roles, the witness role is the most case-driven: 5 of the roles carry modern reporter case law, and the witness role alone accounts for 6 of the 18 registered case and patent entries, as shown in the case-by-role and jurisdiction figures.</p>
+<figure id="fig:cases_by_role">
+<a class="figure-full-size-link" href="../figures/cases_by_role.png" target="_blank" rel="noopener" aria-label="Open full-size Figure 6, The 18 curated case and patent entries grouped by their registered legal role."><img src="../figures/cases_by_role.png" style="width:85.0%" alt="Figure 6: The 18 curated case and patent entries grouped by their registered legal role. This mixed frame includes judicial decisions, an administrative patent appeal and an issued patent. Read as: composition of the selected registry, not litigation rates or doctrinal prevalence. Why it matters: different instrument types require separate legal-effect analysis. Provenance: src/cases.py via src.metrics. Caveat: an empty role is no evidence that relevant law or records do not exist." /><span class="figure-full-size-label" aria-hidden="true">Open full-size figure</span></a>
+<figcaption>Figure 6: The 18 curated case and patent entries grouped by their registered legal role. This mixed frame includes judicial decisions, an administrative patent appeal and an issued patent. Read as: composition of the selected registry, not litigation rates or doctrinal prevalence. Why it matters: different instrument types require separate legal-effect analysis. Provenance: <code>src/cases.py</code> via <code>src.metrics</code>. Caveat: an empty role is no evidence that relevant law or records do not exist.</figcaption>
+</figure>
+<figure id="fig:cases_by_jurisdiction">
+<a class="figure-full-size-link" href="../figures/cases_by_jurisdiction.png" target="_blank" rel="noopener" aria-label="Open full-size Figure 7, The selected case and patent entries by their declared jurisdiction, including court systems"><img src="../figures/cases_by_jurisdiction.png" style="width:80.0%" alt="Figure 7: The selected case and patent entries by their declared jurisdiction, including court systems and the U.S. patent system. Read as: registry composition; an issued patent and a court judgment are not equivalent legal acts. Why it matters: no frequency of litigation or common rule is inferred from this grouping. Provenance: src/cases.py. Caveat: the selected frame supplies neither an exhaustive doctrinal census nor a uniform judicial-holding denominator." /><span class="figure-full-size-label" aria-hidden="true">Open full-size figure</span></a>
+<figcaption>Figure 7: The selected case and patent entries by their declared jurisdiction, including court systems and the U.S. patent system. Read as: registry composition; an issued patent and a court judgment are not equivalent legal acts. Why it matters: no frequency of litigation or common rule is inferred from this grouping. Provenance: <code>src/cases.py</code>. Caveat: the selected frame supplies neither an exhaustive doctrinal census nor a uniform judicial-holding denominator.</figcaption>
+</figure>
+<h2 data-number="4.1" id="from-larvae-to-minimum-postmortem-interval"><span class="header-section-number">4.1</span> From larvae to minimum postmortem interval</h2>
+<p>Entomologists generally calculate a <strong>minimum PMI</strong> — the time since first colonization — using accumulated degree-days, summing temperature above a developmental threshold and matching it to species-specific growth tables. For older remains they fall back on the succession model of arthropod waves first systematized by Jean-Pierre Mégnin in <em>La Faune des Cadavres</em> <span class="citation" data-cites="megnin1894">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-megnin1894" role="doc-biblioref">Mégnin 1894</a>)</span>. Catts and Goff’s 1992 review marks the pre-<em>Daubert</em> professionalization point: forensic entomology was already being synthesized as a legal-scientific field around PMI, succession, collection, environmental temperature, and casework limits before reliability gatekeeping became the modern evidentiary idiom <span class="citation" data-cites="catts_goff1992_forensic_entomology">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-catts_goff1992_forensic_entomology" role="doc-biblioref">Catts and Goff 1992</a>)</span>. A sub-branch, entomotoxicology, recovers drugs and metals from maggots when blood and tissue are gone — substances that themselves distort larval growth and so must be accounted for in the estimate. The foundational legal text remains Greenberg and Kunich’s <em>Entomology and the Law</em>, written expressly to prepare both the entomologist and the trial lawyer for the courtroom <span class="citation" data-cites="greenberg2004">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-greenberg2004" role="doc-biblioref">Greenberg and Kunich 2004</a>)</span>.</p>
+<h2 data-number="4.2" id="admissibility-frye-daubert-and-rule-702"><span class="header-section-number">4.2</span> Admissibility: Frye, Daubert, and Rule 702</h2>
+<p>Insect testimony enters US courts through the same gates as all scientific evidence. Under <em>Frye</em> the technique must be “generally accepted” in its field <span class="citation" data-cites="frye1923 cornell_frye">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-frye1923" role="doc-biblioref">D.C. Circuit 1923</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-cornell_frye" role="doc-biblioref">Cornell Legal Information Institute 2024b</a>)</span>; under <em>Daubert</em> the trial judge is a reliability gatekeeper weighing testability, peer review, error rate, acceptance, and fit <span class="citation" data-cites="daubert1993">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-daubert1993" role="doc-biblioref">U.S. Supreme Court 1993</a>)</span>; and <em>Kumho Tire</em> extends that inquiry to all expert testimony <span class="citation" data-cites="kumho1999">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-kumho1999" role="doc-biblioref">U.S. Supreme Court 1999</a>)</span>. Federal Rule of Evidence 702 codifies the requirement that reliable principles be reliably applied to the facts <span class="citation" data-cites="cornell_fre702">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-cornell_fre702" role="doc-biblioref">Cornell Legal Information Institute 2024a</a>)</span>. That chronology matters: the pre-2000 source base shows a discipline with articulated methods before the courtroom asked the <em>Daubert</em> question, so the recurrent dispute is not whether insect succession can ever be law-relevant but whether the expert controlled the biological assumptions in the case at hand. In the reported authorities encoded here, disputes focus less on excluding forensic entomology wholesale than on <em>application</em> — wrong geographic dataset, microsite temperature error, species misidentification — and whether reliable principles were reliably applied to the case facts.</p>
+<h2 data-number="4.3" id="cases-where-insect-evidence-mattered"><span class="header-section-number">4.3</span> Cases where insect evidence mattered</h2>
+<p>The registry pins the field’s evidentiary arc from the 1235 Sickle Murder forward. Bergeret’s original <em>Annales d’hygiène publique et de médecine légale</em> report is the Western hinge: he treated pupae, larvae, and metamorphosis as medico-legal evidence for a mummified newborn’s time of death, making insect development part of a judicial fact pattern rather than a natural-history aside <span class="citation" data-cites="bergeret1855_infanticide">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-bergeret1855_infanticide" role="doc-biblioref">Bergeret 1855</a>)</span>. Mégnin then systematized the succession model in a dedicated forensic monograph before modern expert-evidence doctrine existed <span class="citation" data-cites="megnin1894">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-megnin1894" role="doc-biblioref">Mégnin 1894</a>)</span>. The modern arc runs through the Buck Ruxton “Jigsaw Murders” that produced the first UK conviction by entomology <span class="citation" data-cites="nhm_maggots">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-nhm_maggots" role="doc-biblioref">Natural History Museum 2023</a>)</span>, the Pennsylvania Supreme Court’s affirmation of PMI testimony in <em>Commonwealth v. Auker</em> <span class="citation" data-cites="auker1996">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-auker1996" role="doc-biblioref">Supreme Court of Pennsylvania 1996</a>)</span>, the Canadian <em>R. v. Truscott</em> reversal decades after conviction <span class="citation" data-cites="truscott2007">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-truscott2007" role="doc-biblioref">Court of Appeal for Ontario 2007</a>)</span>, and the Kirstin Lobato exoneration built on the telling <em>absence</em> of blowfly colonization, which proved death after dark <span class="citation" data-cites="innocence_lobato">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-innocence_lobato" role="doc-biblioref">Innocence Project 2018</a>)</span>. The targeted opening of <em>People v. Westerfield</em> records affirmance and the defense’s reliance on entomological evidence; it does not establish how the jury weighed competing experts <span class="citation" data-cites="depth_westerfield">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-depth_westerfield" role="doc-biblioref">Supreme Court of California 2019</a>)</span>. A claim about juror reasoning requires evidence beyond the appellate disposition.</p>
+<h2 data-number="4.4" id="standards-certifiers-and-error-controls"><span class="header-section-number">4.4</span> Standards, certifiers, and error controls</h2>
+<p>Certification in North America runs through the American Board of Forensic Entomology (ABFE) <span class="citation" data-cites="abfe_cert">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-abfe_cert" role="doc-biblioref">American Board of Forensic Entomology 2024</a>)</span>. The registry encodes 4 forensic-entomology institutions, including the ABFE, the European Association for Forensic Entomology (EAFE), the North American Forensic Entomology Association (NAFEA), and the National Institute of Standards and Technology (NIST) Organization of Scientific Area Committees (OSAC) task group. The National Research Council’s 2009 report discusses the scientific basis of forensic methods, validation and performance, error assessment, peer review and bias <span class="citation" data-cites="nas2009forensic">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-nas2009forensic" role="doc-biblioref">National Research Council 2009</a>)</span>. The targeted publisher extracts support those methodological concerns; they establish no comparative validation ranking for entomology against pattern-matching disciplines. In this project, a review should record which biological model was validated, under what conditions, with what uncertainty and how it was applied. No current field-wide level of compliance with those requirements is established here. EAFE’s peer-reviewed best-practice guideline and field-wide research roadmaps frame the remaining work as a chain-of-custody, sampling, preservation, identification, reporting, and basic-to-applied research problem rather than a single admissibility rule <span class="citation" data-cites="amendt2007bestpractice tomberlin2011roadmap">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-amendt2007bestpractice" role="doc-biblioref">Amendt et al. 2007</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-tomberlin2011roadmap" role="doc-biblioref">Tomberlin et al. 2011</a>)</span>. Recent global case-report scholarship makes the same point in procedural form: forensic entomology needs comparable reports because litigation turns on whether biological inference can be audited after the fact <span class="citation" data-cites="kotze2021case_report">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-kotze2021case_report" role="doc-biblioref">Kotzé et al. 2021</a>)</span>. OSAC’s proposed standard for collecting and preserving terrestrial entomological evidence makes the same standardization frontier concrete, shifting the problem from whether protocols can be specified to how consistently investigators apply them <span class="citation" data-cites="osac2025entomological_evidence">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-osac2025entomological_evidence" role="doc-biblioref">Organization of Scientific Area Committees for Forensic Science 2025</a>)</span>.</p>
+</main>
+</body>
+</html>

@@ -13,8 +13,9 @@
 **State:** unpublished / pending pairing
 
 **Pairing:** pending — unresolved:
-- ✗ GitHub release URL: `pending`
-- ✗ PDF SHA-256: `pending`
+
+- GitHub release URL: `pending`
+- PDF SHA-256: `pending`
 
 ```{=latex}
 \subsubsection*{Release metadata}
@@ -23,7 +24,7 @@
 | Field | Value |
 | --- | --- |
 | Title | Entomological Law |
-| Version | 1.0.0 |
+| Version | 1.1.0 |
 | Concept DOI | 10.5281/zenodo.21137276 |
 | GitHub | docxology/EntoLaw |
 | Zenodo | [https://zenodo.org/records/21137276](https://zenodo.org/records/21137276) |
@@ -73,12 +74,15 @@ A selected chronology and entity index from the public case, patent, agreement a
 
 **Selected chronology (4 event rows)**
 
-- 1988-04-12 (day, reported) — Patent and agreement — Transgenic-mammal patent issued — source Targeted public reading ledger.
-- 1999-07-01 (day, reported) — Patent and agreement — PHS and DuPont agreement effective — source Targeted public reading ledger.
-- 2019-02-04 (day, reported) — Court opinions — Westerfield appellate opinion — source Targeted public reading ledger.
-- 2022-05-31 (day, reported) — Court opinions — Almond Alliance appellate opinion — source Targeted public reading ledger.
+**Patent and agreement (2 events)**
+- 1988-04-12 (day, reported) — Transgenic-mammal patent issued — source Targeted public reading ledger.
+- 1999-07-01 (day, reported) — PHS and DuPont agreement effective — source Targeted public reading ledger.
 
-Rows follow the start of each stated date interval. Spacing is ordinal. The order of overlapping intervals is uncertain. Undated rows are separate.
+**Court opinions (2 events)**
+- 2019-02-04 (day, reported) — Westerfield appellate opinion — source Targeted public reading ledger.
+- 2022-05-31 (day, reported) — Almond Alliance appellate opinion — source Targeted public reading ledger.
+
+Rows within one lane follow the start of each stated date interval; spacing is ordinal and the order of overlapping intervals is uncertain. Undated rows close their lane.
 
 **Selected entities by evidence role (7 rows)**
 
@@ -291,7 +295,7 @@ The registry anchors this role in *Diamond v. Chakrabarty*, cited at 447 U.S. 30
 
 ## Engineered mosquitoes and gene drives
 
-The 1986 Coordinated Framework splits jurisdiction over genetically modified insects among the Environmental Protection Agency (EPA), APHIS, and the Food and Drug Administration (FDA) [@coordinated1986]. The flagship case is Oxitec's engineered *Aedes aegypti*, released in the Florida Keys under an EPA experimental-use permit [@oxitec_epa]. WHO guidance now supplies the public-health testing baseline for genetically modified mosquitoes, emphasizing safe, ethical, and rigorous staged evaluation before deployment [@who_gm_mosquitoes2021]. EPA's current pesticide-law posture is correspondingly procedural and risk-pathway specific: its FIFRA Scientific Advisory Panel materials ask how to determine the absence of novel proteins in the saliva of genetically engineered female mosquitoes, while a May 27, 2026 EPA fact check stated that the prior experimental-use permit had expired and that no genetically engineered mosquito releases were then authorized in the United States [@epa_ge_mosquito_sap2025; @epa_ge_mosquito_factcheck2026]. **Gene drives** — constructs that force inheritance through wild populations — are governed by general biosafety and biotechnology instruments rather than a deployment-specific insect regime, a governance mismatch emphasized by early regulatory proposals, consensus reports, and responsible-innovation scholarship [@oye2014gene_drives; @cartagena2000; @nasem2016genedrives; @fisher2018genedrives]. A later implementation review for gene-drive modified mosquitoes sharpens the institutional point: product definition, transboundary movement, market entry, and the role of national, regional, and multinational authorities are design questions, not late-stage paperwork [@james2023gene_drive_policy]. The Sterile Insect Technique underpins the screwworm-eradication program, which re-entered the U.S. legal and veterinary agenda when New World screwworm was confirmed in a calf in Zavala County, Texas, on June 3, 2026; the Texas Animal Health Commission later described an established infested zone, quarantine limits on movement of warm-blooded animals, and joint federal-state surveillance and response work [@tahc_nws2026].
+The 1986 Coordinated Framework splits jurisdiction over genetically modified insects among the Environmental Protection Agency (EPA), APHIS, and the Food and Drug Administration (FDA) [@coordinated1986]. The flagship case is Oxitec's engineered *Aedes aegypti*, released in the Florida Keys under an EPA experimental-use permit [@oxitec_epa]. WHO guidance now supplies the public-health testing baseline for genetically modified mosquitoes, emphasizing safe, ethical, and rigorous staged evaluation before deployment [@who_gm_mosquitoes2021]. EPA's current pesticide-law posture is correspondingly procedural and risk-pathway specific: its FIFRA Scientific Advisory Panel materials ask how to determine the absence of novel proteins in the saliva of genetically engineered female mosquitoes, while a May 27, 2026 EPA fact check stated that the prior experimental-use permit had expired and that no genetically engineered mosquito releases were then authorized in the United States [@epa_ge_mosquito_sap2025; @epa_ge_mosquito_factcheck2026]. **Gene drives** — constructs that force inheritance through wild populations — are governed by general biosafety and biotechnology instruments rather than a deployment-specific insect regime, a governance mismatch emphasized by early regulatory proposals, consensus reports, and responsible-innovation scholarship [@oye2014gene_drives; @cartagena2000; @nasem2016genedrives; @fisher2018genedrives]. A later implementation review for gene-drive modified mosquitoes sharpens the institutional point: product definition, transboundary movement, market entry, and the role of national, regional, and multinational authorities are design questions, not late-stage paperwork [@james2023gene_drive_policy]. The Sterile Insect Technique underpins the screwworm-eradication program, which re-entered the U.S. legal and veterinary agenda when New World screwworm was confirmed in a calf in Zavala County, Texas, on June 3, 2026; the Texas Animal Health Commission later described an established infested zone, movement restrictions requiring prior authorization before moving warm-blooded animals out of an infested zone (initially framed on its emergency page as a quarantine before shifting to movement-restriction wording by July 2026), and joint federal-state surveillance and response work [@tahc_nws2026].
 
 ## Insect food and feed as regulated markets
 
@@ -418,7 +422,7 @@ Every magnitude-bearing number in this prose is a double-brace token (a `TOKEN` 
 
 ## Claim ledger, validation, and reproducibility
 
-Counts come from the registries; *external* and volatile current-status claims do not. Each externally-sourced statistic written as a numeral, and each date-sensitive status claim that the manuscript needs to preserve, is registered in `data/claim_ledger.yaml` with a verification record: the source URL, a verbatim supporting quote, an as-of date, a confidence label, and the date the check was last run. The current ledger contains 20 quote-backed entries, with section coverage shown in the claim-ledger coverage figure. Two oracles bind these claims. The **offline** oracle (`src.claim_ledger.validate_claim_ledger`) proves each claim is attributed to a real bibliography key, anchored to a declared section, and carries a complete, fail-closed verification block — it cannot prove a number is *true*. The **live** oracle (`tests/test_live_claim_sources.py`, run with `-m live`) fetches each source URL and confirms the recorded quotes appear, so "verified" is a re-runnable fact rather than an assertion. This boundary is deliberate and documented: the green offline gate guarantees *shape and attribution*; only the live oracle guarantees *correspondence to the source*.
+Counts come from the registries; *external* and volatile current-status claims do not. Each externally-sourced statistic written as a numeral, and each date-sensitive status claim that the manuscript needs to preserve, is registered in `data/claim_ledger.yaml` with a verification record: the source URL, a verbatim supporting quote, an as-of date, a confidence label, the date the check was last run, and optionally a Web Archive snapshot URL (`archive_url`) and normalized plain-text SHA-256 digest (`source_text_sha256`) so a later page change immediately identifies every claim resting on the superseded version [@uisin2026_yuce]. The current ledger contains 20 quote-backed entries, with section coverage shown in the claim-ledger coverage figure. Two oracles bind these claims. The **offline** oracle (`src.claim_ledger.validate_claim_ledger`) proves each claim is attributed to a real bibliography key, anchored to a declared section, and carries a complete, fail-closed verification block — it cannot prove a number is *true*. The **live** oracle (`tests/test_live_claim_sources.py`, run with `-m live`) fetches each source URL and confirms the recorded quotes appear, so "verified" is a re-runnable fact rather than an assertion. This boundary is deliberate and documented: the green offline gate guarantees *shape and attribution*; only the live oracle guarantees *correspondence to the source*.
 
 ![Coverage of the 20 live-checkable claim-ledger entries by declared manuscript section. Provenance: `src.claim_ledger.claim_coverage_by_anchor()`. Read as: volatile current-status and external magnitude claims are isolated where live evidence, not registry counts, carries the truth burden. Why it matters: it makes the manuscript's fact-checking boundary auditable by section. Caveat: a section with zero entries may still contain registry-derived facts or qualitative cited claims; this figure shows external/current claims that require a quote-backed verification block.](../figures/claim_ledger_coverage.png){#fig:claim_ledger_coverage width=80%}
 
@@ -432,7 +436,7 @@ A separate, clearly-bounded pass runs alongside the registries above: `scripts/f
 
 Promoting a candidate into an actual citation, claim, or case-record entry is a human decision made after reading the opinion, never a pipeline step — see `docs/CASE_CANDIDATES.md` for the promotion path and the boundary `tests/test_case_candidates.py` enforces around it.
 
-Finally, this build carries its own provenance: generated on `Darwin arm64` under Python `3.15.2` from configuration hash `1ec3a8837d9f0773`, with build stamp `2026-07-02T00:00:00Z`. The stamp is not the wall clock: it is `SOURCE_DATE_EPOCH` when an outer build pins one, and otherwise the manuscript's declared date, so the same version-controlled inputs on the same platform regenerate the inventories, the figures, the manuscript variables, and this document's text and LaTeX source byte-for-byte. One exception remains outside this project: the rendering template's bookend integrity strip still stamps its barcode from the wall clock, so the rendered PDF differs between builds on its first and last pages only and is not kept under version control.
+Finally, this build carries its own provenance: generated under the declared Python `3.15.2` from configuration hash `a71202b22b3c6908`, with build stamp `2026-11-29T00:00:00Z`. The stamp is not the wall clock: it is `SOURCE_DATE_EPOCH` when an outer build pins one, and otherwise the manuscript's declared date, so the same version-controlled inputs on the same platform regenerate the inventories, the figures, the manuscript variables, and this document's text and LaTeX source byte-for-byte. One exception remains outside this project: the rendering template's bookend integrity strip still stamps its barcode from the wall clock, so the rendered PDF differs between builds on its first and last pages only and is not kept under version control.
 
 ## Selected-frame statistics and visible limits
 
@@ -692,6 +696,10 @@ That is why the field deserves a shared name. "Entomological law" is not a claim
 
 The contribution of this reference is not a new doctrine but a new *substrate*: a registry-first, claim-sourced map in which every count is regenerated from source, legal propositions are source-bound in the bibliography, and every externally-sourced numeral is bound to a quotable, re-checkable source. The field has lacked its own treatise; what it most needs first is a machine-readable spine that future scholarship can extend without the map and the territory drifting apart. That spine is what this project supplies, and @sec:methods documents exactly how far its guarantees reach — and where they stop.
 
+## Acknowledgments
+
+We thank Aset Uisin (OrganeticSphere) for an independent deterministic evidence-kernel audit using YuCe (`yuce` v0.3.1) across Web Archive snapshots and the live Texas Animal Health Commission screwworm page, which surfaced the summer 2026 wording shift in `new-world-screwworm-spread-2026` and motivated adding optional archive-URL and normalized-page-digest pinning (`archive_url`, `source_text_sha256`) to the claim ledger [@uisin2026_yuce].
+
 
 
 ```{=latex}
@@ -707,6 +715,7 @@ The contribution of this reference is not a new doctrine but a new *substrate*: 
 
 
 ```{=latex}
+% transmission-end-page-break
 \newpage
 ```
 
@@ -725,7 +734,7 @@ The contribution of this reference is not a new doctrine but a new *substrate*: 
 \section*{END OF TRANSMISSION}\label{end-of-transmission}
 ```
 
-**Release:** v1.0.0 · DOI `10.5281/zenodo.21137276` · SHA-256 `pending…` · pairing pending
+**Release:** v1.1.0 · DOI `10.5281/zenodo.21137276` · SHA-256 `pending…` · pairing pending
 
 ![Integrity QR strip](../figures/transmission_integrity_strip.png){width=88%}
 

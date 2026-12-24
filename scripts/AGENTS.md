@@ -25,7 +25,7 @@ audit remediation).
 | `generate_manuscript_variables.py` | `src.manuscript_variables.compute_and_save` | `output/data/manuscript_variables.json` |
 | `z_generate_manuscript_variables.py` | `src.manuscript_variables.compute_and_save`, `infrastructure.rendering.manuscript_injection` | `output/data/manuscript_variables.json` + injected `output/manuscript/*` |
 | `generate_figures.py` | `src.viz.build_figures` (binding + domain renderers over `legal_informatics.figure_bundle`) | `output/figures/*.png` |
-| `finalize_web_export.py` | — | `output/web/figures` (symlink or copy) |
+| `finalize_web_export.py` | `src.web_export.strip_run_local_figures` | `output/web/figures` (symlink or copy); strips run-local figure references |
 | `scrape_updates.py` | `legal_informatics.legal_updates`, `legal_informatics.legal_updates_ingestion` | `output/data/legal_updates_discovery.json` (+ ingestion state ledger under `output/data/legal_updates_store/`) |
 | `check_module_map.py` | `legal_informatics.module_map` | Checks/rewrites `src/AGENTS.md` against `src/` and `config/module_groups.yaml` |
 | `check_docs_inventory.py` | `legal_informatics.inventory`, `legal_informatics.privacy_labels` | `output/data/project_inventory.json` |

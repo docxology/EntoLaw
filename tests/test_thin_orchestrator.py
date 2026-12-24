@@ -117,6 +117,15 @@ def test_missing_fixture_body_clear_error(tmp_path: Path) -> None:
     assert "missing fixture body" in result.stderr
 
 
+def test_default_feed_registry_loads_the_shipped_config(tmp_path: Path) -> None:
+    """describe without --config resolves the registry that ships in config/."""
+    output = tmp_path / "manifest.json"
+    result = _run("describe", "--output", str(output))
+    assert result.returncode == 0, result.stderr
+    manifest = json.loads(output.read_text(encoding="utf-8"))
+    assert manifest["feeds"], "the shipped feed registry declares at least one feed"
+
+
 def test_script_registered_in_surface_docs() -> None:
     """The orchestrator is rostered in the scripts/ surface documentation."""
     docs_root = SCRIPT_PATH.parent

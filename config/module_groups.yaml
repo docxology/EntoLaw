@@ -61,3 +61,4 @@ groups:
       - viz_cover
       - case_candidate_metrics
       - registry_analysis
+      - web_export

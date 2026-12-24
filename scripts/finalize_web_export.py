@@ -2,9 +2,15 @@
 from __future__ import annotations
 
 import shutil
+import sys
 from pathlib import Path
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
+for _p in (PROJECT_ROOT, PROJECT_ROOT / "src"):
+    if str(_p) not in sys.path:
+        sys.path.insert(0, str(_p))
+
+from src.web_export import strip_run_local_figures  # noqa: E402
 
 
 def ensure_web_figure_link(project_root: Path = PROJECT_ROOT) -> Path:
@@ -35,6 +41,8 @@ def ensure_web_figure_link(project_root: Path = PROJECT_ROOT) -> Path:
 
 def main() -> int:
     link = ensure_web_figure_link()
+    for path in strip_run_local_figures(link.parent):
+        print(path)
     print(link)
     return 0
 

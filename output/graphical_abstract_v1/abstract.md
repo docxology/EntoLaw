@@ -6,12 +6,15 @@ A selected chronology and entity index from the public case, patent, agreement a
 
 **Selected chronology (4 event rows)**
 
-- 1988-04-12 (day, reported) — Patent and agreement — Transgenic-mammal patent issued — source Targeted public reading ledger · docs/research/depth\_readings.json at /readings/1/publication, characters 21–42 (declared\_summary).
-- 1999-07-01 (day, reported) — Patent and agreement — PHS and DuPont agreement effective — source Targeted public reading ledger · docs/research/depth\_readings.json at /readings/2/publication, characters 21–43 (declared\_summary).
-- 2019-02-04 (day, reported) — Court opinions — Westerfield appellate opinion — source Targeted public reading ledger · docs/research/depth\_readings.json at /readings/3/publication, characters 0–30 (declared\_summary).
-- 2022-05-31 (day, reported) — Court opinions — Almond Alliance appellate opinion — source Targeted public reading ledger · docs/research/depth\_readings.json at /readings/4/publication, characters 0–35 (declared\_summary).
+**Patent and agreement (2 events)**
+- 1988-04-12 (day, reported) — Transgenic-mammal patent issued — source Targeted public reading ledger · docs/research/depth\_readings.json at /readings/1/publication, characters 21–42 (declared\_summary).
+- 1999-07-01 (day, reported) — PHS and DuPont agreement effective — source Targeted public reading ledger · docs/research/depth\_readings.json at /readings/2/publication, characters 21–43 (declared\_summary).
 
-Rows follow the start of each stated date interval. Spacing is ordinal. The order of overlapping intervals is uncertain. Undated rows are separate.
+**Court opinions (2 events)**
+- 2019-02-04 (day, reported) — Westerfield appellate opinion — source Targeted public reading ledger · docs/research/depth\_readings.json at /readings/3/publication, characters 0–30 (declared\_summary).
+- 2022-05-31 (day, reported) — Almond Alliance appellate opinion — source Targeted public reading ledger · docs/research/depth\_readings.json at /readings/4/publication, characters 0–35 (declared\_summary).
+
+Rows within one lane follow the start of each stated date interval; spacing is ordinal and the order of overlapping intervals is uncertain. Undated rows close their lane.
 
 **Selected entities by evidence role (7 rows)**
 

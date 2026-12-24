@@ -13,8 +13,9 @@
 **State:** unpublished / pending pairing
 
 **Pairing:** pending — unresolved:
-- ✗ GitHub release URL: `pending`
-- ✗ PDF SHA-256: `pending`
+
+- GitHub release URL: `pending`
+- PDF SHA-256: `pending`
 
 ```{=latex}
 \subsubsection*{Release metadata}
@@ -23,7 +24,7 @@
 | Field | Value |
 | --- | --- |
 | Title | Entomological Law |
-| Version | 1.0.0 |
+| Version | 1.1.0 |
 | Concept DOI | 10.5281/zenodo.21137276 |
 | GitHub | docxology/EntoLaw |
 | Zenodo | [https://zenodo.org/records/21137276](https://zenodo.org/records/21137276) |

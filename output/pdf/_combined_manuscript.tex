@@ -124,14 +124,14 @@
   pdfcreator={LaTeX via pandoc}}
 
 \ifXeTeX
-\special{pdf:trailerid [ <70bb832622e0fa4f0d4c5dcbd11ea059> <70bb832622e0fa4f0d4c5dcbd11ea059> ]}
+\special{pdf:trailerid [ <9f3217e3b231e9fb7d36b1d627a1055e> <9f3217e3b231e9fb7d36b1d627a1055e> ]}
 \fi
 \ifPDFTeX
 \pdftrailerid{}
-\pdftrailer{/ID [ <70bb832622e0fa4f0d4c5dcbd11ea059> <70bb832622e0fa4f0d4c5dcbd11ea059> ]}
+\pdftrailer{/ID [ <9f3217e3b231e9fb7d36b1d627a1055e> <9f3217e3b231e9fb7d36b1d627a1055e> ]}
 \fi
 \ifLuaTeX
-\pdfvariable trailerid {[ <70bb832622e0fa4f0d4c5dcbd11ea059> <70bb832622e0fa4f0d4c5dcbd11ea059> ]}
+\pdfvariable trailerid {[ <9f3217e3b231e9fb7d36b1d627a1055e> <9f3217e3b231e9fb7d36b1d627a1055e> ]}
 \fi
 
 \title{Entomological Law}
@@ -140,11 +140,25 @@
 
 \IfFileExists{seqsplit.sty}{\usepackage{seqsplit}}{}
 \providecommand{\seqsplit}[1]{#1}
-\protected\def\breakseq#1{\seqsplit{#1}}
-\protected\def\breaktt#1{\begingroup\ttfamily\seqsplit{#1}\endgroup}
+\ExplSyntaxOn
+\tl_new:N \l_tpl_brk_tl
+\cs_new_protected:Npn \tpl_break_punct:n #1
+  {
+    \tl_set:Nn \l_tpl_brk_tl {#1}
+    \regex_replace_all:nnN { ([A-Za-z0-9]{27,}) } { \c{seqsplit}\cB\{\1\cE\} } \l_tpl_brk_tl
+    \tl_replace_all:Nnn \l_tpl_brk_tl { / } { / \allowbreak }
+    \tl_replace_all:Nnn \l_tpl_brk_tl { \_ } { \_ \allowbreak }
+    \tl_replace_all:Nnn \l_tpl_brk_tl { . } { . \allowbreak }
+    \tl_replace_all:Nnn \l_tpl_brk_tl { - } { - \allowbreak }
+    \tl_replace_all:Nnn \l_tpl_brk_tl { : } { : \allowbreak }
+    \tl_use:N \l_tpl_brk_tl
+  }
+\protected\def\breakseq#1{\tpl_break_punct:n {#1}}
+\protected\def\breaktt#1{\begingroup\ttfamily\tpl_break_punct:n {#1}\endgroup}
+\ExplSyntaxOff
 \title{Entomological Law}
 \author{Daniel Ari Friedman}
-\date{2026-07-02}
+\date{2026-11-29}
 
 \usepackage{amsmath}
 \usepackage{amssymb}
@@ -167,6 +181,10 @@
 \newtheorem{remark}[theorem]{Remark}
 \newtheorem{example}[theorem]{Example}
 
+\usepackage{fvextra}
+\fvset{breaklines=true,breakanywhere=true,breaknonspaceingroup=true,breaksymbolleft={},breaksymbolright={},breakanywheresymbolpre={},breakanywheresymbolpost={}}
+\RecustomVerbatimEnvironment{verbatim}{Verbatim}{}
+
 \begin{document}
 \maketitle
 
@@ -181,8 +199,15 @@
 
 \textbf{State:} unpublished / pending pairing
 
-\textbf{Pairing:} pending --- unresolved: - ✗ GitHub release URL:
-\texttt{pending} - ✗ PDF SHA-256: \texttt{pending}
+\textbf{Pairing:} pending --- unresolved:
+
+\begin{itemize}
+\tightlist
+\item
+  GitHub release URL: \texttt{pending}
+\item
+  PDF SHA-256: \texttt{pending}
+\end{itemize}
 
 \subsubsection*{Release metadata}
 
@@ -192,16 +217,16 @@
   >{\raggedright\arraybackslash}p{(\linewidth - 2\tabcolsep) * \real{0.5000}}@{}}
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
-Field
+F\penalty1000{}i\penalty1000{}e\penalty1000{}l\penalty1000{}d
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-Value
+V\penalty1000{}a\penalty1000{}l\penalty1000{}u\penalty1000{}e
 \end{minipage} \\
 \midrule\noalign{}
 \endhead
 \bottomrule\noalign{}
 \endlastfoot
 Title & Entomological Law \\
-Version & 1.0.0 \\
+Version & 1.1.0 \\
 Concept DOI & 10.5281/zenodo.21137276 \\
 GitHub & docxology/EntoLaw \\
 Zenodo & \url{https://zenodo.org/records/21137276} \\
@@ -301,26 +326,19 @@ analogy.
 
 \textbf{Selected chronology (4 event rows)}
 
-\begin{itemize}
-\tightlist
-\item
-  1988-04-12 (day, reported) --- Patent and agreement ---
-  Transgenic-mammal patent issued --- source Targeted public reading
-  ledger.
-\item
-  1999-07-01 (day, reported) --- Patent and agreement --- PHS and DuPont
-  agreement effective --- source Targeted public reading ledger.
-\item
-  2019-02-04 (day, reported) --- Court opinions --- Westerfield
-  appellate opinion --- source Targeted public reading ledger.
-\item
-  2022-05-31 (day, reported) --- Court opinions --- Almond Alliance
-  appellate opinion --- source Targeted public reading ledger.
-\end{itemize}
+\textbf{Patent and agreement (2 events)} - 1988-04-12 (day, reported)
+--- Transgenic-mammal patent issued --- source Targeted public reading
+ledger. - 1999-07-01 (day, reported) --- PHS and DuPont agreement
+effective --- source Targeted public reading ledger.
 
-Rows follow the start of each stated date interval. Spacing is ordinal.
-The order of overlapping intervals is uncertain. Undated rows are
-separate.
+\textbf{Court opinions (2 events)} - 2019-02-04 (day, reported) ---
+Westerfield appellate opinion --- source Targeted public reading ledger.
+- 2022-05-31 (day, reported) --- Almond Alliance appellate opinion ---
+source Targeted public reading ledger.
+
+Rows within one lane follow the start of each stated date interval;
+spacing is ordinal and the order of overlapping intervals is uncertain.
+Undated rows close their lane.
 
 \textbf{Selected entities by evidence role (7 rows)}
 
@@ -414,11 +432,15 @@ their registry evidence in the roles-overview figure.
   >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
-Legal role of the insect
+L\penalty1000{}e\penalty1000{}g\penalty1000{}a\penalty1000{}l
+r\penalty1000{}o\penalty1000{}l\penalty1000{}e of
+t\penalty1000{}h\penalty1000{}e
+i\penalty1000{}n\penalty1000{}s\penalty1000{}e\penalty1000{}c\penalty1000{}t
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-Domain
+D\penalty1000{}o\penalty1000{}m\penalty1000{}a\penalty1000{}i\penalty1000{}n
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-Core question
+C\penalty1000{}o\penalty1000{}r\penalty1000{}e
+q\penalty1000{}u\penalty1000{}e\penalty1000{}s\penalty1000{}t\penalty1000{}i\penalty1000{}o\penalty1000{}n
 \end{minipage} \\
 \midrule\noalign{}
 \endhead
@@ -1304,9 +1326,12 @@ multinational authorities are design questions, not late-stage paperwork
 underpins the screwworm-eradication program, which re-entered the U.S.
 legal and veterinary agenda when New World screwworm was confirmed in a
 calf in Zavala County, Texas, on June 3, 2026; the Texas Animal Health
-Commission later described an established infested zone, quarantine
-limits on movement of warm-blooded animals, and joint federal-state
-surveillance and response work \citep{tahc_nws2026}.
+Commission later described an established infested zone, movement
+restrictions requiring prior authorization before moving warm-blooded
+animals out of an infested zone (initially framed on its emergency page
+as a quarantine before shifting to movement-restriction wording by July
+2026), and joint federal-state surveillance and response work
+\citep{tahc_nws2026}.
 
 \subsection{Insect food and feed as regulated
 markets}\label{insect-food-and-feed-as-regulated-markets}
@@ -1588,11 +1613,12 @@ The themes, and the roles each links, are catalogued below.
   >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
-Theme
+T\penalty1000{}h\penalty1000{}e\penalty1000{}m\penalty1000{}e
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-Roles linked
+R\penalty1000{}o\penalty1000{}l\penalty1000{}e\penalty1000{}s
+l\penalty1000{}i\penalty1000{}n\penalty1000{}k\penalty1000{}e\penalty1000{}d
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-Description
+D\penalty1000{}e\penalty1000{}s\penalty1000{}c\penalty1000{}r\penalty1000{}i\penalty1000{}p\penalty1000{}t\penalty1000{}i\penalty1000{}o\penalty1000{}n
 \end{minipage} \\
 \midrule\noalign{}
 \endhead
@@ -1832,12 +1858,15 @@ current-status claims do not. Each externally-sourced statistic written
 as a numeral, and each date-sensitive status claim that the manuscript
 needs to preserve, is registered in \breaktt{data/claim\_ledger.yaml}
 with a verification record: the source URL, a verbatim supporting quote,
-an as-of date, a confidence label, and the date the check was last run.
-The current ledger contains 20 quote-backed entries, with section
-coverage shown in the claim-ledger coverage figure. Two oracles bind
-these claims. The \textbf{offline} oracle
-(\breaktt{src.claim\_ledger.validate\_claim\_ledger}) proves each claim
-is attributed to a real bibliography key, anchored to a declared
+an as-of date, a confidence label, the date the check was last run, and
+optionally a Web Archive snapshot URL (\texttt{archive\_url}) and
+normalized plain-text SHA-256 digest (\breaktt{source\_text\_sha256}) so
+a later page change immediately identifies every claim resting on the
+superseded version \citep{uisin2026_yuce}. The current ledger contains
+20 quote-backed entries, with section coverage shown in the claim-ledger
+coverage figure. Two oracles bind these claims. The \textbf{offline}
+oracle (\breaktt{src.claim\_ledger.validate\_claim\_ledger}) proves each
+claim is attributed to a real bibliography key, anchored to a declared
 section, and carries a complete, fail-closed verification block --- it
 cannot prove a number is \emph{true}. The \textbf{live} oracle
 (\breaktt{tests/test\_live\_claim\_sources.py}, run with
@@ -1950,10 +1979,10 @@ pipeline step --- see \breaktt{docs/CASE\_CANDIDATES.md} for the
 promotion path and the boundary \breaktt{tests/test\_case\_candidates.py}
 enforces around it.
 
-Finally, this build carries its own provenance: generated on
-\texttt{Darwin\ arm64} under Python \texttt{3.15.2} from configuration
-hash \breaktt{1ec3a8837d9f0773}, with build stamp
-\breaktt{2026-07-02T00:00:00Z}. The stamp is not the wall clock: it is
+Finally, this build carries its own provenance: generated under the
+declared Python \texttt{3.15.2} from configuration hash
+\breaktt{a71202b22b3c6908}, with build stamp
+\breaktt{2026-11-29T00:00:00Z}. The stamp is not the wall clock: it is
 \breaktt{SOURCE\_DATE\_EPOCH} when an outer build pins one, and otherwise
 the manuscript's declared date, so the same version-controlled inputs on
 the same platform regenerate the inventories, the figures, the
@@ -2083,11 +2112,16 @@ verify.
   >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}@{}}
 \toprule\noalign{}
 \begin{minipage}[b]{\linewidth}\raggedright
-Research question
+R\penalty1000{}e\penalty1000{}s\penalty1000{}e\penalty1000{}a\penalty1000{}r\penalty1000{}c\penalty1000{}h
+q\penalty1000{}u\penalty1000{}e\penalty1000{}s\penalty1000{}t\penalty1000{}i\penalty1000{}o\penalty1000{}n
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-Discriminating evidence
+D\penalty1000{}i\penalty1000{}s\penalty1000{}c\penalty1000{}r\penalty1000{}i\penalty1000{}m\penalty1000{}i\penalty1000{}n\penalty1000{}a\penalty1000{}t\penalty1000{}i\penalty1000{}n\penalty1000{}g
+e\penalty1000{}v\penalty1000{}i\penalty1000{}d\penalty1000{}e\penalty1000{}n\penalty1000{}c\penalty1000{}e
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedright
-Limit on access or inference
+L\penalty1000{}i\penalty1000{}m\penalty1000{}i\penalty1000{}t on
+a\penalty1000{}c\penalty1000{}c\penalty1000{}e\penalty1000{}s\penalty1000{}s
+or
+i\penalty1000{}n\penalty1000{}f\penalty1000{}e\penalty1000{}r\penalty1000{}e\penalty1000{}n\penalty1000{}c\penalty1000{}e
 \end{minipage} \\
 \midrule\noalign{}
 \endhead
@@ -2439,12 +2473,21 @@ scholarship can extend without the map and the territory drifting apart.
 That spine is what this project supplies, and sec.~\ref{sec:methods}
 documents exactly how far its guarantees reach --- and where they stop.
 
+\subsection{Acknowledgments}\label{acknowledgments}
+
+We thank Aset Uisin (OrganeticSphere) for an independent deterministic
+evidence-kernel audit using YuCe (\texttt{yuce} v0.3.1) across Web
+Archive snapshots and the live Texas Animal Health Commission screwworm
+page, which surfaced the summer 2026 wording shift in
+\breaktt{new-world-screwworm-spread-2026} and motivated adding optional
+archive-URL and normalized-page-digest pinning (\texttt{archive\_url},
+\breaktt{source\_text\_sha256}) to the claim ledger
+\citep{uisin2026_yuce}.
+
 \newpage
 
 \section{References: Sources Cited in the Field
 Map}\label{sec:references}
-
-\newpage
 
 
 
@@ -2452,6 +2495,9 @@ Map}\label{sec:references}
 \renewcommand{\bibsection}{}
 
 \bibliography{references}
+% transmission-end-page-break
+\newpage
+
 % transmission-end-bookend
 \clearpage
 \thispagestyle{empty}
@@ -2463,7 +2509,7 @@ Map}\label{sec:references}
 \section*{END OF TRANSMISSION}
 \phantomsection\label{end-of-transmission}
 
-\textbf{Release:} v1.0.0 \texorpdfstring{\ensuremath{\cdot}}{.} DOI \breaktt{10.5281/zenodo.21137276} \texorpdfstring{\ensuremath{\cdot}}{.}
+\textbf{Release:} v1.1.0 \texorpdfstring{\ensuremath{\cdot}}{.} DOI \breaktt{10.5281/zenodo.21137276} \texorpdfstring{\ensuremath{\cdot}}{.}
 SHA-256 \texttt{pending…} \texorpdfstring{\ensuremath{\cdot}}{.} pairing pending
 
 \begin{figure}

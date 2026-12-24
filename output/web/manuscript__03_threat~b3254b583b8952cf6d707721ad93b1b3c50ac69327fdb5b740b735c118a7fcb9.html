@@ -1,0 +1,815 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc 3.15" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <meta name="author" content="Daniel Ari Friedman" />
+  <meta name="description" content="A Field Map of Insects as Evidence, Threat, Property, Product, Patient, and Weapon" />
+  <title>Entomological Law</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      color: light-dark(#1a1a1a, #fdfdfd);
+      background-color: #fdfdfd;
+      background-color: light-dark(#fdfdfd, #1a1a1a);
+      color-scheme: light dark;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a, a:visited {
+      color: inherit;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid;
+      border-color: #e6e6e6;
+      border-color: light-dark(#e6e6e6, #4c4c4c);
+      color: #606060;
+      color: light-dark(#606060, #b6b6b6);
+    }
+    code {
+      white-space: pre-wrap;
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid currentColor;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid currentColor;
+      border-bottom: 1px solid currentColor;
+    }
+    th {
+      border-top: 1px solid currentColor;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    @media print {
+      html {
+        color-scheme: light only;
+      }
+      html, body, pre, code {
+        background-color: transparent;
+      }
+      body, a, a:visited, blockquote {
+        color: black;
+      }
+      pre, code {
+        padding: 0;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    span.smallcaps{font-variant: small-caps;}
+    em, em em em, em em em em em {
+      font-style: italic;
+    }
+    em em, em em em em {
+      font-style: normal;
+    }
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+    /* CSS for citations */
+    div.csl-bib-body { }
+    div.csl-entry {
+      clear: both;
+    }
+    .hanging-indent div.csl-entry {
+      margin-left:2em;
+      text-indent:-2em;
+    }
+    div.csl-left-margin {
+      min-width:2em;
+      float:left;
+    }
+    div.csl-right-inline {
+      margin-left:2em;
+      padding-left:1em;
+    }
+    div.csl-indent {
+      margin-left: 2em;
+    }  </style>
+  <script data-template-mathjax-config>
+window.MathJax = window.MathJax || {};
+window.MathJax.chtml = Object.assign({}, window.MathJax.chtml, {
+  fontURL: "https://cdn.jsdelivr.net/npm/@mathjax/mathjax-newcm-font@4.0.0/chtml/woff2",
+  dynamicPrefix: "https://cdn.jsdelivr.net/npm/@mathjax/mathjax-newcm-font@4.0.0/chtml/dynamic"
+});
+var templateMathOutput = window.MathJax.output || {};
+window.MathJax.output = Object.assign({}, templateMathOutput, {
+  displayOverflow: "scroll",
+  linebreaks: Object.assign({}, templateMathOutput.linebreaks, {
+    inline: false,
+    width: "100%",
+    lineleading: 0.5
+  })
+});
+var templateMathOptions = window.MathJax.options || {};
+window.MathJax.options = Object.assign({}, templateMathOptions, {
+  renderActions: Object.assign({}, templateMathOptions.renderActions, {
+    // Use the documented find action/MathItem extension point. MathJax 4.0.0's
+    // default finder spreads every DOM text run into push() arguments, exceeding
+    // the browser argument stack on large books even with very little math.
+    find: [10, function (doc) {
+      if (doc.processed.isSet("findMath")) return;
+      var adaptor = doc.adaptor;
+      adaptor.document = doc.document;
+      var containers = adaptor.getElements(
+        doc.options.elements || [adaptor.body(doc.document)], doc.document
+      );
+      // Retain the pinned HTMLDocument.findPosition source offsets/order
+      // (MathJax-src 4.0.0, ts/handlers/html/HTMLDocument.ts, Apache-2.0).
+      function position(nodes, item, location, delim) {
+        var parts = nodes[item.n];
+        var index = location.n;
+        var order = item.n;
+        var increment = 1 / (parts.length || 1);
+        for (var part of parts) {
+          if (index <= part[1] && adaptor.kind(part[0]) === "#text") {
+            return {i: order, node: part[0], n: Math.max(index, 0), delim: delim};
+          }
+          index -= part[1];
+          order += increment;
+        }
+        return {node: null, n: 0, delim: delim};
+      }
+      for (var jax of doc.inputJax) {
+        var list = new doc.options.MathList();
+        if (jax.processStrings) {
+          var strings = [];
+          var nodes = [];
+          for (var container of containers) {
+            var found = doc.domStrings.find(container);
+            // Append individually: neither DOM size nor expression count becomes
+            // a function argument count. Keep the scanner's complete run mapping.
+            for (var string of found[0]) strings.push(string);
+            for (var nodeList of found[1]) nodes.push(nodeList);
+          }
+          for (var item of jax.findMath(strings)) {
+            list.push(new doc.options.MathItem(
+              item.math, jax, item.display,
+              position(nodes, item, item.start, item.open),
+              position(nodes, item, item.end, item.close)
+            ));
+          }
+        } else {
+          for (var container of containers) {
+            for (var item of jax.findMath(container)) {
+              list.push(new doc.options.MathItem(
+                item.math, jax, item.display, item.start, item.end
+              ));
+            }
+          }
+        }
+        doc.math.merge(list);
+      }
+      doc.processed.set("findMath");
+    }, "", false]
+  })
+});
+window.normalizeTemplateMathJaxAria = function () {
+  document.querySelectorAll("mjx-speech[aria-roledescription]").forEach(function (node) {
+    var roleDescription = node.getAttribute("aria-roledescription") || "";
+    if (/[-]/.test(roleDescription)) {
+      node.setAttribute("aria-roledescription", "mathematical expression");
+    }
+  });
+};
+window.MathJax.startup = Object.assign({}, window.MathJax.startup, {
+  ready: function () {
+    var measuredWidth = document.documentElement.clientWidth;
+    var reflowQueued = false;
+    window.MathJax.startup.defaultReady();
+    window.templateMathJaxReflowPromise = window.MathJax.startup.promise.then(
+      window.normalizeTemplateMathJaxAria
+    );
+    function reflowDisplayMath() {
+      if (reflowQueued || document.documentElement.clientWidth === measuredWidth) return;
+      reflowQueued = true;
+      window.templateMathJaxReflowPromise = window.templateMathJaxReflowPromise
+        .catch(function () { /* A later resize may retry a failed render. */ })
+        .then(async function () {
+          var width = document.documentElement.clientWidth;
+          try {
+            // MathJax 4 MathItem.STATE.METRICS = 110. Restart from metrics
+            // after a viewport change rather than retaining old container widths.
+            await window.MathJax.startup.document.rerenderPromise(110);
+            window.normalizeTemplateMathJaxAria();
+            window.templateMathJaxReflowError = null;
+          } catch (error) {
+            window.templateMathJaxReflowError = String(error);
+            console.error("MathJax viewport reflow failed", error);
+            throw error;
+          } finally {
+            measuredWidth = width;
+            reflowQueued = false;
+          }
+        })
+        .then(reflowDisplayMath);
+      // Keep failure observable to callers without an unhandled rejection.
+      window.templateMathJaxReflowPromise.catch(function () {});
+    }
+    window.addEventListener("resize", reflowDisplayMath);
+    // Also cover a resize that happened during the initial asynchronous render.
+    window.templateMathJaxReflowPromise.then(reflowDisplayMath);
+  }
+});
+</script>
+<script defer=""  type="text/javascript" src="https://cdn.jsdelivr.net/npm/mathjax@4.0.0/tex-chtml.js" integrity="sha384-2BWc4dVaHADUocwKrUrK9u3iDwHxVMKXWEcoRmUkXYSFKhAsgVAYClu9ydNuo5Oz" crossorigin="anonymous"></script>
+
+<link data-template-favicon rel="icon" href="favicon.ico">
+
+<style>
+:root {
+  --brand-1: #5b6ee0;
+  --web-bg: #f8f8f8;
+  --web-surface: #ffffff;
+  --web-text: #2c3e50;
+  --web-border: #bdc3c7;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --brand-1: #7e8ce8;
+    --web-bg: #0f1420;
+    --web-surface: #161c2b;
+    --web-text: #e6eaf2;
+    --web-border: #2a3447;
+  }
+}
+.theorem-box {
+  border-left: 4px solid var(--brand-1);
+  background: var(--web-surface);
+  padding: 0.6em 1em;
+  margin: 1.1em 0;
+  border-radius: 0 4px 4px 0;
+}
+.theorem-box.definition { border-left-style: dashed; }
+.theorem-box > p:first-child { margin-top: 0; }
+.theorem-box > p:last-child { margin-bottom: 0; }
+.figure-long-description {
+  border: 1px solid var(--web-border);
+  border-radius: 4px;
+  margin-block: 0.75rem;
+  padding: 0.5rem 0.75rem;
+}
+.figure-long-description > summary { cursor: pointer; font-weight: 700; }
+.figure-long-description > p { max-width: 80ch; overflow-wrap: anywhere; }
+.figure-exact-values { max-width: 80ch; overflow-wrap: anywhere; }
+code { overflow-wrap: anywhere; word-break: break-word; }
+pre {
+  max-width: 100%;
+  overflow: visible;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+pre code { overflow-wrap: inherit; white-space: inherit; word-break: inherit; }
+div.sourceCode { max-width: 100%; overflow: visible; }
+pre.sourceCode { background: #2c3e50; color: #ecf0f1; }
+pre.sourceCode code,
+pre.sourceCode code span { color: inherit; font-style: inherit; font-weight: inherit; }
+blockquote { color: inherit; }
+pre > code.sourceCode { white-space: pre-wrap; }
+pre > code.sourceCode > span {
+  display: block;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+.math.inline {
+  display: inline-block;
+  max-width: 100%;
+  margin: 0;
+  overflow-x: auto;
+  vertical-align: middle;
+}
+mjx-container[display="true"] { max-width: 100%; overflow-x: auto; }
+.table-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scrollbar-gutter: stable;
+}
+.table-scroll:focus-visible {
+  outline: 3px solid var(--brand-1);
+  outline-offset: 3px;
+}
+.table-scroll > table { margin-block: 0; display: table; min-width: 0; width: 100%; }
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  max-width: 100%;
+}
+
+body {
+  font-family: 'Liberation Serif', 'Times New Roman', serif;
+  line-height: 1.6;
+  width: min(100%, 800px);
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #f8f8f8;
+  color: #1a1a1a;
+  overflow-wrap: break-word;
+}
+
+main,
+nav,
+section,
+article,
+figure,
+figcaption {
+  min-width: 0;
+}
+
+.skip-link {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  padding: 0.65rem 0.9rem;
+  transform: translateY(-120%);
+  background-color: #1a1a1a;
+  color: #ffffff;
+  font-family: sans-serif;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.skip-link:visited {
+  color: #ffffff;
+}
+
+.skip-link:focus,
+.skip-link:focus-visible {
+  transform: translateY(0);
+}
+
+@media (max-width: 600px) {
+  body {
+    width: 100%;
+    max-width: 100%;
+    padding: 16px;
+  }
+
+  figure img {
+    width: 100% !important;
+  }
+
+  .table-scroll > table {
+    table-layout: fixed;
+    width: 100%;
+  }
+
+  th, td {
+    padding: 4px 5px;
+    font-size: max(12px, 0.85em);
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+
+  th code {
+    white-space: normal;
+    overflow-wrap: anywhere;
+    word-break: break-word;
+  }
+}
+
+@media (max-width: 800px) {
+  body {
+    width: 100%;
+    max-width: 100vw;
+    margin: 0 auto;
+  }
+}
+
+@media screen and (max-width: 800px) {
+  /* Keep resized figures proportional when the reading column constrains their width. */
+  figure img:not(table img) {
+    height: auto !important;
+  }
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: #2c3e50;
+  border-bottom: 2px solid #3498db;
+  padding-bottom: 5px;
+  overflow-wrap: anywhere;
+}
+
+code {
+  /* Nested code inherits Pandoc's reduced mobile and table text sizes. */
+  font-size: max(12px, 0.85em);
+  background-color: #ecf0f1;
+  padding: 2px 4px;
+  border-radius: 3px;
+  font-family: 'Liberation Mono', 'Courier New', monospace;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+small, sub, sup {
+  font-size: max(12px, 0.75em);
+}
+
+pre {
+  background-color: #2c3e50;
+  color: #ecf0f1;
+  padding: 15px;
+  border-radius: 5px;
+  max-width: 100%;
+  overflow: visible;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+pre code {
+  background-color: transparent;
+  padding: 0;
+  border-radius: 0;
+  overflow-wrap: inherit;
+  white-space: inherit;
+  word-break: inherit;
+}
+
+div.sourceCode {
+  max-width: 100%;
+  overflow: visible;
+}
+
+pre.sourceCode {
+  background: #2c3e50;
+  color: #ecf0f1;
+}
+
+pre.sourceCode code,
+pre.sourceCode code span {
+  color: inherit;
+  font-style: inherit;
+  font-weight: inherit;
+}
+
+blockquote {
+  color: inherit;
+}
+
+pre > code.sourceCode {
+  white-space: pre-wrap;
+}
+
+pre > code.sourceCode > span {
+  display: block;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+table {
+  border-collapse: separate;
+  border-spacing: 0;
+  table-layout: fixed;
+  min-width: 0;
+  max-width: none;
+  width: 100%;
+  margin: 20px 0;
+}
+
+.table-scroll {
+  max-width: 100%;
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+  scrollbar-gutter: stable;
+}
+
+.table-scroll:focus-visible {
+  outline: 3px solid #1f6f8b;
+  outline-offset: 3px;
+}
+
+.table-scroll > table {
+  margin-block: 0;
+  display: table;
+  min-width: 0;
+  width: 100%;
+}
+
+figure {
+  max-width: 100%;
+  margin: 1.5rem 0;
+}
+
+th, td {
+  min-width: 0;
+  max-width: none;
+  border: 0;
+  box-shadow: inset 0 0 0 1px #bdc3c7;
+  overflow-wrap: anywhere;
+  padding: 8px;
+  text-align: left;
+}
+
+th {
+  background-color: #1f6f8b;
+  color: white;
+}
+
+/* Preserve a complete inline-code header within the table's scroll region. */
+th code {
+  color: inherit;
+  background-color: transparent;
+  white-space: nowrap;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  border: 0;
+  outline: 1px solid #bdc3c7;
+  margin: 20px 0;
+  display: block;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+a {
+  color: #b91c1c;
+  text-decoration: underline;
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.14em;
+  overflow-wrap: anywhere;
+}
+
+a:visited {
+  color: #8f1d1d;
+}
+
+a:hover {
+  text-decoration-thickness: 0.14em;
+}
+
+a:focus-visible {
+  outline: 3px solid #1f6f8b;
+  outline-offset: 3px;
+}
+
+.toc {
+  background-color: #ecf0f1;
+  padding: 20px;
+  border-radius: 5px;
+  margin-bottom: 30px;
+}
+
+.toc a,
+#TOC a {
+  color: #b91c1c;
+  display: inline-block;
+  min-height: 28px;
+  line-height: 1.5;
+  padding-block: 2px;
+}
+
+.toc li,
+#TOC li {
+  margin-block: 1px;
+}
+
+.math {
+  text-align: center;
+  margin: 20px 0;
+  font-size: 1.1em;
+}
+
+.math.inline {
+  display: inline-block;
+  max-width: 100%;
+  margin: 0;
+  overflow-x: auto;
+  vertical-align: middle;
+}
+
+mjx-container[display="true"] {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  padding-bottom: 0.25rem;
+}
+
+.figure {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.figure img {
+  max-width: 100%;
+  height: auto;
+  outline: 2px solid #3498db;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* A reading column keeps prose comfortable, but dense scientific figures need
+   a larger inspection surface.  The rendered image remains responsive and the
+   explicit link opens its source-resolution asset without changing the PDF. */
+.figure-full-size-link {
+  color: inherit;
+  display: block;
+  max-width: 100%;
+  text-align: center;
+}
+
+.figure-full-size-link img {
+  cursor: zoom-in;
+  margin-bottom: 0.45rem;
+}
+
+.figure-full-size-label {
+  color: #1f6f8b;
+  display: inline-block;
+  font-family: 'Liberation Sans', sans-serif;
+  font-size: 0.875rem;
+  font-weight: 700;
+  margin-bottom: 0.25rem;
+  text-decoration: underline;
+  text-underline-offset: 0.14em;
+}
+
+.figure-full-size-link:focus-visible {
+  outline: 3px solid #1f6f8b;
+  outline-offset: 4px;
+}
+
+@media (min-width: 1000px) {
+  /* Wide figure links stay within the viewport but extend beyond the prose
+     column. Do not clip their labels at the narrower body boundary. */
+  .figure-full-size-link {
+    left: 50%;
+    max-width: none;
+    position: relative;
+    transform: translateX(-50%);
+    width: min(1080px, calc(100vw - 3rem));
+  }
+}
+
+.figure-caption {
+  font-style: italic;
+  color: #4b5563;
+  margin-top: 10px;
+  text-align: center;
+}
+
+.figure-long-description,
+.figure-exact-values {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+
+</style>
+<script data-template-source-font-loader src="assets/source-web-fonts.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main-content">Skip to main content</a>
+<main id="main-content" tabindex="-1">
+<h1 data-number="5" id="sec:threat"><span class="header-section-number">5</span> The Insect as Threat: Quarantine, Invasion, and Vector Control</h1>
+<p>Where forensic law asks insects to <em>speak</em>, regulatory law tries to <em>stop them from moving</em>. The architecture is dense and federal. In the registry the threat role is statute-driven rather than case-driven: it is anchored by 18 instruments spanning the quarantine and public-health categories, summarized in the statutes-by-category figure.</p>
+<figure id="fig:statutes_by_category">
+<a class="figure-full-size-link" href="../figures/statutes_by_category.png" target="_blank" rel="noopener" aria-label="Open full-size Figure 8, The 43 registered instruments grouped across 9 structural categories"><img src="../figures/statutes_by_category.png" style="width:85.0%" alt="Figure 8: The 43 registered instruments grouped across 9 structural categories — forensic, quarantine, conservation, property, biotech/IP, food, welfare, public-health, and warfare. Read as: regulation follows the legal problem insects pose, not insect taxonomy itself. Why it matters: it shows why the same organism can move between food, biosecurity, conservation, and weapons law. Provenance: src/statutes.py via src.metrics. Caveat: a representative backbone, not every instrument in each category." /><span class="figure-full-size-label" aria-hidden="true">Open full-size figure</span></a>
+<figcaption>Figure 8: The 43 registered instruments grouped across 9 structural categories — forensic, quarantine, conservation, property, biotech/IP, food, welfare, public-health, and warfare. Read as: regulation follows the legal problem insects pose, not insect taxonomy itself. Why it matters: it shows why the same organism can move between food, biosecurity, conservation, and weapons law. Provenance: <code>src/statutes.py</code> via <code>src.metrics</code>. Caveat: a representative backbone, not every instrument in each category.</figcaption>
+</figure>
+<h2 data-number="5.1" id="us-quarantine-authority-and-plant-pest-movement"><span class="header-section-number">5.1</span> US quarantine authority and plant-pest movement</h2>
+<p>The modern statute sits on a nineteenth-century administrative architecture rather than a blank slate. Britain’s Destructive Insects Act made Colorado beetle an object of border prohibition, crop destruction, entry on land, official records, compensation, and penalties <span class="citation" data-cites="destructive_insects1877">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-destructive_insects1877" role="doc-biblioref">United Kingdom Parliament 1877</a>)</span>. Across North America, L. O. Howard’s 1898 USDA compilation shows states and provinces already translating insect damage into inspection offices, plant-trade controls, public-nuisance abatement, and model legislation before a national plant-quarantine statute existed <span class="citation" data-cites="howard1898_injurious_insect_laws">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-howard1898_injurious_insect_laws" role="doc-biblioref">Howard 1898</a>)</span>. California’s 1897 horticulture act is the sharpest example: scale insects, codling moth, and other destructive orchard pests could trigger county horticultural boards, entry and inspection, notice to eradicate or destroy eggs and larvae, summary abatement as a public nuisance, county-paid costs, and liens on the infested premises <span class="citation" data-cites="california_horticulture1897">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-california_horticulture1897" role="doc-biblioref">California Legislature 1897</a>)</span>. India’s Destructive Insects and Pests Act later cast insects, fungi, and other crop pests as import and interprovincial-movement risks <span class="citation" data-cites="india_destructive_insects1914">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-india_destructive_insects1914" role="doc-biblioref">India Legislative Department 1914</a>)</span>. Britain’s Plant Health Act 1967 then consolidated the 1877-1927 pest-law lineage, defining pests broadly enough to include insects at any life stage and preserving landing-control and destruction powers for articles likely to introduce a pest <span class="citation" data-cites="uk_plant_health1967">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-uk_plant_health1967" role="doc-biblioref">United Kingdom Parliament 1967</a>)</span>. In the United States, the Federal Insecticide Act treated insect-killing chemistry as a misbranding and adulteration problem in commerce, while the Plant Quarantine Act gave USDA authority over import exclusion, interstate quarantine, inspection, disinfection, certification, and a Federal Horticultural Board that included the Bureau of Entomology <span class="citation" data-cites="federal_insecticide1910 plant_quarantine1912">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-federal_insecticide1910" role="doc-biblioref">U.S. Congress 1910</a>, <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-plant_quarantine1912" role="doc-biblioref">1912</a>)</span>. The point is analytical: before modern environmental law, insect threat was already split among border control, local crop police powers, chemical-product integrity, federal entomology, and property-backed abatement.</p>
+<p>Russian and Soviet sources add a second route into the same architecture, and the route starts before the Soviet state. A 1749 Governing Senate decree on locusts in Belogorod Province ordered local authorities to trample and burn newly emerged swarms, plow breeding places, use smoke and noise against flying locusts, and report repeatedly to the Senate; in that instrument the insect is not just a crop injury but an administrative emergency with provincial labor, animal power, fire, plowing, ritual, courier, and reporting dimensions <span class="citation" data-cites="russian_senate1749_locust_belgorod">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-russian_senate1749_locust_belgorod" role="doc-biblioref">Governing Senate of the Russian Empire 1749</a>)</span>. Pallas’s 1781 <em>Icones Insectorum Praesertim Rossiae Sibiriaeque Peculiarium</em> adds the scientific bridge: insects of Russia and Siberia became objects that imperial natural history could name, illustrate, and compare before later agricultural law asked which named species required control <span class="citation" data-cites="pallas1781_icones_insectorum">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-pallas1781_icones_insectorum" role="doc-biblioref">Pallas 1781</a>)</span>. The Russian Entomological Society’s 1864 charter then made entomology a recognized expert institution; Keppen’s 1881-1883 <em>Vrednye nasekomye</em>, issued through the Department of Agriculture and Rural Industry, translated harmful insects into an administrative catalogue of species, crops, and control problems; and Danilevsky’s 1882 phylloxera commission report framed an insect as a contagion-like object of eradication, customs control, host-plant destruction, and quarantine <span class="citation" data-cites="russian_entomological_society1864_charter keppen1881_harmful_insects danilevsky1882_phylloxera">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-russian_entomological_society1864_charter" role="doc-biblioref">Russian Entomological Society 1864</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-keppen1881_harmful_insects" role="doc-biblioref">Keppen 1881</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-danilevsky1882_phylloxera" role="doc-biblioref">Danilevsky 1882</a>)</span>. Uvarov’s 1921 revision of <em>Locusta</em> then made locust swarming a problem of phase, periodicity, and migration rather than a mere episodic plague; that entomological move helps explain why a Soviet decree could treat locust control in the USSR-Afghanistan borderlands as an administrative and diplomatic problem <span class="citation" data-cites="uvarov1921_locusta_phase snk_locust_afghanistan1934">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-uvarov1921_locusta_phase" role="doc-biblioref">Uvarov 1921</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-snk_locust_afghanistan1934" role="doc-biblioref">Council of People’s Commissars of the USSR 1934</a>)</span>. Pavlovsky’s natural-focality doctrine did comparable work for vector-borne disease: ticks, mosquitoes, and other arthropod vectors became parts of landscape-specific disease foci that public-health authorities could map, surveil, and manage <span class="citation" data-cites="pavlovsky1939_natural_focality pavlovsky1946_vector_nidality">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-pavlovsky1939_natural_focality" role="doc-biblioref">Pavlovsky 1939</a>, <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-pavlovsky1946_vector_nidality" role="doc-biblioref">1946</a>)</span>. The comparative point is that Russian entomological governance was administrative before it was Soviet and ecological before it was environmental. Law did not merely name a pest; it borrowed from natural history and entomology to decide which institution, movement, landscape, host plant, or vector relation should trigger state action.</p>
+<p>The master contemporary statute is the Plant Protection Act, cited here at 7 U.S.C. §§ 7701–7786, which empowers the U.S. Department of Agriculture’s Animal and Plant Health Inspection Service (APHIS) to prohibit movement, declare quarantines, require permits, and seize or destroy infested articles <span class="citation" data-cites="ppa2000 usc7_7712">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-ppa2000" role="doc-biblioref">U.S. Congress 2000b</a>, <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-usc7_7712" role="doc-biblioref">2000a</a>)</span>. Moving a live insect interstate or importing one requires an APHIS permit and an approved containment facility. The rogues’ gallery of regulated pests is encoded in the species registry: the spotted lanternfly under active quarantine <span class="citation" data-cites="aphis_slf">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-aphis_slf" role="doc-biblioref">USDA APHIS 2026</a>)</span>, the Asian longhorned beetle under eradication, the emerald ash borer whose <em>federal</em> quarantine was lifted in 2021, and the northern giant hornet — the “murder hornet” — declared eradicated from the United States in 2024, the first <em>Vespa</em> eradication in North America <span class="citation" data-cites="guardian_hornet">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-guardian_hornet" role="doc-biblioref">The Guardian 2024</a>)</span>.</p>
+<h2 data-number="5.2" id="international-ippc-and-eu-risk-layers"><span class="header-section-number">5.2</span> International, IPPC, and EU risk layers</h2>
+<p>Above the US sits the International Plant Protection Convention, whose International Standards for Phytosanitary Measures (ISPMs) serve as the benchmark under the World Trade Organization (WTO) Agreement on the Application of Sanitary and Phytosanitary Measures (SPS Agreement) for judging whether a quarantine is science-based or a disguised trade barrier <span class="citation" data-cites="ippc_ispm">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-ippc_ispm" role="doc-biblioref">IPPC 2026a</a>)</span>. IPPC’s pest-status standard makes pest records, status categories, and uncertainty part of the legal infrastructure for deciding whether a pest is present in an area <span class="citation" data-cites="ippc_ispm8">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-ippc_ispm8" role="doc-biblioref">IPPC 2026b</a>)</span>. The European Union (EU) runs its own priority-pest list and plant-passport system under the Plant Health Law <span class="citation" data-cites="eu2016_2031">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-eu2016_2031" role="doc-biblioref">European Union 2016</a>)</span>. The EU also treats invasive alien species as a separate Union-wide risk category: Regulation (EU) 1143/2014 creates a Union list whose species face restrictions on keeping, importing, selling, breeding, growing, and release, and the European Commission says the fourth update of that list entered into force on 7 August 2025 <span class="citation" data-cites="eu1143_2014 ec_ias2026">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-eu1143_2014" role="doc-biblioref">European Union 2014</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-ec_ias2026" role="doc-biblioref">European Commission 2026b</a>)</span>.</p>
+<p>That architecture makes invasive-insect law a risk-allocation system, not merely a list of pests. The legal decision is whether uncertain ecological evidence justifies stopping trade, seizing property, requiring treatment, or spending public money on surveillance and eradication. Bioeconomic scholarship on invasive species frames that choice as an institutional problem of pathways, probabilities, expected harms, and management cost under uncertainty <span class="citation" data-cites="lodge2016bioeconomics_invasive_species">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-lodge2016bioeconomics_invasive_species" role="doc-biblioref"><span class="nocase">Lodge et al.</span> 2016</a>)</span>. Insects make the problem unusually sharp because the same shipment, nursery stock, package, or animal wound can be legally ordinary until an expert identifies a life stage, pathway, or reproductive risk that moves it into quarantine law.</p>
+<h2 data-number="5.3" id="liability-gaps-when-pest-movement-is-indirect"><span class="header-section-number">5.3</span> Liability gaps when pest movement is indirect</h2>
+<p>The Lacey Act’s injurious-species provision at 18 U.S.C. § 42 is a strict-liability criminal statute, but it conspicuously <strong>does not list insects</strong>, deferring to the Plant Protection Act for plant pests and leaving non-plant-pest insects in a regulatory gap <span class="citation" data-cites="lacey42 crs_lacey">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-lacey42" role="doc-biblioref">U.S. Congress 1900</a>; <a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-crs_lacey" role="doc-biblioref">Congressional Research Service 2018</a>)</span>. Recent enforcement marks the limits of secondary liability: in <em>Amazon Services LLC v. USDA</em> the D.C. Circuit held that aiding or inducing a regulated-pest movement requires conscious and culpable participation, not mere fulfilment services <span class="citation" data-cites="amazon2024">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-amazon2024" role="doc-biblioref">D.C. Circuit 2024</a>)</span>. And in a Minnesota tree-infestation suit the claim failed for lack of an entomological expert — proof that forensic and regulatory entomology converge, because invasive-pest causation cannot be shown without expert insect testimony <span class="citation" data-cites="minnlawyer_lac">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-minnlawyer_lac" role="doc-biblioref">Minnesota Lawyer 2024</a>)</span>.</p>
+<h2 data-number="5.4" id="vectors-as-public-health-infrastructure"><span class="header-section-number">5.4</span> Vectors as public-health infrastructure</h2>
+<p>The same regulatory logic extends to insects as disease vectors. California has operated mosquito-abatement and vector-control districts since 1915 under a statute declaring organized public programs the best protection against vector-borne disease <span class="citation" data-cites="ca_vector_hsc2001">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-ca_vector_hsc2001" role="doc-biblioref">California Legislature 1915</a>)</span>, and federal mosquito-control funding has been advanced as national public-health law <span class="citation" data-cites="asthovector">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-asthovector" role="doc-biblioref">ASTHO 2020</a>)</span>. International animal-health law adds a standards layer: WOAH’s Terrestrial Code includes a chapter on surveillance for arthropod vectors of animal diseases, showing how vector law crosses animal health, human health, and trade <span class="citation" data-cites="woah_vector_surveillance">(<a href="manuscript__99_references~cdcd4bcf9de80d2a0a7a8ebb9ede2945ea027591b5ca10d8ab78a8f40794387f.html#ref-woah_vector_surveillance" role="doc-biblioref">World Organisation for Animal Health 2026</a>)</span>. This vector-control strand is where the threat role brushes against the weapon role of sec. <a href="manuscript__09_weapon~a574013e507aebfc7dfc1d805fe88e666572de75532b9e2c63161e12de21ff64.html#sec:weapon">11</a>.</p>
+</main>
+</body>
+</html>

@@ -24,7 +24,7 @@ Modes
     Ingest a discovery manifest into the idempotent state ledger (network
     fetch per item, robots-gated). Explicit network opt-in.
 
-The feed registry defaults to ``config/legal_updates_feeds.yaml``; pass
+The feed registry defaults to ``config/legal_updates.yaml``; pass
 ``--config`` to point at any other declarative registry.
 """
 
@@ -56,7 +56,7 @@ from legal_informatics.legal_updates_ingestion import (  # noqa: E402
     apply_ingest,
 )
 
-DEFAULT_CONFIG_RELPATH = Path("config") / "legal_updates_feeds.yaml"
+DEFAULT_CONFIG_RELPATH = Path("config") / "legal_updates.yaml"
 DEFAULT_MANIFEST_RELPATH = Path("output") / "data" / "legal_updates_discovery.json"
 
 MODES = ("describe", "parse", "discover", "ingest")

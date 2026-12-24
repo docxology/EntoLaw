@@ -2,7 +2,7 @@
 
 Where forensic law asks insects to *speak*, regulatory law tries to *stop them from moving*. The architecture is dense and federal. In the registry the threat role is statute-driven rather than case-driven: it is anchored by 18 instruments spanning the quarantine and public-health categories, summarized in the statutes-by-category figure.
 
-![The 43 registered instruments grouped across 9 structural categories — forensic, quarantine, conservation, property, biotech/IP, food, welfare, public-health, and warfare. Read as: regulation follows the legal problem insects pose, not insect taxonomy itself. Why it matters: it shows why the same organism can move between food, biosecurity, conservation, and weapons law. Provenance: `src/statutes.py` via `src.metrics`. Caveat: a representative backbone, not every instrument in each category.](../output/figures/statutes_by_category.png){#fig:statutes_by_category width=85%}
+![The 43 registered instruments grouped across 9 structural categories — forensic, quarantine, conservation, property, biotech/IP, food, welfare, public-health, and warfare. Read as: regulation follows the legal problem insects pose, not insect taxonomy itself. Why it matters: it shows why the same organism can move between food, biosecurity, conservation, and weapons law. Provenance: `src/statutes.py` via `src.metrics`. Caveat: a representative backbone, not every instrument in each category.](../../output/figures/statutes_by_category.png){#fig:statutes_by_category width=85%}
 
 ## US quarantine authority and plant-pest movement
 

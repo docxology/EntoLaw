@@ -1,46 +1,46 @@
 {
-  "algorithm": "web-renderer-combine-v1",
-  "binding_sha256": "b338b215bbf1c44bcb84c48685d0596c01b330208d2780941f78f1a758077c3b",
+  "algorithm": "web-renderer-source-context-v2",
+  "binding_sha256": "346a6d822010c11449aad2c7113f814ab549b680b6008494fca6e6d450949077",
   "combined_path": "output/web/_combined_manuscript.md",
-  "combined_sha256": "e5c7401c97c0a6943620c2abe7f111893fb0e54a078dc9dce645ed7a172b3c14",
-  "combined_size_bytes": 102417,
+  "combined_sha256": "8d11850080111e37e34ecba24393ffba21b7ebffe436ec458d664f31641c229c",
+  "combined_size_bytes": 107085,
   "input_root_kind": "hydrated",
   "ordered_inputs": [
     {
       "ordinal": 1,
       "path": "output/manuscript/00_00_transmission_begin.md",
-      "sha256": "5b286b7f3adcc86e4f0a0f8e742a23b901092ea92afe34cfc350163e6373decc",
-      "size_bytes": 1280
+      "sha256": "3be390a09de30b1092479792277b837c3bef1e01716ccd6990a699c22ad4066c",
+      "size_bytes": 1273
     },
     {
       "ordinal": 2,
       "path": "output/manuscript/00_abstract.md",
-      "sha256": "d26ade150e7407bb684b326a8b76c938935b7f5a32ce9feb4b37bb5025b408ca",
-      "size_bytes": 3753
+      "sha256": "1f9503f01df908155f83706b3cf9652c4da0328ccff6aa46558c595139cf9f5d",
+      "size_bytes": 3755
     },
     {
       "ordinal": 3,
       "path": "output/manuscript/01_introduction.md",
-      "sha256": "f1b56d20789a4733421e0bf72ca78d83ed32ee6f10cdb2c2e1b7bf0080cb8331",
-      "size_bytes": 12013
+      "sha256": "a502a5cb928b724b902bb84ccdd1413c51a21d40bb9d0060c3ed2df776c30792",
+      "size_bytes": 12025
     },
     {
       "ordinal": 4,
       "path": "output/manuscript/02_witness.md",
-      "sha256": "3a0d15978124bc36439d3b37a736b1c63597f8a46b2bf154f40abfb5a9edf405",
-      "size_bytes": 7325
+      "sha256": "aaf8d10ff3e9a48c73975eeba0a01b29af991238947a57a98ff615b563a82bf5",
+      "size_bytes": 7331
     },
     {
       "ordinal": 5,
       "path": "output/manuscript/03_threat.md",
-      "sha256": "f6d171267b38bc8765e797c044c5bd4535a891f578f16fe43b0a76d9a253fc53",
-      "size_bytes": 9867
+      "sha256": "dff2f2feef3a9f65f53e32f11fdf2c0102dd2db243bee57cf0e47448d6c421a9",
+      "size_bytes": 9870
     },
     {
       "ordinal": 6,
       "path": "output/manuscript/04_protected.md",
-      "sha256": "9b44c567035d9cc320f3ce39b9d89cf0230328bc3094ac6d3c9a202043c83cc4",
-      "size_bytes": 6679
+      "sha256": "1816cc6748637385d65454b33f22b63a0886f387cfce856efc53788bb9b7e585",
+      "size_bytes": 6682
     },
     {
       "ordinal": 7,
@@ -51,8 +51,8 @@
     {
       "ordinal": 8,
       "path": "output/manuscript/06_invention.md",
-      "sha256": "de1a2a9be19fa39d66a4d284418865b062f00f94247d32caa6d3539dab342937",
-      "size_bytes": 6865
+      "sha256": "843217ee11476be880282a37200ea126786106fed71c370cb1f70aeab72b12a9",
+      "size_bytes": 7040
     },
     {
       "ordinal": 9,
@@ -75,20 +75,20 @@
     {
       "ordinal": 12,
       "path": "output/manuscript/10_interconnections.md",
-      "sha256": "5d07d96960d3c8befcc6bf85e54152a3808506d99595762b5781da274a6752c9",
-      "size_bytes": 11068
+      "sha256": "977cb1a91a444c370f1663b13b66fc6596b316be42bb28e4c26b1db7eb836b19",
+      "size_bytes": 11071
     },
     {
       "ordinal": 13,
       "path": "output/manuscript/11_methods.md",
-      "sha256": "ddb11e63046809bfa13eacb4df8afd6b94970a1beddc61189127a6f30d278a23",
-      "size_bytes": 23277
+      "sha256": "bd3ea58f5bf7e5434b8a7f6f67e2b6573008ab224ff63def8334190972613bfb",
+      "size_bytes": 23516
     },
     {
       "ordinal": 14,
       "path": "output/manuscript/12_conclusion.md",
-      "sha256": "3625e7bd0fd9e9ff4662f4cd7f89380e94235e6a9ce7281e83f84571b3638222",
-      "size_bytes": 3370
+      "sha256": "738b5ff180f16e75189a141fd6e47500841a2d61affc31e438cc7f23ea848680",
+      "size_bytes": 3836
     },
     {
       "ordinal": 15,
@@ -99,11 +99,11 @@
     {
       "ordinal": 16,
       "path": "output/manuscript/99_zz_transmission_end.md",
-      "sha256": "1dc9baa0239ba8bc16d613d7ee1c96a6cd9670e582d2e2b037ed2022ef23462f",
+      "sha256": "24f59c61498e57f68b74f59dcfb301c1faade33d9f9c136debc7f56601e7cfef",
       "size_bytes": 537
     }
   ],
-  "ordered_inputs_sha256": "b88bbae3218c1bd814f32f43c7094b1eaddfc18b3c64fa2b319dc48dedb01498",
+  "ordered_inputs_sha256": "6d4c862d12a79ab2b6f4247fc786d3e8f6a5a3f2112faee9f6bba34b52cfdad8",
   "project": "EntoLaw",
   "schema_version": "template-manuscript-composition-v1"
 }

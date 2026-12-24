@@ -60,6 +60,35 @@ def test_finalize_web_export_serves_figures_from_web_dir(tmp_path):
         assert (web_figures / "figure.png").read_bytes() == b"png"
 
 
+def test_finalize_web_export_drops_run_local_figure_references(tmp_path):
+    figures = tmp_path / "output" / "figures"
+    figures.mkdir(parents=True)
+    (figures / "figure.png").write_bytes(b"png")
+    web = tmp_path / "output" / "web"
+    web.mkdir(parents=True)
+    (web / "index.html").write_text(
+        '<figure><a href="../figures/transmission_integrity_strip.png">'
+        '<img src="../figures/transmission_integrity_strip.png" /></a>'
+        '<figcaption>Integrity QR strip</figcaption></figure>'
+        '<figure><img src="../figures/figure.png" /></figure>',
+        encoding="utf-8",
+    )
+    (web / "_combined_manuscript.md").write_text(
+        "kept\n![Integrity QR strip](../figures/transmission_integrity_strip.png){width=98%}\n",
+        encoding="utf-8",
+    )
+
+    link = finalize_web_export.ensure_web_figure_link(tmp_path)
+    changed = finalize_web_export.strip_run_local_figures(link.parent)
+
+    html = (web / "index.html").read_text(encoding="utf-8")
+    assert "transmission_integrity_strip" not in html
+    assert "../figures/figure.png" in html
+    assert "transmission_integrity_strip" not in (web / "_combined_manuscript.md").read_text(encoding="utf-8")
+    assert (web / "_combined_manuscript.md").read_text(encoding="utf-8").startswith("kept\n")
+    assert {path.name for path in changed} == {"index.html", "_combined_manuscript.md"}
+
+
 def test_generate_figures_writes_project_output_figures(tmp_path):
     paths = generate_figures.main(tmp_path)
 

@@ -1,4 +1,4 @@
-\begin{thebibliography}{186}
+\begin{thebibliography}{187}
 \providecommand{\natexlab}[1]{#1}
 \providecommand{\url}[1]{\texttt{#1}}
 \expandafter\ifx\csname urlstyle\endcsname\relax
@@ -998,6 +998,14 @@ Jeffery~K. Tomberlin, Rachel Mohr, M.~Eric Benbow, Aaron~M. Tarone, and Sherah
 \newblock MSU e-text of the 1649 Council Code; Chapter X separately prices bee
   trees with and without bees, removed bee colonies, stolen hives with bees,
   and deliberate destruction of bee trees.
+
+\bibitem[Uisin(2026)]{uisin2026_yuce}
+Aset Uisin.
+\newblock Yuce: A deterministic evidence control kernel for ai agent teams
+  (v0.3.1).
+\newblock \url{https://github.com/OrganeticSphere/yuce}, 2026.
+\newblock OrganeticSphere; independent Web Archive and live-page audit of
+  tahc\_nws2026 for EntoLaw.
 
 \bibitem[{UK Parliament}(2022)]{uksentience2022}
 {UK Parliament}.

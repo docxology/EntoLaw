@@ -48,30 +48,43 @@ def test_variables_are_strings_and_nonempty():
         assert isinstance(key, str) and isinstance(value, str)
 
 
-def test_python_version_uses_quality_receipt_when_present():
-    """PYTHON_VERSION must come from output/data/quality_receipt.json when it
-    records the interpreter the quality gate actually ran under, rather than
-    the bare interpreter that happens to run the hydrator (the
-    project-vs-template environment mismatch ``receipt_python_version``
-    exists to close)."""
-    receipt_path = PROJECT_ROOT / "output" / "data" / "quality_receipt.json"
-    assert not receipt_path.exists(), "quality_receipt.json should not be committed"
-    recorded_version = "9.9.9-test-receipt"
-    receipt_path.write_text(
-        json.dumps({"python_version": recorded_version}), encoding="utf-8"
-    )
-    try:
-        variables = mv.generate_variables(PROJECT_ROOT)
-        assert variables["PYTHON_VERSION"] == recorded_version
-    finally:
-        receipt_path.unlink()
-
-
-def test_python_version_falls_back_to_running_interpreter_without_receipt():
-    receipt_path = PROJECT_ROOT / "output" / "data" / "quality_receipt.json"
-    assert not receipt_path.exists(), "quality_receipt.json should not be committed"
+def test_python_version_comes_from_the_declared_runtime():
+    """PYTHON_VERSION is the tracked runtime declaration, not the host interpreter."""
+    declared = (PROJECT_ROOT / ".python-version").read_text(encoding="utf-8").strip()
     variables = mv.generate_variables(PROJECT_ROOT)
-    assert variables["PYTHON_VERSION"] == platform.python_version()
+    assert variables["PYTHON_VERSION"] == declared
+
+
+def test_python_version_falls_back_to_quality_receipt_without_declaration(tmp_path):
+    receipt = tmp_path / "output" / "data" / "quality_receipt.json"
+    receipt.parent.mkdir(parents=True)
+    receipt.write_text(
+        json.dumps({"python_version": "9.9.9-test-receipt"}), encoding="utf-8"
+    )
+    assert mv._declared_python_version(tmp_path) == "9.9.9-test-receipt"
+
+
+def test_python_version_falls_back_to_running_interpreter(tmp_path):
+    assert mv._declared_python_version(tmp_path) == platform.python_version()
+
+
+def test_committed_manuscript_variables_match_the_generator():
+    """The tracked JSON must regenerate byte-for-byte from this tree."""
+    committed = json.loads(
+        (PROJECT_ROOT / "output" / "data" / "manuscript_variables.json").read_text(
+            encoding="utf-8"
+        )
+    )
+    fresh = mv.generate_variables(PROJECT_ROOT)
+    drift = {
+        key: (committed.get(key), fresh.get(key))
+        for key in set(committed) | set(fresh)
+        if committed.get(key) != fresh.get(key)
+    }
+    assert not drift, (
+        "output/data/manuscript_variables.json has drifted from "
+        f"generate_variables(): {sorted(drift)}"
+    )
 
 
 def test_save_variables_roundtrip(tmp_path):
