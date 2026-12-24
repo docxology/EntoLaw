@@ -1,5 +1,5 @@
 ```{=html}
-<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-0-start-->
+<!--template-web-source-556db99909c1e89fcd550d3ebbb3714ced00450b4902ce00da664105e820e6ab-0-start-->
 ```
 
 ```{=latex}
@@ -51,7 +51,7 @@ Structured manifest: `../data/transmission_manifest.json`
 <!-- BEGINNING OF TRANSMISSION -->
 
 ```{=html}
-<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-0-end-->
+<!--template-web-source-556db99909c1e89fcd550d3ebbb3714ced00450b4902ce00da664105e820e6ab-0-end-->
 ```
 
 
@@ -61,7 +61,7 @@ Structured manifest: `../data/transmission_manifest.json`
 
 
 ```{=html}
-<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-1-start-->
+<!--template-web-source-556db99909c1e89fcd550d3ebbb3714ced00450b4902ce00da664105e820e6ab-1-start-->
 ```
 
 # Abstract: A Source-Anchored Map of Entomological Law {#sec:abstract}
@@ -101,7 +101,7 @@ Rows within one lane follow the start of each stated date interval; spacing is o
 The dates and actor labels describe curated records and leave biological categories, method validity and current legal treatment outside scope.
 
 ```{=html}
-<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-1-end-->
+<!--template-web-source-556db99909c1e89fcd550d3ebbb3714ced00450b4902ce00da664105e820e6ab-1-end-->
 ```
 
 
@@ -111,7 +111,7 @@ The dates and actor labels describe curated records and leave biological categor
 
 
 ```{=html}
-<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-2-start-->
+<!--template-web-source-556db99909c1e89fcd550d3ebbb3714ced00450b4902ce00da664105e820e6ab-2-start-->
 ```
 
 # Mapping Entomological Law: Roles, Evidence, and Limits {#sec:introduction}
@@ -166,7 +166,7 @@ The same arc appears twice in this reference, for two different reasons. The tim
 This reference is a map, not a treatise. The registries are curated to anchor each role with its leading authorities, not to enumerate every decision, instrument, or species; the figures throughout describe the *encoded registries*, and their captions state that scope explicitly. Sections @sec:witness through @sec:weapon treat each role in turn; @sec:interconnections revisits the synthesis figure above in full, theme by theme; and @sec:methods documents the reproducibility contract, the claim ledger, and the honesty boundary behind the citation-date figure above.
 
 ```{=html}
-<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-2-end-->
+<!--template-web-source-556db99909c1e89fcd550d3ebbb3714ced00450b4902ce00da664105e820e6ab-2-end-->
 ```
 
 
@@ -176,7 +176,7 @@ This reference is a map, not a treatise. The registries are curated to anchor ea
 
 
 ```{=html}
-<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-3-start-->
+<!--template-web-source-556db99909c1e89fcd550d3ebbb3714ced00450b4902ce00da664105e820e6ab-3-start-->
 ```
 
 # The Insect as Witness: Forensic Entomology in Court {#sec:witness}
@@ -204,7 +204,7 @@ The registry pins the field's evidentiary arc from the 1235 Sickle Murder forwar
 Certification in North America runs through the American Board of Forensic Entomology (ABFE) [@abfe_cert]. The registry encodes 4 forensic-entomology institutions, including the ABFE, the European Association for Forensic Entomology (EAFE), the North American Forensic Entomology Association (NAFEA), and the National Institute of Standards and Technology (NIST) Organization of Scientific Area Committees (OSAC) task group. The National Research Council's 2009 report discusses the scientific basis of forensic methods, validation and performance, error assessment, peer review and bias [@nas2009forensic]. The targeted publisher extracts support those methodological concerns; they establish no comparative validation ranking for entomology against pattern-matching disciplines. In this project, a review should record which biological model was validated, under what conditions, with what uncertainty and how it was applied. No current field-wide level of compliance with those requirements is established here. EAFE's peer-reviewed best-practice guideline and field-wide research roadmaps frame the remaining work as a chain-of-custody, sampling, preservation, identification, reporting, and basic-to-applied research problem rather than a single admissibility rule [@amendt2007bestpractice; @tomberlin2011roadmap]. Recent global case-report scholarship makes the same point in procedural form: forensic entomology needs comparable reports because litigation turns on whether biological inference can be audited after the fact [@kotze2021case_report]. OSAC's proposed standard for collecting and preserving terrestrial entomological evidence makes the same standardization frontier concrete, shifting the problem from whether protocols can be specified to how consistently investigators apply them [@osac2025entomological_evidence].
 
 ```{=html}
-<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-3-end-->
+<!--template-web-source-556db99909c1e89fcd550d3ebbb3714ced00450b4902ce00da664105e820e6ab-3-end-->
 ```
 
 
@@ -214,7 +214,7 @@ Certification in North America runs through the American Board of Forensic Entom
 
 
 ```{=html}
-<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-4-start-->
+<!--template-web-source-556db99909c1e89fcd550d3ebbb3714ced00450b4902ce00da664105e820e6ab-4-start-->
 ```
 
 # The Insect as Threat: Quarantine, Invasion, and Vector Control {#sec:threat}
@@ -246,7 +246,7 @@ The Lacey Act's injurious-species provision at 18 U.S.C. § 42 is a strict-liabi
 The same regulatory logic extends to insects as disease vectors. California has operated mosquito-abatement and vector-control districts since 1915 under a statute declaring organized public programs the best protection against vector-borne disease [@ca_vector_hsc2001], and federal mosquito-control funding has been advanced as national public-health law [@asthovector]. International animal-health law adds a standards layer: WOAH's Terrestrial Code includes a chapter on surveillance for arthropod vectors of animal diseases, showing how vector law crosses animal health, human health, and trade [@woah_vector_surveillance]. This vector-control strand is where the threat role brushes against the weapon role of @sec:weapon.
 
 ```{=html}
-<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-4-end-->
+<!--template-web-source-556db99909c1e89fcd550d3ebbb3714ced00450b4902ce00da664105e820e6ab-4-end-->
 ```
 
 
@@ -256,7 +256,7 @@ The same regulatory logic extends to insects as disease vectors. California has 
 
 
 ```{=html}
-<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-5-start-->
+<!--template-web-source-556db99909c1e89fcd550d3ebbb3714ced00450b4902ce00da664105e820e6ab-5-start-->
 ```
 
 # The Insect as Protected Subject: Conservation and Recovery Law {#sec:protected}
@@ -284,7 +284,7 @@ The Convention on International Trade in Endangered Species of Wild Fauna and Fl
 The legal difficulty is that insect value is often infrastructural rather than charismatic. Pollination, pest suppression, nutrient cycling, waste processing, and food-web support are ecological services before they are individualized legal interests, which means law must translate diffuse background work into administrable species, habitat, trade, and take decisions [@losey2006economic_value_insects]. That translation explains why this role touches both property and threat: the same insect can be valuable enough to protect in one setting and disruptive enough to suppress in another.
 
 ```{=html}
-<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-5-end-->
+<!--template-web-source-556db99909c1e89fcd550d3ebbb3714ced00450b4902ce00da664105e820e6ab-5-end-->
 ```
 
 
@@ -294,7 +294,7 @@ The legal difficulty is that insect value is often infrastructural rather than c
 
 
 ```{=html}
-<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-6-start-->
+<!--template-web-source-556db99909c1e89fcd550d3ebbb3714ced00450b4902ce00da664105e820e6ab-6-start-->
 ```
 
 # The Insect as Property: Bees, Specimens, and Qualified Possession {#sec:property}
@@ -318,7 +318,7 @@ The neighbor-injury pattern is much older than modern apiary statutes. Mishnah B
 The honeybee one can own and the rusty patched bumble bee the state now protects (@sec:protected) sit on opposite ends of the same *ferae naturae* doctrine — a mirror symmetry taken up directly in @sec:interconnections.
 
 ```{=html}
-<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-6-end-->
+<!--template-web-source-556db99909c1e89fcd550d3ebbb3714ced00450b4902ce00da664105e820e6ab-6-end-->
 ```
 
 
@@ -328,7 +328,7 @@ The honeybee one can own and the rusty patched bumble bee the state now protects
 
 
 ```{=html}
-<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-7-start-->
+<!--template-web-source-556db99909c1e89fcd550d3ebbb3714ced00450b4902ce00da664105e820e6ab-7-start-->
 ```
 
 # The Insect as Invention and Product: Biotech, Food, Feed, and Silk {#sec:invention}
@@ -352,7 +352,7 @@ The EU leads via the Novel Food Regulation, cited at Regulation (EU) 2015/2283, 
 Bioprospecting insect venom peptides, antimicrobials, and silk proteins implicates the Nagoya Protocol's sovereignty and benefit-sharing duties [@nagoya2010]. Sericulture is a historically deep regulatory domain in its own right: Virginia's first assembly already made mulberry planting and silk-flax work a legal development duty, Hartlib's Virginian silk-worm pamphlet framed silkworm rearing and mulberry planting as public industry, Virginia's later mulberry-tree act continued that statutory infrastructure, and the Carolina charter treated silks and wax as duty-favored colonial commodities [@virginia_assembly1619_mulberry; @hartlib1655_silkworm; @virginia_mulberry1658; @carolina_charter1663_silks_wax]. Georgia Trustee records show the same administrative impulse in practice, tracking public mulberry nurseries and settler progress in silk culture, while Atlantic-world sericulture scholarship explains why imperial administrators kept trying to make silkworm cultivation a development program [@egmont_georgia_trustees1736; @marsh2020_england_virginia_sericulture; @marsh2020_lower_south_sericulture]. India's Central Silk Board Act continues that pattern by making quality-controlled silkworm biology a matter of statutory public interest [@csb1948]. This domain loops back to conservation (the biotechnology value of species was a Commerce Clause hook in @sec:protected) and forward to welfare (@sec:welfare), since industrial insect farming raises animals at a scale no prior welfare regime contemplated.
 
 ```{=html}
-<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-7-end-->
+<!--template-web-source-556db99909c1e89fcd550d3ebbb3714ced00450b4902ce00da664105e820e6ab-7-end-->
 ```
 
 
@@ -362,7 +362,7 @@ Bioprospecting insect venom peptides, antimicrobials, and silk proteins implicat
 
 
 ```{=html}
-<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-8-start-->
+<!--template-web-source-556db99909c1e89fcd550d3ebbb3714ced00450b4902ce00da664105e820e6ab-8-start-->
 ```
 
 # The Insect as Defendant: Animal Trials and Legal Ritual {#sec:defendant}
@@ -378,7 +378,7 @@ The jurist Bartholomew Chassenée built his career defending vermin and wrote th
 These trials are not merely curiosities. They separate **procedure** from **personhood** with unusual clarity: the court can stage notice, representation, and sentence around an insect population without deciding that insects possess moral agency or ordinary legal capacity. That is why the defendant role matters to modern law. The 1587 offer of a land preserve for the weevils foreshadows modern **critical-habitat designation** (@sec:protected), and the medieval debate over whether an animal can be a defendant prefigures the modern debate over whether it can be a *rights-holder* (@sec:welfare). Entomological law repeatedly uses legal form to manage biological agency: the insect can be summoned, protected, patented, quarantined, or excluded before the legal system has a stable theory of what kind of subject it is. The defendant role is thus the historical hinge of the field's two most forward-looking questions, a connection drawn out in @sec:interconnections.
 
 ```{=html}
-<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-8-end-->
+<!--template-web-source-556db99909c1e89fcd550d3ebbb3714ced00450b4902ce00da664105e820e6ab-8-end-->
 ```
 
 
@@ -388,7 +388,7 @@ These trials are not merely curiosities. They separate **procedure** from **pers
 
 
 ```{=html}
-<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-9-start-->
+<!--template-web-source-556db99909c1e89fcd550d3ebbb3714ced00450b4902ce00da664105e820e6ab-9-start-->
 ```
 
 # The Insect as Moral Patient: Sentience, Welfare, and Legal Standing {#sec:welfare}
@@ -404,7 +404,7 @@ The pre-2000 baseline was already explicit but cautious: Eisemann and coauthors 
 EU law shows the same exclusion. Directive 2010/63/EU, governing animals in scientific procedures, systematically leaves out insects [@eudir2010_63], and the Treaty on the Functioning of the European Union (TFEU)'s recognition of animals as "sentient beings" is not self-executing and in practice protects almost exclusively vertebrates [@tfeu_art13]. The stakes are scale: Rethink Priorities estimates that roughly 1 trillion to 1.2 trillion insects are raised on farms annually for food and feed, prompting farmed-insect welfare proposals that must move beyond sentience alone to slaughter, stocking density, handling, and environmental conditions [@rethink_farmed_insects; @vanhuis2021welfare; @barrett2023farmed_insect_welfare]. Animal-law critique of insect-based agriculture adds a second warning: sustainability framing can obscure industrial scale, feed-chain substitution, and welfare costs rather than resolving them [@reddy2024insect_agriculture]. The legal imagination is broader still: the path from property to personhood runs through proposals for living-property status, rights for natural objects, legal personhood at the boundaries of biological and artificial agency, and evolutionarily inclusive ethics [@favre2010living_property; @stone1972trees; @rowe2025insect_ai_personhood; @mikhalevich2020minds]. This domain is the philosophical counterweight to the commercialization of @sec:invention — the same industrial farming that food and feed law encourages is what welfare law now scrutinizes.
 
 ```{=html}
-<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-9-end-->
+<!--template-web-source-556db99909c1e89fcd550d3ebbb3714ced00450b4902ce00da664105e820e6ab-9-end-->
 ```
 
 
@@ -414,7 +414,7 @@ EU law shows the same exclusion. Directive 2010/63/EU, governing animals in scie
 
 
 ```{=html}
-<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-10-start-->
+<!--template-web-source-556db99909c1e89fcd550d3ebbb3714ced00450b4902ce00da664105e820e6ab-10-start-->
 ```
 
 # The Insect as Weapon: Vectors, Crops, and International Humanitarian Law {#sec:weapon}
@@ -430,7 +430,7 @@ Japan's Unit 731 conducted plague-flea air-drops; the Ningbo attack of 1940 alon
 The Biological Weapons Convention (BWC), cited at Biological Weapons Convention (1972), treats insect vectors as covered means of delivery under its General Purpose Criterion, though ambiguity persists around uninfected insects used in crop warfare [@bwc1972]. That ambiguity erupted publicly over the Defense Advanced Research Projects Agency (DARPA)'s "Insect Allies" program, which proposed using insects to deliver protective genes to crops; a 2018 critique in *Science* argued the dual-use technology risked violating the Convention, a charge the program disputed [@science2018insectallies]. Domestically, the Agricultural Bioterrorism Protection Act classifies certain plant pests as select agents subject to stringent possession and transfer rules [@agbioterror2002]. Insect-warfare law thus connects to the gene-drive debates of @sec:invention — the same biotechnology read alternately as agriculture and as weapon, and loosely overseen by the Cartagena Protocol [@cartagena2000].
 
 ```{=html}
-<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-10-end-->
+<!--template-web-source-556db99909c1e89fcd550d3ebbb3714ced00450b4902ce00da664105e820e6ab-10-end-->
 ```
 
 
@@ -440,7 +440,7 @@ The Biological Weapons Convention (BWC), cited at Biological Weapons Convention 
 
 
 ```{=html}
-<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-11-start-->
+<!--template-web-source-556db99909c1e89fcd550d3ebbb3714ced00450b4902ce00da664105e820e6ab-11-start-->
 ```
 
 # Interconnections: How Insects Move Between Legal Roles {#sec:interconnections}
@@ -476,7 +476,7 @@ The newest sources sharpen that bridge. The Global Biodiversity Framework turns 
 The registry itself makes that classification work explicit. Each row asks what role the insect is playing, which institution is authorized to notice it, and what legal consequence follows from that notice. That mirrors scholarship on classification infrastructure and science/society co-production: the categories do not merely describe insects after law has acted; they help determine which facts can become legal facts in the first place [@bowker1999sorting; @jasanoff2004states_of_knowledge]. The insect becomes legally real when the right boundary is drawn around the right expertise, whether that boundary is a Daubert hearing, a quarantine perimeter, a listing rule, a patent claim, or a welfare threshold [@gieryn1983boundary_work].
 
 ```{=html}
-<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-11-end-->
+<!--template-web-source-556db99909c1e89fcd550d3ebbb3714ced00450b4902ce00da664105e820e6ab-11-end-->
 ```
 
 
@@ -486,7 +486,7 @@ The registry itself makes that classification work explicit. Each row asks what 
 
 
 ```{=html}
-<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-12-start-->
+<!--template-web-source-556db99909c1e89fcd550d3ebbb3714ced00450b4902ce00da664105e820e6ab-12-start-->
 ```
 
 # Methods: Registry-First, Claim-Ledgered Legal Synthesis {#sec:methods}
@@ -759,7 +759,7 @@ No independent coding pair declared; no agreement or kappa is estimated.
 ![Complete-case contingency cells for each declared independent coder pair and code, with paired/eligible counts. Each pair remains separate; shared units are not independent replications. Kappa and observed agreement concern coding reproducibility only, not rhetorical validity, intent, legal adequacy or compliance. A missing review is not zero agreement.](../figures/coding_review_v1_agreement.png){#fig:coding_review_v1_agreement width=0.95\textwidth}
 
 ```{=html}
-<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-12-end-->
+<!--template-web-source-556db99909c1e89fcd550d3ebbb3714ced00450b4902ce00da664105e820e6ab-12-end-->
 ```
 
 
@@ -769,7 +769,7 @@ No independent coding pair declared; no agreement or kappa is estimated.
 
 
 ```{=html}
-<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-13-start-->
+<!--template-web-source-556db99909c1e89fcd550d3ebbb3714ced00450b4902ce00da664105e820e6ab-13-start-->
 ```
 
 # Conclusion: Entomological Law as a Field Map {#sec:conclusion}
@@ -789,7 +789,7 @@ The contribution of this reference is not a new doctrine but a new *substrate*: 
 We thank Aset Uisin (OrganeticSphere) for an independent deterministic evidence-kernel audit using YuCe (`yuce` v0.3.1) across Web Archive snapshots and the live Texas Animal Health Commission screwworm page, which surfaced the summer 2026 wording shift in `new-world-screwworm-spread-2026` and motivated adding optional archive-URL and normalized-page-digest pinning (`archive_url`, `source_text_sha256`) to the claim ledger [@uisin2026_yuce].
 
 ```{=html}
-<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-13-end-->
+<!--template-web-source-556db99909c1e89fcd550d3ebbb3714ced00450b4902ce00da664105e820e6ab-13-end-->
 ```
 
 
@@ -799,7 +799,7 @@ We thank Aset Uisin (OrganeticSphere) for an independent deterministic evidence-
 
 
 ```{=html}
-<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-14-start-->
+<!--template-web-source-556db99909c1e89fcd550d3ebbb3714ced00450b4902ce00da664105e820e6ab-14-start-->
 ```
 
 # References: Sources Cited in the Field Map {#sec:references}
@@ -808,7 +808,7 @@ We thank Aset Uisin (OrganeticSphere) for an independent deterministic evidence-
 :::
 
 ```{=html}
-<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-14-end-->
+<!--template-web-source-556db99909c1e89fcd550d3ebbb3714ced00450b4902ce00da664105e820e6ab-14-end-->
 ```
 
 
@@ -818,7 +818,7 @@ We thank Aset Uisin (OrganeticSphere) for an independent deterministic evidence-
 
 
 ```{=html}
-<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-15-start-->
+<!--template-web-source-556db99909c1e89fcd550d3ebbb3714ced00450b4902ce00da664105e820e6ab-15-start-->
 ```
 
 ```{=latex}
@@ -846,5 +846,5 @@ We thank Aset Uisin (OrganeticSphere) for an independent deterministic evidence-
 <!-- END OF TRANSMISSION -->
 
 ```{=html}
-<!--template-web-source-3811420c3b70ef916118a69791745d359e3b4416dd08ffad654913b8959c476e-15-end-->
+<!--template-web-source-556db99909c1e89fcd550d3ebbb3714ced00450b4902ce00da664105e820e6ab-15-end-->
 ```

@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import posixpath
 import re
+import subprocess
 from html.parser import HTMLParser
 from pathlib import Path
 
@@ -14,18 +15,41 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 SIZE_GATE_MARKER = "entolaw-size-ok:"
 
 
-class _ImageSourceParser(HTMLParser):
+class _LocalReferenceParser(HTMLParser):
     def __init__(self) -> None:
         super().__init__()
-        self.sources: list[str] = []
+        self.references: list[str] = []
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
-        if tag != "img":
-            return
-        attrs_by_name = dict(attrs)
-        src = attrs_by_name.get("src")
-        if src:
-            self.sources.append(src)
+        for name, value in attrs:
+            if name in {"src", "href"} and value:
+                self.references.append(value)
+
+
+def _tracked_paths() -> set[Path]:
+    result = subprocess.run(
+        ["git", "ls-files", "-z"],
+        cwd=PROJECT_ROOT,
+        capture_output=True,
+        text=True,
+        check=True,
+    )
+    return {
+        (PROJECT_ROOT / entry).resolve()
+        for entry in result.stdout.split("\0")
+        if entry
+    }
+
+
+def _local_reference_target(page: Path, reference: str) -> str | None:
+    if reference.startswith(
+        ("http://", "https://", "data:", "mailto:", "javascript:", "#")
+    ):
+        return None
+    reference = reference.split("#", 1)[0].split("?", 1)[0]
+    if not reference:
+        return None
+    return posixpath.normpath(posixpath.join("/", reference)).lstrip("/")
 
 
 def _pure_loc(path: Path) -> int:
@@ -98,24 +122,72 @@ def test_rendered_web_export_has_no_raw_manuscript_markers():
     assert not offenders
 
 
-def test_rendered_web_export_self_serves_figure_assets():
+def test_rendered_web_export_self_serves_local_assets():
     web_dir = PROJECT_ROOT / "output" / "web"
     assert web_dir.exists(), "rendered web output is missing"
+    tracked = _tracked_paths()
     missing: list[str] = []
+    untracked: list[str] = []
     for path in sorted(web_dir.glob("*.html")):
-        parser = _ImageSourceParser()
+        parser = _LocalReferenceParser()
         parser.feed(path.read_text(encoding="utf-8", errors="ignore"))
-        for src in parser.sources:
-            if src.startswith(("http://", "https://", "data:")):
+        for src in parser.references:
+            served_path = _local_reference_target(path, src)
+            if served_path is None:
                 continue
-            served_path = posixpath.normpath(posixpath.join("/", src)).lstrip("/")
             target = web_dir / served_path
             if not target.exists() or target.stat().st_size == 0:
                 missing.append(
                     f"{path.relative_to(PROJECT_ROOT)} -> {src} "
                     f"(served as {served_path})"
                 )
-    assert not missing, f"web export has missing or empty served figures: {missing}"
+            elif target.resolve() not in tracked:
+                untracked.append(
+                    f"{path.relative_to(PROJECT_ROOT)} -> {src} "
+                    f"(served as {served_path})"
+                )
+    assert not missing, f"web export has missing or empty local assets: {missing}"
+    assert not untracked, f"web export references untracked local assets: {untracked}"
+
+
+_IGNORED_REFERENCE_RE = re.compile(
+    r"(?<![A-Za-z0-9_./-])(?:\.\./|\./)?(?:figures|web/assets|assets)/"
+    r"[A-Za-z0-9_.\-]+\.(?:png|jpe?g|svg|webp|js|css|woff2?|ttf|otf)\b"
+)
+
+
+def test_tracked_output_artifacts_reference_no_gitignored_paths():
+    output = PROJECT_ROOT / "output"
+    tracked = _tracked_paths()
+    offenders: list[str] = []
+    for artifact in sorted(output.rglob("*")):
+        if not artifact.is_file() or artifact.suffix not in {".html", ".md", ".tex"}:
+            continue
+        if artifact.name in {"AGENTS.md", "README.md"}:
+            continue
+        if artifact.resolve() not in tracked:
+            continue
+        text = artifact.read_text(encoding="utf-8", errors="ignore")
+        for match in _IGNORED_REFERENCE_RE.finditer(text):
+            reference = match.group(0)
+            target = (artifact.parent / reference).resolve()
+            try:
+                relative = target.relative_to(PROJECT_ROOT)
+            except ValueError:
+                continue
+            result = subprocess.run(
+                ["git", "check-ignore", "-q", "--no-index", "--", str(relative)],
+                cwd=PROJECT_ROOT,
+                capture_output=True,
+                text=True,
+                check=False,
+            )
+            if result.returncode == 0:
+                offenders.append(f"{artifact.relative_to(PROJECT_ROOT)} -> {reference}")
+    assert not offenders, (
+        "tracked output artifacts reference gitignored/run-local paths: "
+        f"{sorted(set(offenders))}"
+    )
 
 
 def test_rendered_bibliography_does_not_use_truncated_legal_labels():

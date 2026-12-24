@@ -23,6 +23,11 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 _SKIP = {"AGENTS.md", "README.md", "SYNTAX.md"}
 
 _NUM = re.compile(r"\d[\d,]*(?:\.\d+)?")
+_COUNT_NOUNS = (
+    r"species|states|hives|deaths|butterflies|cases|statutes|taxa|roles|"
+    r"milestones|institutions|interconnections|registries"
+)
+
 _STAT_PATTERNS = (
     re.compile(r"\$\s?\d[\d,]*(?:\.\d+)?"),  # $1,000
     re.compile(
@@ -33,10 +38,13 @@ _STAT_PATTERNS = (
     re.compile(r"(?<![\d,.])\d{1,3}(?:,\d{3})+"),  # 1,500 ; 440,000
     re.compile(r"(?<![\d,.])\d+\+"),  # 25+
     re.compile(
-        r"(?<![\d,.])\d{2,3}\s+(?:species|states|hives|deaths|butterflies|cases|"
-        r"statutes|taxa|roles|milestones)\b",
+        rf"(?<![\d,.])\d{{1,3}}\s+(?:{_COUNT_NOUNS})\b",
         re.IGNORECASE,
-    ),  # 93 species, 16 states
+    ),  # 8 roles, 93 species, 16 states
+    re.compile(
+        rf"\b(?:{_COUNT_NOUNS})\s*(?:count|total)?\s*[:=]\s*\d{{1,3}}\b",
+        re.IGNORECASE,
+    ),  # roles: 8, species total = 93
 )
 
 
@@ -136,6 +144,19 @@ def test_gate_detects_a_planted_hardcoded_stat():
     assert any("7,777" in h or "7777" in h for h in hits)
     assert any("9,999" in h or "9999" in h for h in hits)
     assert any("777 trillion" in h for h in hits)
+
+
+def test_gate_detects_single_digit_and_reversed_counts():
+    """Single-digit counts and noun-before-number phrasings are hard-coded too."""
+    corpus = set()
+    for planted, needle in (
+        ("There are 8 roles in the map.", "8 roles"),
+        ("The map has 7 registries.", "7 registries"),
+        ("We found 9 cases.", "9 cases"),
+        ("species: 8", "species: 8"),
+    ):
+        hits = _stat_offenders(_strip(planted), corpus)
+        assert any(needle in h for h in hits), (planted, hits)
 
 
 def test_number_valid_in_one_section_is_rejected_in_an_unrelated_section():

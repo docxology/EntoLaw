@@ -70,15 +70,14 @@ done. See [Proofreading](docs/PROOFREADING.md) for the full checklist.
   `scripts/check_metadata_consistency.py` gate.
 - [x] DOI field: `10.5281/zenodo.21137276` (concept) confirmed consistent
   across every metadata file by the gate above.
-- [x] Release notes: drafted in `CHANGELOG.md`'s `[Unreleased]` entry, marked
-  DRAFT pending proofreading.
+- [x] Release notes: recorded in `CHANGELOG.md`'s `1.1.0` entry (2026-11-29).
 - [x] Public/private boundary check: `scripts/check_release_boundary.py`
   added (credentials, non-public emails, absolute local paths, internal
   hostnames, private-repo references, oversized binaries); fixed 12
   absolute-path leaks in tracked docs, and untracked the machine-local
   `.codegraph` symlink (2026-09-24); the scan reports 0 findings.
-- [ ] Proofreading: manuscript prose, the version-bump decision, gate-state regeneration, the live claim-ledger
-  re-run, and the `[Unreleased]` entry's accuracy — see [Proofreading](docs/PROOFREADING.md).
+- [ ] Proofreading: manuscript prose, gate-state regeneration, the live claim-ledger
+  re-run, and the `1.1.0` changelog entry's accuracy — see [Proofreading](docs/PROOFREADING.md).
 - [ ] Publish: tag, GitHub release, Zenodo upload. Not started; out of scope
   for this packaging pass.
 - [x] Git-history secret exposure: an earlier `git commit --amend`

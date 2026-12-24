@@ -1,16 +1,16 @@
 {
   "algorithm": "web-renderer-source-context-v2",
-  "binding_sha256": "346a6d822010c11449aad2c7113f814ab549b680b6008494fca6e6d450949077",
+  "binding_sha256": "b3255afd257ada4e136ebf117b6863368124af6c5f687101ced313488ecd00b9",
   "combined_path": "output/web/_combined_manuscript.md",
-  "combined_sha256": "8d11850080111e37e34ecba24393ffba21b7ebffe436ec458d664f31641c229c",
-  "combined_size_bytes": 107085,
+  "combined_sha256": "30bb92e2384c3c34cd702bdaefbbd0d712d05257bdd018451714cf2230f22131",
+  "combined_size_bytes": 106929,
   "input_root_kind": "hydrated",
   "ordered_inputs": [
     {
       "ordinal": 1,
       "path": "output/manuscript/00_00_transmission_begin.md",
-      "sha256": "3be390a09de30b1092479792277b837c3bef1e01716ccd6990a699c22ad4066c",
-      "size_bytes": 1273
+      "sha256": "c2e87bce0863026c234ba538dda0dc4308a5e83afb5cad1d5ad610213c731324",
+      "size_bytes": 1195
     },
     {
       "ordinal": 2,
@@ -99,11 +99,11 @@
     {
       "ordinal": 16,
       "path": "output/manuscript/99_zz_transmission_end.md",
-      "sha256": "24f59c61498e57f68b74f59dcfb301c1faade33d9f9c136debc7f56601e7cfef",
-      "size_bytes": 537
+      "sha256": "f120a10574acaa6fab88de7801013ed752b219a81be68b01a7618fdc0b4a22fb",
+      "size_bytes": 459
     }
   ],
-  "ordered_inputs_sha256": "6d4c862d12a79ab2b6f4247fc786d3e8f6a5a3f2112faee9f6bba34b52cfdad8",
+  "ordered_inputs_sha256": "6b1c11d8ccfec2383fc4f138ae69caaaff591d2a786f78c48cd5c7342c0f6bca",
   "project": "EntoLaw",
   "schema_version": "template-manuscript-composition-v1"
 }

@@ -1,7 +1,7 @@
 # PROOFREADING — before publishing this release
 
 What the owner reads and decides before this release ships (no tag, no
-GitHub release, no Zenodo upload — see [changelog](../CHANGELOG.md)'s `[Unreleased]`
+GitHub release, no Zenodo upload — see [changelog](../CHANGELOG.md)'s `1.1.0`
 entry and the [gate backlog](../TODO.md)). Packaging preparation is done; this list is what
 remains.
 
@@ -15,20 +15,16 @@ Every section under `docs/manuscript/`, in order:
 source Markdown (with unresolved `{{TOKEN}}` placeholders), not the rendered
 PDF, so edits land in the file that generates the output.
 
-## 2. Decide whether this release needs a version bump
+## 2. Confirm the version state
 
 `CITATION.cff`, `codemeta.json`, `.zenodo.json`, `docs/manuscript/config.yaml`,
-and `pyproject.toml` were bumped to `1.1.0` (`2026-11-29`) after `v1.0.0`
-(DOI `10.5281/zenodo.21137277`).
-Since that tag, `git log --oneline v1.0.0..HEAD` shows a real architecture
-change (this project became a thin orchestrator of the `legal_informatics`
-engine) plus the gate/docs work in [changelog](../CHANGELOG.md)'s `[Unreleased]` entry.
-Decide: does this warrant bumping to `1.1.0` (or later) before the next
-tag, or is it correctly still `1.0.0`-labeled content with no user-facing
-change? If bumping, update the version in all five files listed above (or
-re-run `scripts/check_metadata_consistency.py` after editing one — it will
-name every file that still disagrees) and set a new `date-released` /
-`paper.date`.
+and `pyproject.toml` are already bumped to `1.1.0` (`2026-11-29`) after `v1.0.0`
+(DOI `10.5281/zenodo.21137277`), and that release is recorded in the
+[changelog](../CHANGELOG.md)'s `1.1.0` entry. Proofreading changes since that
+release only need a version bump if they introduce user-facing changes; if so,
+update the version in all five files listed above (or re-run
+`scripts/check_metadata_consistency.py` after editing one — it will name every
+file that still disagrees) and set a new `date-released` / `paper.date`.
 
 ## 3. ~~Untrack the `.codegraph` symlink~~ (done 2026-09-24)
 
@@ -59,13 +55,12 @@ API after the fact). If this release mints a new Zenodo version, confirm the
 new deposit's description renders cleanly; if it doesn't, a manual web-UI
 edit is still the only way to fix the existing `v1.0.0` record's text.
 
-## 7. Confirm the `[Unreleased]` changelog entry before it gets a version and date
+## 7. Confirm the `1.1.0` changelog entry before the next release
 
-[changelog](../CHANGELOG.md)'s `[Unreleased]` section was drafted from `git log` and this
-session's own changes. Read it against the actual diff being published,
-correct anything that drifted, then replace `[Unreleased] — DRAFT pending
-proofreading` with the real version number (see step 2) and release date
-once everything above is resolved.
+[changelog](../CHANGELOG.md)'s `1.1.0` section was drafted from `git log` and the
+changes it shipped. Read it against the actual diff being published and correct
+anything that drifted; any further pending changes belong in a new unreleased
+section (or a new version section once a version is chosen).
 
 ## 8. Review the distribution decision
 
