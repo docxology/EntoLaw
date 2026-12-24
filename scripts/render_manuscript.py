@@ -12,6 +12,17 @@ from pathlib import Path
 from legal_informatics.manuscript_render import render
 
 
+def _strip_run_local_references(root: Path) -> None:
+    """Drop references to gitignored figures from tracked build artifacts."""
+    if str(root) not in sys.path:
+        sys.path.insert(0, str(root))
+    from src.web_export import RUN_LOCAL_FIGURES, strip_run_local_figures
+
+    for relative in ("output/manuscript", "output/pdf", "output/web"):
+        for path in strip_run_local_figures(root / relative, RUN_LOCAL_FIGURES):
+            print(f"stripped run-local figure reference: {path}")
+
+
 def main() -> int:
     root = Path(__file__).resolve().parents[1]
     if str(root) not in sys.path:
@@ -27,6 +38,7 @@ def main() -> int:
     receipt = render(root)
     if receipt["status"] != "rendered":
         raise RuntimeError("actual local manuscript rendering requires the declared template")
+    _strip_run_local_references(root)
     print(root / "output/data/manuscript_render_receipt.json")
     return 0
 

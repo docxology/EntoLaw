@@ -70,7 +70,9 @@ def test_finalize_web_export_drops_run_local_figure_references(tmp_path):
         '<figure><a href="../figures/transmission_integrity_strip.png">'
         '<img src="../figures/transmission_integrity_strip.png" /></a>'
         '<figcaption>Integrity QR strip</figcaption></figure>'
-        '<figure><img src="../figures/figure.png" /></figure>',
+        '<figure><img src="../figures/figure.png" /></figure>'
+        '<script data-template-source-font-loader '
+        'src="assets/source-web-fonts.js"></script>',
         encoding="utf-8",
     )
     (web / "_combined_manuscript.md").write_text(
@@ -80,13 +82,42 @@ def test_finalize_web_export_drops_run_local_figure_references(tmp_path):
 
     link = finalize_web_export.ensure_web_figure_link(tmp_path)
     changed = finalize_web_export.strip_run_local_figures(link.parent)
+    changed += finalize_web_export.strip_run_local_web_assets(link.parent)
 
     html = (web / "index.html").read_text(encoding="utf-8")
     assert "transmission_integrity_strip" not in html
+    assert "source-web-fonts.js" not in html
     assert "../figures/figure.png" in html
     assert "transmission_integrity_strip" not in (web / "_combined_manuscript.md").read_text(encoding="utf-8")
     assert (web / "_combined_manuscript.md").read_text(encoding="utf-8").startswith("kept\n")
     assert {path.name for path in changed} == {"index.html", "_combined_manuscript.md"}
+
+
+def test_render_stripping_drops_latex_figure_environment(tmp_path):
+    from src.web_export import strip_run_local_figures
+
+    pdf = tmp_path / "output" / "pdf"
+    pdf.mkdir(parents=True)
+    source = (
+        "keep\n"
+        "\\begin{figure}\n"
+        "\\centering\n"
+        "\\includegraphics{../figures/transmission_integrity_strip.png}\n"
+        "\\caption{Integrity QR strip}\n"
+        "\\end{figure}\n"
+        "\\begin{figure}\n"
+        "\\includegraphics{../figures/figure.png}\n"
+        "\\end{figure}\n"
+    )
+    (pdf / "_combined_manuscript.tex").write_text(source, encoding="utf-8")
+
+    changed = strip_run_local_figures(pdf)
+
+    updated = (pdf / "_combined_manuscript.tex").read_text(encoding="utf-8")
+    assert changed == [pdf / "_combined_manuscript.tex"]
+    assert "transmission_integrity_strip" not in updated
+    assert updated.count("\\begin{figure}") == 1
+    assert "figure.png" in updated
 
 
 def test_generate_figures_writes_project_output_figures(tmp_path):

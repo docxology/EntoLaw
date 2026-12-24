@@ -39,7 +39,6 @@
 - Scan **Zenodo** / **GitHub** QR codes and confirm they resolve to this release pairing.
 - Full hashes and structured fields: `../data/transmission_manifest.json`.
 
-![Integrity QR strip](../figures/transmission_integrity_strip.png){width=98%}
 
 Structured manifest: `../data/transmission_manifest.json`
 

@@ -42,9 +42,12 @@ def main() -> int:
     from infrastructure.rendering.manuscript_injection import (
         write_resolved_manuscript_tree,
     )
+    from src.web_export import strip_run_local_figures
 
     variables, out_path = compute_and_save(_PROJECT_ROOT)
     write_resolved_manuscript_tree(_PROJECT_ROOT, variables)
+    for path in strip_run_local_figures(_PROJECT_ROOT / "output" / "manuscript"):
+        print(f"stripped run-local figure reference: {path}")
     print(str(out_path))
     return 0
 

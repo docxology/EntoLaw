@@ -39,7 +39,6 @@
 - Scan **Zenodo** / **GitHub** QR codes and confirm they resolve to this release pairing.
 - Full hashes and structured fields: `../data/transmission_manifest.json`.
 
-![Integrity QR strip](../figures/transmission_integrity_strip.png){width=98%}
 
 Structured manifest: `../data/transmission_manifest.json`
 
@@ -736,7 +735,6 @@ We thank Aset Uisin (OrganeticSphere) for an independent deterministic evidence-
 
 **Release:** v1.1.0 · DOI `10.5281/zenodo.21137276` · SHA-256 `pending…` · pairing pending
 
-![Integrity QR strip](../figures/transmission_integrity_strip.png){width=88%}
 
 **Prior:** `v1.0.0` · `10.5281/zenodo.21137277` · `5a189170…`
 
