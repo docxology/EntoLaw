@@ -42,7 +42,7 @@ verifiable quote in a claim ledger.
 | `docs/REVIEW_PROTOCOL.md` | Deep-review checklist and final gate sequence |
 | `docs/CASE_CANDIDATES.md` | The case-candidate register: what it is, how to rebuild it, how to promote a candidate |
 
-## Build and review
+## Install, run and review
 
 Use the declared Python 3.15.2 environment, the compatible shared engine and
 the rendering template. [Local validation](docs/local_validation.md) covers
@@ -50,7 +50,15 @@ provisioning, the complete offline gate, and its output and receipt paths.
 [Review protocol](docs/REVIEW_PROTOCOL.md) covers reviewing the source and
 the rendered package.
 
-From the project root, after provisioning:
+Install the locked offline environment from the project root (after making the
+declared engine and template available as described in the local validation
+guide):
+
+```bash
+uv sync --locked --offline --extra dev --no-python-downloads
+```
+
+Then run the offline gate and verification commands:
 
 ```bash
 .venv/bin/python -m legal_informatics.local_validation --project-root .
