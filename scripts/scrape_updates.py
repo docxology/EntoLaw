@@ -36,9 +36,20 @@ import sys
 from pathlib import Path
 
 _PROJECT_ROOT = Path(__file__).resolve().parent.parent
-_ENGINE_SRC = _PROJECT_ROOT.parent / "legal_informatics" / "src"
+
+
+def _resolve_engine_src(project_root: Path = _PROJECT_ROOT) -> Path:
+    """Resolve the sibling engine source declared in ``pyproject.toml``.
+
+    The project lives at ``.../Public/<project>`` and its ``[tool.uv.sources]``
+    entry declares ``../../Private/legal_informatics`` relative to that root.
+    """
+    return (project_root / ".." / ".." / "Private" / "legal_informatics" / "src").resolve()
+
+
+_ENGINE_SRC = _resolve_engine_src()
 for _p in (_PROJECT_ROOT, _PROJECT_ROOT / "src", _ENGINE_SRC):
-    if str(_p) not in sys.path:
+    if _p.is_dir() and str(_p) not in sys.path:
         sys.path.insert(0, str(_p))
 
 from legal_informatics.legal_updates import (  # noqa: E402

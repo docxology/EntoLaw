@@ -22,6 +22,7 @@ def _write_consistent_tree(root: Path) -> None:
         "[project]\n"
         'name = "widget"\n'
         'version = "1.0.0"\n'
+        'license = "CC-BY-4.0"\n'
         "authors = [\n"
         '    {name = "Ada Lovelace", email = "ada@example.org"},\n'
         "]\n",
@@ -133,6 +134,21 @@ def test_license_disagreement_is_caught_across_url_and_bare_forms(tmp_path):
 
     violations = cmc.check_metadata_consistency(tmp_path)
     assert any("license disagrees" in v and ".zenodo.json" in v for v in violations)
+
+
+def test_pyproject_license_disagreement_is_caught(tmp_path):
+    """Negative control: pyproject.toml's license is compared against CITATION.cff too."""
+    _write_consistent_tree(tmp_path)
+    pyproject_path = tmp_path / "pyproject.toml"
+    pyproject_path.write_text(
+        pyproject_path.read_text(encoding="utf-8").replace(
+            'license = "CC-BY-4.0"', 'license = "MIT"'
+        ),
+        encoding="utf-8",
+    )
+
+    violations = cmc.check_metadata_consistency(tmp_path)
+    assert any("license disagrees" in v and "pyproject.toml" in v for v in violations)
 
 
 def test_keyword_set_disagreement_is_caught(tmp_path):

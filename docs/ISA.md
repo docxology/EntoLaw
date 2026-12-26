@@ -161,9 +161,9 @@ tokens.
   dropping "Active Inference Institute" from `CITATION.cff`/`.zenodo.json`.
   Added `LICENSE` (CC-BY-4.0, fetched verbatim), `.gitignore` (untracked 125
   accidentally-committed `__pycache__`/`.egg-info`/`.coverage` files),
-  `.github/workflows/ci.yml` (test/lint/live-claims jobs; validated with
-  `actionlint` and dry-run-tested in a fully isolated clone before trusting
-  it). Fixed `tests/test_render_hydration.py`, which hard-assumed a sibling
+  `.github/workflows/ci.yml` (a single engine-independent test job on Python
+  3.15.2; validated with `actionlint` and dry-run-tested in a fully isolated
+  clone before trusting it). Fixed `tests/test_render_hydration.py`, which hard-assumed a sibling
   template checkout only present on the dev machine — would have failed on
   every standalone GitHub Actions run; now `skipif`s cleanly when absent.
   Enabled `publication.transmission_bookends` (the template's existing

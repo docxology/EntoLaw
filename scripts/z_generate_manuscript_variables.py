@@ -35,7 +35,10 @@ _declared_template = find_template_root([_PROJECT_ROOT])
 if _declared_template is not None and str(_declared_template) not in sys.path:
     sys.path.insert(0, str(_declared_template))
 
-from src.manuscript_variables import compute_and_save  # noqa: E402
+from src.manuscript_variables import (  # noqa: E402
+    compute_and_save,
+    synchronize_hydrated_manuscript_files,
+)
 
 
 def main() -> int:
@@ -46,6 +49,7 @@ def main() -> int:
 
     variables, out_path = compute_and_save(_PROJECT_ROOT)
     write_resolved_manuscript_tree(_PROJECT_ROOT, variables)
+    synchronize_hydrated_manuscript_files(_PROJECT_ROOT)
     for path in strip_run_local_figures(_PROJECT_ROOT / "output" / "manuscript"):
         print(f"stripped run-local figure reference: {path}")
     print(str(out_path))

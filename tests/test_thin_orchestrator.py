@@ -126,6 +126,21 @@ def test_default_feed_registry_loads_the_shipped_config(tmp_path: Path) -> None:
     assert manifest["feeds"], "the shipped feed registry declares at least one feed"
 
 
+def test_engine_source_resolves_declared_private_sibling(tmp_path: Path) -> None:
+    """The script bootstraps the sibling Private/legal_informatics/src path, not a dead peer."""
+    from scripts import scrape_updates
+
+    project_root = SCRIPT_PATH.parent.parent
+    expected = (project_root.parent.parent / "Private" / "legal_informatics" / "src").resolve()
+    assert scrape_updates._ENGINE_SRC == expected
+    fake_root = tmp_path / "Public" / "EntoLaw"
+    assert scrape_updates._resolve_engine_src(fake_root) == (
+        tmp_path / "Private" / "legal_informatics" / "src"
+    ).resolve()
+    if not scrape_updates._ENGINE_SRC.is_dir():
+        assert str(scrape_updates._ENGINE_SRC) not in sys.path
+
+
 def test_script_registered_in_surface_docs() -> None:
     """The orchestrator is rostered in the scripts/ surface documentation."""
     docs_root = SCRIPT_PATH.parent
