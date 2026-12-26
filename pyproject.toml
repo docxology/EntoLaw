@@ -51,7 +51,7 @@ pythonpath = [".", "src"]
 testpaths = ["tests"]
 python_files = ["test_*.py"]
 python_functions = ["test_*"]
-addopts = "-v --tb=short --strict-markers"
+addopts = "-v --tb=short --strict-markers -m 'not live'"
 markers = [
     "live: hits real external source pages; skip with ENTOLAW_OFFLINE=1",
 ]
