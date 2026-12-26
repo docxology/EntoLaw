@@ -1,18 +1,12 @@
 # Interconnections: How Insects Move Between Legal Roles {#sec:interconnections}
 
-The 8 roles are not silos. They share recurring legal machinery, encoded as the 5 themes previewed in the interconnections network figure at the start of this reference and unpacked theme by theme below. The role-coverage matrix makes the field's structure visible at a glance: some roles are case-driven, some statute-driven, and some — the defendant and the weapon — almost entirely history-driven.
+The {{ROLE_COUNT}} roles are not silos. They share recurring legal machinery, encoded as the {{INTERCONNECTION_COUNT}} themes previewed in the interconnections network figure at the start of this reference and unpacked theme by theme below. The role-coverage matrix makes the field's structure visible at a glance: some roles are case-driven, some statute-driven, and some — the defendant and the weapon — almost entirely history-driven.
 
-![Heatmap of how much evidence each role carries across the four registry kinds (cases, statutes, species, milestones), making the field's case-driven, statute-driven, and history-driven corners visible at a glance. Read as: a role can be legally central even when its evidence is historical or statutory rather than case-law dense. Why it matters: the figure prevents case-counts from standing in for the whole legal architecture. Provenance: `src.metrics.role_coverage_matrix()`. Caveat: cell values are registry counts, not weights of legal importance.](../../output/figures/role_coverage.png){#fig:role_coverage width=80%}
+![{{FIGURE_CAPTION_ROLE_COVERAGE}}](../../output/figures/role_coverage.png){#fig:role_coverage width=80%}
 
 The themes, and the roles each links, are catalogued below.
 
-| Theme | Roles linked | Description |
-|---|---|---|
-| The definitional problem | Witness / evidence, Regulated threat, Protected subject, Property, Invention / product, Defendant, Moral patient, Weapon | Entomological law is, at root, a series of fights over what category a bug belongs to: is a bumblebee a 'fish', a screwworm a 'plant pest', a fly 'wildlife', an insect 'made by man', a cricket 'sentient'? |
-| Expert testimony binds forensic and regulatory law | Witness / evidence, Regulated threat | Proving invasive-pest causation requires the same entomological expertise as proving time of death — a tree-infestation suit failed for lack of an insect expert. |
-| Biotechnology is the pivot point | Invention / product, Protected subject, Weapon, Moral patient | GM and gene-drive insects are simultaneously regulated products, conservation tools or threats, potential weapons, and moral patients in farmed-welfare debates. |
-| Property and conservation are mirror images | Property, Protected subject | Roman and common-law bee possession rules sit opposite modern bumblebee protection under the same ferae naturae doctrine. |
-| The ancient and the cutting-edge rhyme | Defendant, Protected subject, Moral patient | Roman bee pursuit, Irish bee trespass, and the 1587 weevil preserve foreshadow modern fights over habitat, rights, and legally actionable insect status. |
+{{INTERCONNECTION_TABLE}}
 
 - **The definitional problem** runs through everything: is a bumblebee a "fish" (@sec:protected), a screwworm a "plant pest" (@sec:threat), a fly "wildlife" (@sec:protected), an insect "made by man" and patentable (@sec:invention), or "sentient" (@sec:welfare)? Entomological law is, at root, a series of fights over what category a bug belongs to.
 - **Expert testimony binds forensic and regulatory law**: proving invasive-pest causation requires the same entomological expertise as proving time of death (@sec:witness, @sec:threat).
