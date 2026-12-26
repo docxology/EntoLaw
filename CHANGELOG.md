@@ -1,5 +1,7 @@
 # Changelog
 
+## [Unreleased]
+
 All notable changes to EntoLaw are documented here.
 
 ## [1.1.0] — 2026-11-29
