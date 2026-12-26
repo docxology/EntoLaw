@@ -1,4 +1,4 @@
-# Verification — compliance-EntoLaw
+# Verification — EntoLaw
 
 Run these checks from a clean checkout:
 

@@ -1,4 +1,4 @@
-# Documentation index — compliance-EntoLaw
+# Documentation index — EntoLaw
 
 | Document | Purpose |
 | --- | --- |

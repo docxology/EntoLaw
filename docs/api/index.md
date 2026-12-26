@@ -1,4 +1,4 @@
-# API index — compliance-EntoLaw
+# API index — EntoLaw
 
 Generated-by-hand starting point; refine with the repository's real public API.
 
