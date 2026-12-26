@@ -31,7 +31,7 @@ verifiable quote in a claim ledger.
 | `src/statutes.py` | Statutes, regulations, treaties across nine categories |
 | `src/species.py` | Insect taxa by role (lanternfly, monarch, Oxitec mosquito, trial weevils, …) |
 | `src/institutions.py` | Certifying and regulatory bodies (ABFE, APHIS, USFWS, EFSA, …) |
-| `src/timeline.py` | Long historical arc of milestones (533 → 2026) |
+| `src/timeline.py` | Long historical arc of milestones (-1650 → 2026) |
 | `src/interconnections.py` | The recurring themes that link the roles |
 | `src/manuscript_variables.py` | `{{TOKEN}}` generation (no hard-coded prose numbers) |
 | `src/claim_ledger.py` + `data/claim_ledger.yaml` | External-statistic verification |

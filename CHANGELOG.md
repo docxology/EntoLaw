@@ -46,13 +46,15 @@ page-version pinning update.
   project's (empty) extensions to the engine in the new
   `config/manuscript_variables.yaml` — the engine refuses to import without
   one.
-- Maintenance pass: refreshed the CI action pins to `actions/checkout` v7.0.1,
-  `astral-sh/setup-uv` v10.3.2, and `actions/setup-python` v7.1.0 (same
-  inputs, same runner), and corrected stale references — `docs/README.md`
-  still said `v0.1.0`, `docs/manuscript/MANUSCRIPT_STATUS.md` named a
-  nonexistent `resolve_manuscript_dir` resolver and a "legacy" location
-  identical to the current one, and `TODO.md`/`PROOFREADING.md` both still
-  claimed the committed gate-state block predated the last two declared gates.
+- Maintenance pass: corrected stale references — `docs/README.md` still said
+  `v0.1.0`, `docs/manuscript/MANUSCRIPT_STATUS.md` named a nonexistent
+  `resolve_manuscript_dir` resolver and a "legacy" location identical to the
+  current one, and `TODO.md`/`PROOFREADING.md` both still claimed the
+  committed gate-state block predated the last two declared gates — and
+  documented the committed CI workflow accurately: `.github/workflows/ci.yml`
+  runs a single engine-independent `test` job on `ubuntu-latest`, pinning
+  `actions/checkout@v4` and `actions/setup-python@v5` (Python 3.15.2), with
+  no `astral-sh/setup-uv` step.
 
 ### Added
 

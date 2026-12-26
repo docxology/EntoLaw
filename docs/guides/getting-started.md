@@ -4,8 +4,17 @@ A source-anchored, reproducible reference for entomological law (legal entomolog
 
 ## Run the local checks
 
+Provision the declared locked Python 3.15.2 environment as described in
+[local validation](../local_validation.md):
+
 ```bash
-python -m pytest -q
+uv sync --locked --offline --extra dev --no-python-downloads
+```
+
+Then run the tests:
+
+```bash
+.venv/bin/python -m pytest -q
 ```
 
 Inspect [../verification.md](../verification.md) for what each check proves and

@@ -3,6 +3,8 @@ timeline, and interconnections — real data, structural invariants."""
 
 from __future__ import annotations
 
+from pathlib import Path
+
 import pytest
 
 from src import (
@@ -160,6 +162,13 @@ def test_timeline_span_and_roles():
     assert timeline.by_role("defendant")
     counts = timeline.counts_by_role()
     assert set(counts) == set(roles.role_slugs())
+
+
+def test_readme_timeline_span_matches_registry():
+    readme = Path(__file__).resolve().parents[1] / "README.md"
+    earliest, latest = timeline.span()
+    expected = f"`src/timeline.py` | Long historical arc of milestones ({earliest} → {latest})"
+    assert expected in readme.read_text(encoding="utf-8")
 
 
 # ── interconnections ─────────────────────────────────────────────────────

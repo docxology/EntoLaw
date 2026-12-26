@@ -1,10 +1,12 @@
 # Local validation on the current runtime
 
 The project pins Python 3.15.2 and uses the engine's Pillow 13 floor. Ruff uses
-the reviewed current minor. Actions workflows and scheduled dependency-update
-configuration are absent; independent local validation records the checks
-that actually ran. Vulnerability alerts and any free internal dependency-graph
-jobs are separate repository settings.
+the reviewed current minor. The committed `.github/workflows/ci.yml` runs one
+engine-independent `test` job on `ubuntu-latest` with
+`actions/checkout@v4` and `actions/setup-python@v5` (Python 3.15.2); there is
+no scheduled dependency-update configuration. Independent local validation
+records the checks that actually ran. Vulnerability alerts and any free
+internal dependency-graph jobs are separate repository settings.
 
 `config/local_validation.yaml` declares offline lock consistency, dependency
 tree, lint, inventory, figures, module map, docs,

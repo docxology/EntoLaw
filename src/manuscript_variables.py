@@ -184,6 +184,39 @@ def compute_and_save(project_root: Path) -> tuple[dict[str, str], Path]:
     return variables, out_path
 
 
+def synchronize_hydrated_manuscript_files(project_root: Path) -> Path:
+    """Point the hydrated output config at the declared full ``source_files``.
+
+    The tracked ``docs/manuscript/config.yaml`` keeps
+    ``files: [standard_overview.md]`` for the public repository-standard check,
+    while local rendering renders the complete ordered section list in
+    ``source_files``. Hydration copies the source config verbatim into
+    ``output/manuscript/``, so rewrite only that generated copy's ``files``
+    list and require every declared section to exist there.
+    """
+    root = Path(project_root)
+    source_config_path = root / "docs" / "manuscript" / "config.yaml"
+    hydrated_dir = root / "output" / "manuscript"
+    hydrated_config_path = hydrated_dir / "config.yaml"
+    source_config = yaml.safe_load(source_config_path.read_text(encoding="utf-8")) or {}
+    source_files = [str(name) for name in (source_config.get("source_files") or [])]
+    if not source_files:
+        raise ValueError(f"{source_config_path} must declare a non-empty source_files list for local rendering")
+    missing = [name for name in source_files if not (hydrated_dir / name).is_file()]
+    if missing:
+        raise ValueError(
+            "hydrated manuscript is missing declared source_files: "
+            f"{missing} (run manuscript hydration before rendering)"
+        )
+    hydrated_config = yaml.safe_load(hydrated_config_path.read_text(encoding="utf-8")) or {}
+    hydrated_config["files"] = source_files
+    hydrated_config_path.write_text(
+        yaml.safe_dump(hydrated_config, sort_keys=False, allow_unicode=True),
+        encoding="utf-8",
+    )
+    return hydrated_config_path
+
+
 def _declared_python_version(project_root: Path) -> str:
     """Return the declared runtime Python version, never the host interpreter.
 

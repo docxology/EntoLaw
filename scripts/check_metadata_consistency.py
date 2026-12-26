@@ -18,9 +18,9 @@ co-author changes ``CITATION.cff`` and every other file to match; it changes
 nothing here.
 
 A file that omits a field is not a violation: ``pyproject.toml`` carries no
-license or keywords section in this project's schema, so those fields are
-compared only across the files that declare them. Disagreement between two
-files that both declare a field is.
+keywords or DOI field in this project's schema, so those fields are compared
+only across the files that declare them. Disagreement between two files that
+both declare a field is.
 """
 from __future__ import annotations
 
@@ -57,9 +57,10 @@ def _normalize_license(value: str) -> str:
     """Reduce a license field to its bare identifier.
 
     ``codemeta.json`` writes a full SPDX URL
-    (``https://spdx.org/licenses/CC-BY-4.0``); ``CITATION.cff`` and
-    ``.zenodo.json`` write the bare identifier. Both forms reduce to the
-    identifier so the comparison is about the license, not the spelling.
+    (``https://spdx.org/licenses/CC-BY-4.0``); ``CITATION.cff``,
+    ``pyproject.toml``, and ``.zenodo.json`` write the bare identifier. Both
+    forms reduce to the identifier so the comparison is about the license, not
+    the spelling.
     """
     return value.rstrip("/").rsplit("/", 1)[-1]
 
@@ -195,19 +196,21 @@ def check_metadata_consistency(project_root: Path) -> list[str]:
 
     # --- license -------------------------------------------------------
     if cff.get("license"):
-        check_field(
-            "license",
-            _normalize_license(str(cff["license"])),
-            {
-                **({"codemeta.json": _normalize_license(str(codemeta["license"]))} if codemeta.get("license") else {}),
-                **({".zenodo.json": _normalize_license(str(zenodo["license"]))} if zenodo.get("license") else {}),
-                **(
-                    {"docs/manuscript/config.yaml": _normalize_license(str(manuscript_metadata["license"]))}
-                    if manuscript_metadata.get("license")
-                    else {}
-                ),
-            },
-        )
+        pyproject_license = pyproject.get("license")
+        if isinstance(pyproject_license, dict):
+            pyproject_license = pyproject_license.get("text")
+        license_by_file: dict[str, str] = {}
+        if pyproject_license:
+            license_by_file["pyproject.toml"] = _normalize_license(str(pyproject_license))
+        if codemeta.get("license"):
+            license_by_file["codemeta.json"] = _normalize_license(str(codemeta["license"]))
+        if zenodo.get("license"):
+            license_by_file[".zenodo.json"] = _normalize_license(str(zenodo["license"]))
+        if manuscript_metadata.get("license"):
+            license_by_file["docs/manuscript/config.yaml"] = _normalize_license(
+                str(manuscript_metadata["license"])
+            )
+        check_field("license", _normalize_license(str(cff["license"])), license_by_file)
 
     # --- keywords (order-insensitive) --------------------------------------
     expected_keywords = sorted(cff.get("keywords") or [])

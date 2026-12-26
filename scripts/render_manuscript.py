@@ -27,7 +27,9 @@ def main() -> int:
     root = Path(__file__).resolve().parents[1]
     if str(root) not in sys.path:
         sys.path.insert(0, str(root))
-    from src.manuscript_variables import build_epoch
+    from src.manuscript_variables import build_epoch, synchronize_hydrated_manuscript_files
+
+    synchronize_hydrated_manuscript_files(root)
 
     # Pin xelatex /CreationDate, the build stamp and every timestamp the
     # template derives from SOURCE_DATE_EPOCH, so clean rebuilds are byte-stable.

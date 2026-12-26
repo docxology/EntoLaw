@@ -1,14 +1,21 @@
 # Verification — EntoLaw
 
-Run these checks from a clean checkout:
+Provision the declared locked Python 3.15.2 environment from the project root
+(see [local validation](local_validation.md)):
 
 ```bash
-python -m pytest -q
+uv sync --locked --offline --extra dev --no-python-downloads
+```
+
+Run these checks from a clean checkout with the locked environment:
+
+```bash
+.venv/bin/python -m pytest -q
 ```
 
 | Surface | Verified by |
 | --- | --- |
-| Tests | `python -m pytest -q` |
+| Tests | `.venv/bin/python -m pytest -q` |
 | Manuscript sources | files listed in `docs/manuscript/config.yaml` exist, are non-empty, and contain no unresolved placeholders |
 | Documentation | `docs/` pages and local links resolve |
 | Versioning | version `1.1.0` is consistent across metadata files |
