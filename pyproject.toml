@@ -28,6 +28,9 @@ dev = [
     "ruff>=0.17.3,<0.18",
 ]
 
+[project.urls]
+Repository = "https://github.com/docxology/EntoLaw"
+
 [tool.setuptools]
 packages = ["src"]
 
