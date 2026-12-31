@@ -28,7 +28,10 @@ available, provision the environment from the project root in a separate step:
 uv sync --locked --offline --extra dev --no-python-downloads
 ```
 
-The render also needs the declared template, Pandoc and XeLaTeX. Set
+The current offline build uses [Template commit 6abe5ad833](https://github.com/docxology/template/tree/6abe5ad833b358059817def49b1445a769595e72)
+and its Markdown parser to preserve checklist items and transmission headings.
+Keep this checkout separate from the historical public replay below.
+The render also needs Pandoc and XeLaTeX. Set
 `LEGAL_INFORMATICS_TEMPLATE_ROOT` to an approved template checkout when discovery cannot
 find it. The relative engine path in
 `pyproject.toml` follows the owned Public/Private storage layout; a standalone
@@ -57,6 +60,33 @@ is retained and no new DOI or external manuscript release is created.
 The enabled transmission bookends require QR and linear-barcode generators.
 Both are declared runtime dependencies and are exercised by the actual local
 render; their presence does not authorize publication.
+
+## Stable section URLs in the local gate
+
+The renderer can derive a section filename from the absolute path to a
+hydrated source. The public filenames in
+[`web_section_urls.json`](../config/web_section_urls.json) preserve the
+existing links across checkout locations. They identify sections, not
+content hashes. The gate's web finalizer validates every section and its
+local references before writing `output/web/`. It leaves the renderer's
+staging tree under `output/rendered/` and its receipt intact.
+
+The index preserves the public fragments `#beginning-of-transmission`,
+`#release-metadata`, `#how-to-verify` and `#end-of-transmission`. The finalizer
+reads the headings from `output/web/_combined_manuscript.md` before writing
+any pages. It accepts the archived Markdown headings and the renderer’s
+fenced LaTeX headings. Each must match the corresponding block in the
+index. Missing source text, ambiguous blocks or conflicting fragment IDs
+stop the export. Inspect the combined manuscript and the renderer output
+together before retrying.
+
+Keep each existing URL when editing a section. A new section needs one
+reviewed entry mapping its numbered Markdown stem to a unique public
+basename in the existing format. Regenerate the export with the declared
+local gate. An unexpected or duplicate page, a missing section, or an
+unrelated file occupying a destination requires inspection of the build
+inputs. Never fix these errors by editing the generated HTML or the
+receipt. This gate grants no publication authority.
 
 ## Replay the public snapshot
 

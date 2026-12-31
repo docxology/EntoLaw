@@ -11,7 +11,7 @@
         {
           "path": "output/graphical_abstract_v1/abstract.json",
           "pointer": "",
-          "sha256": "21ca2027172abfa9ddab186efa31779c7877c817f955d33fbf8e9fc6900299e0"
+          "sha256": "cc2d302b77edd8feea7c532a6eb7363023ab01c8ae41574836b3b4e98384fc90"
         }
       ],
       "output_path": "output/figures/graphical_abstract_v1.png",
