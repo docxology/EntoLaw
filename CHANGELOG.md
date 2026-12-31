@@ -4,6 +4,19 @@
 
 All notable changes to EntoLaw are documented here.
 
+### Fixed
+
+- Preserve public section URLs across checkout paths when finalizing the
+  local web export. Reject missing, ambiguous or conflicting section files.
+- Restore transmission headings and their public fragment links when the
+  renderer emits LaTeX headings that the HTML writer skips.
+
+### Changed
+
+- Refresh the locked transitive PDF reader from `pypdf` 6.21.4 to 7.4.2.
+- Declare the Markdown parser used by Template when preparing the
+  local manuscript and use the renderer with readable checklist items.
+
 ## [1.1.0] — 2026-11-29
 
 Versioned release incorporating the `legal_informatics` thin-orchestrator
