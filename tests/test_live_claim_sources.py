@@ -15,6 +15,7 @@ import os
 import re
 import urllib.request
 from pathlib import Path
+from urllib.error import HTTPError
 
 import pytest
 
@@ -55,6 +56,18 @@ def source_page_findings(claim: Claim, raw_body: str) -> list[str]:
     return findings
 
 
+def _fetch_live_source(url: str) -> str:
+    req = urllib.request.Request(url, headers={"User-Agent": "EntoLaw/0.1"})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as resp:  # noqa: S310
+            return resp.read().decode("utf-8", errors="replace")
+    except HTTPError as error:
+        body = error.read().decode("utf-8", errors="replace")
+        if error.code == 503 and "scheduled maintenance" in body.lower():
+            pytest.skip(f"source temporarily unavailable (HTTP 503 scheduled maintenance): {url}")
+        raise
+
+
 @pytest.mark.live
 @pytest.mark.skipif(
     os.environ.get("ENTOLAW_OFFLINE") == "1", reason="offline mode requested"
@@ -63,9 +76,7 @@ def source_page_findings(claim: Claim, raw_body: str) -> list[str]:
 def test_claim_source_quote_is_live(claim):
     v = claim.verification
     assert v is not None and v.source_url
-    req = urllib.request.Request(v.source_url, headers={"User-Agent": "EntoLaw/0.1"})
-    with urllib.request.urlopen(req, timeout=30) as resp:  # noqa: S310
-        raw_body = resp.read().decode("utf-8", errors="replace")
+    raw_body = _fetch_live_source(v.source_url)
     findings = source_page_findings(claim, raw_body)
     assert not findings, "; ".join(findings)
 
