@@ -51,14 +51,15 @@ claims:
     verification:
       status: verified
       verified_value: "Walsh and Figueroa (2026) report that 88.5 percent of described North American insect and arachnid species have unknown conservation status, 94.7 percent of at-risk U.S. insects and arachnids lack state or federal protection, 2.5 percent are protected nationwide under the federal ESA, and 27.7 percent of range-wide at-risk U.S. bird species are federally protected."
-      source_url: "https://pubmed.ncbi.nlm.nih.gov/41770926/"
+      source_url: "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=41770926&retmode=xml"
+      archive_url: "https://web.archive.org/web/20260510060328/https://pubmed.ncbi.nlm.nih.gov/41770926/"
       source_quote: "the conservation status of 88.5% of described insect and arachnid species in North America is unknown"
       source_quotes:
         - "94.7% are not protected by any state or federal law"
         - "only 2.5% are protected nationwide under the federal Endangered Species Act compared to 27.7%"
       as_of: "2026"
       confidence: high
-      checked: "2026-06-29"
+      checked: "2026-12-31"
   - id: uk-sentience-decapods-cephalopods
     claim: "The UK Animal Welfare (Sentience) Act 2022 covers decapod crustaceans and cephalopod molluscs"
     source: "uksentience2022"
@@ -124,15 +125,14 @@ claims:
       status: verified
       verified_value: "The European Commission states that the EU Biodiversity Strategy for 2030 and EU Pollinators Initiative set the commitment to reverse the decline in wild pollinators by 2030; the same page reports that 1 in 3 bee, butterfly and hoverfly species is proven to be in decline and 1 in 10 bee and butterfly species is threatened with extinction."
       source_url: "https://environment.ec.europa.eu/topics/nature-and-biodiversity/pollinators_en"
+      archive_url: "https://web.archive.org/web/20261219120723/https://environment.ec.europa.eu/topics/nature-and-biodiversity/pollinators_en"
       source_quote: "set the commitment to reverse the decline in wild pollinators by 2030"
       source_quotes:
-        - '<div class="ecl-list-illustration__title">1 in 3</div>'
-        - "bee, butterfly and hoverfly species is proven to be in decline"
-        - '<div class="ecl-list-illustration__title">1 in 10</div>'
-        - "bee and butterfly species is threatened with extinction"
-      as_of: "2026-06-29"
+        - "1 in 3 bee, butterfly and hoverfly species is proven to be in decline"
+        - "1 in 10 bee and butterfly species is threatened with extinction"
+      as_of: "2026-12-31"
       confidence: high
-      checked: "2026-06-29"
+      checked: "2026-12-31"
   - id: cites-birdwing-current-listing-2026
     claim: "The official Species+/CITES checklist identifies Ornithoptera alexandrae as an Insecta taxon with current CITES listing I."
     source: "cites_checklist2026"
@@ -172,15 +172,15 @@ claims:
       verified_value: "The Texas Animal Health Commission states that New World screwworm was confirmed in a calf in Zavala County, Texas, on June 3, 2026."
       source_url: "https://www.tahc.texas.gov/emergency/nws.html"
       archive_url: "https://web.archive.org/web/20260706083248/https://www.tahc.texas.gov/emergency/nws.html"
-      source_text_sha256: "9dfe8170e31fb9f3658ff1dd621a9063236e2b8aad2585bd10e8e5ae6ca4884e"
+      source_text_sha256: "a630092ab4c13e64533c04ae037702e34eb3968405498a1a4ab08949f3d672f8"
       source_quote: "New World screwworm (NWS) was confirmed in a calf in Zavala County, Texas"
       source_quotes:
         - "first detection of New World screwworm in Texas was confirmed on June 3, 2026"
-      as_of: "2026-11-29"
+      as_of: "2026-12-31"
       confidence: high
-      checked: "2026-11-29"
+      checked: "2026-12-31"
   - id: new-world-screwworm-spread-2026
-    claim: "The Texas Animal Health Commission described an established New World Screwworm Infested Zone and movement restrictions prohibiting unauthorized movement of warm-blooded animals out of an Infested Zone (originally phrased as a quarantine on June 25, 2026, before shifting to movement-restriction wording by July 6, 2026; re-verified November 29, 2026)."
+    claim: "The Texas Animal Health Commission described an established New World Screwworm Infested Zone and movement restrictions prohibiting unauthorized movement of warm-blooded animals out of an Infested Zone (originally phrased as a quarantine on June 25, 2026, before shifting to movement-restriction wording by July 6, 2026; re-verified December 31, 2026)."
     source: "tahc_nws2026"
     anchor: "sec:invention"
     verification:
@@ -188,14 +188,14 @@ claims:
       verified_value: "TAHC states that there are currently movement restrictions in place due to an established New World Screwworm Infested Zone in parts of Texas counties, and that all warm-blooded animals in an Infested Zone may not move out of the zone without prior TAHC authorization. Web Archive captures (2026-06-25 vs. 2026-07-06, audited via OrganeticSphere/yuce) document the transition from 'a quarantine in place' / 'in a zone' to 'movement restrictions in place' / 'in an Infested Zone'."
       source_url: "https://www.tahc.texas.gov/emergency/nws.html"
       archive_url: "https://web.archive.org/web/20260706083248/https://www.tahc.texas.gov/emergency/nws.html"
-      source_text_sha256: "9dfe8170e31fb9f3658ff1dd621a9063236e2b8aad2585bd10e8e5ae6ca4884e"
+      source_text_sha256: "a630092ab4c13e64533c04ae037702e34eb3968405498a1a4ab08949f3d672f8"
       source_quote: "There are currently movement restrictions in place due to an established New World Screwworm Infested Zone"
       source_quotes:
         - "all warm-blooded animals in an Infested Zone may not move out of the zone without prior authorization"
         - "Federal and State partners work jointly in the infested zone"
-      as_of: "2026-11-29"
+      as_of: "2026-12-31"
       confidence: high
-      checked: "2026-11-29"
+      checked: "2026-12-31"
   - id: eu-authorised-insect-novel-foods-2026
     claim: "The European Commission describes authorised insect-derived novel foods including yellow mealworm, migratory locust, house cricket, and lesser mealworm, and reiterates that novel foods require authorisation before placement on the Union market."
     source: "ec_insect_novel_foods2026"
@@ -221,12 +221,12 @@ claims:
       source_url: "https://thebrooksinstitute.org/animal-law-digest/us/issue-286/utah-requires-labeling-cultivated-plant-based-insect-based-meat-products"
       source_quote: "Utah Governor Spencer Cox"
       source_quotes:
-        - "signed</a> into law"
+        - "signed into law"
         - "requires the labeling of cultivated, plant-based, and insect-based meat products"
         - "reasonably certain to notify a consumer that the food contains"
       as_of: "2026-06-30"
       confidence: high
-      checked: "2026-07-01"
+      checked: "2026-12-31"
   - id: epa-ge-mosquito-sap-2025
     claim: "EPA released genetically engineered mosquito documents for FIFRA Scientific Advisory Panel public comment and peer review that address analytical methods for determining the absence of novel proteins in the saliva of GE female mosquitoes."
     source: "epa_ge_mosquito_sap2025"
@@ -263,14 +263,14 @@ claims:
     verification:
       status: verified
       verified_value: "Ziety et al. (2026) report that in February 2024, SCoPAFF clarified that live insects, considered as feed materials, may be legally used as feed in the EU except for ruminants."
-      source_url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC13026134/?report=printable"
+      source_url: "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=PMC13026134&retmode=xml"
       source_quote: "In February 2024, the SCoPAFF clarified that"
       source_quotes:
         - "live insects, considered as feed materials"
         - "may be legally used as feed in the EU, except for ruminants"
       as_of: "2026-06-30"
       confidence: high
-      checked: "2026-06-30"
+      checked: "2026-12-31"
   - id: farmed-insects-trillion-scale
     claim: "Rethink Priorities estimates that roughly 1 trillion to 1.2 trillion insects are raised on farms annually for food and feed"
     source: "rethink_farmed_insects"
