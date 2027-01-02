@@ -1,9 +1,8 @@
 # PROOFREADING — before publishing this release
 
-What the owner reads and decides before this release ships (no tag, no
-GitHub release, no Zenodo upload — see [changelog](../CHANGELOG.md)'s `1.1.0`
-entry and the [gate backlog](../TODO.md)). Packaging preparation is done; this list is what
-remains.
+Review the planned edition before publishing. Check the [changelog](../CHANGELOG.md)
+and [gate backlog](../TODO.md). Proofreading does not authorize a tag,
+a GitHub release or a Zenodo upload.
 
 ## 1. Read the manuscript prose
 
@@ -17,14 +16,16 @@ PDF, so edits land in the file that generates the output.
 
 ## 2. Confirm the version state
 
-`CITATION.cff`, `codemeta.json`, `.zenodo.json`, `docs/manuscript/config.yaml`,
-and `pyproject.toml` are already bumped to `1.1.0` (`2026-11-29`) after `v1.0.0`
-(DOI `10.5281/zenodo.21137277`), and that release is recorded in the
-[changelog](../CHANGELOG.md)'s `1.1.0` entry. Proofreading changes since that
-release only need a version bump if they introduce user-facing changes; if so,
-update the version in all five files listed above (or re-run
-`scripts/check_metadata_consistency.py` after editing one — it will name every
-file that still disagrees) and set a new `date-released` / `paper.date`.
+Check the planned heading in `CHANGELOG.md` against `CITATION.cff`,
+`codemeta.json`, `.zenodo.json`, `docs/manuscript/config.yaml`,
+`src/__init__.py` and `pyproject.toml`. Keep `paper.date` and
+`dateModified` aligned with the draft. Run
+`python scripts/check_metadata_consistency.py` from the project root.
+
+Keep `date-released` in the reference to the previous release. Leave
+the top-level release date and DOI unset until publication. See the
+[versioning guide](guides/versioning-and-releases.md) for the separate
+GitHub and Zenodo records.
 
 ## 3. ~~Untrack the `.codegraph` symlink~~ (done 2026-09-24)
 

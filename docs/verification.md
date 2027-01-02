@@ -18,7 +18,7 @@ Run these checks from a clean checkout with the locked environment:
 | Tests | `.venv/bin/python -m pytest -q` |
 | Manuscript sources | files listed in `docs/manuscript/config.yaml` exist, are non-empty, and contain no unresolved placeholders |
 | Documentation | `docs/` pages and local links resolve |
-| Versioning | version `1.1.0` is consistent across metadata files |
+| Versioning | the planned `2027.01.02` version agrees across package and manuscript metadata, with historical release identifiers checked separately |
 
 ## Expected results
 

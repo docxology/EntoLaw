@@ -14,6 +14,7 @@
 
 **Pairing:** pending — unresolved:
 
+- DOI minted: `pending`
 - GitHub release URL: `pending`
 - PDF SHA-256: `pending`
 
@@ -24,10 +25,10 @@
 | Field | Value |
 | --- | --- |
 | Title | Entomological Law |
-| Version | 1.1.0 |
-| Concept DOI | 10.5281/zenodo.21137276 |
+| Version | 2027.01.02 |
+| Concept DOI | pending |
 | GitHub | docxology/EntoLaw |
-| Zenodo | [https://zenodo.org/records/21137276](https://zenodo.org/records/21137276) |
+| Zenodo | pending |
 | SHA-256 | pending |
 | SHA-512 | pending |
 
@@ -435,7 +436,7 @@ A separate, clearly-bounded pass runs alongside the registries above: `scripts/f
 
 Promoting a candidate into an actual citation, claim, or case-record entry is a human decision made after reading the opinion, never a pipeline step — see `docs/CASE_CANDIDATES.md` for the promotion path and the boundary `tests/test_case_candidates.py` enforces around it.
 
-Finally, this build carries its own provenance: generated under the declared Python `3.15.2` from configuration hash `d869bd5921c238f3`, with build stamp `2026-11-29T00:00:00Z`. The stamp is not the wall clock: it is `SOURCE_DATE_EPOCH` when an outer build pins one, and otherwise the manuscript's declared date, so the same version-controlled inputs on the same platform regenerate the inventories, the figures, the manuscript variables, and this document's text and LaTeX source byte-for-byte. One exception remains outside this project: the rendering template's bookend integrity strip still stamps its barcode from the wall clock, so the rendered PDF differs between builds on its first and last pages only and is not kept under version control.
+Finally, this build carries its own provenance: generated under the declared Python `3.15.2` from configuration hash `5fdffaf051e430c6`, with build stamp `2027-01-02T00:00:00Z`. The stamp is not the wall clock: it is `SOURCE_DATE_EPOCH` when an outer build pins one, and otherwise the manuscript's declared date, so the same version-controlled inputs on the same platform regenerate the inventories, the figures, the manuscript variables, and this document's text and LaTeX source byte-for-byte. One exception remains outside this project: the rendering template's bookend integrity strip still stamps its barcode from the wall clock, so the rendered PDF differs between builds on its first and last pages only and is not kept under version control.
 
 ## Selected-frame statistics and visible limits
 
@@ -733,7 +734,7 @@ We thank Aset Uisin (OrganeticSphere) for an independent deterministic evidence-
 \section*{END OF TRANSMISSION}\label{end-of-transmission}
 ```
 
-**Release:** v1.1.0 · DOI `10.5281/zenodo.21137276` · SHA-256 `pending…` · pairing pending
+**Release:** v2027.01.02 · DOI `pending` · SHA-256 `pending…` · pairing pending
 
 
 **Prior:** `v1.0.0` · `10.5281/zenodo.21137277` · `5a189170…`

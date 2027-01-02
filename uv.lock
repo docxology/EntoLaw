@@ -174,7 +174,7 @@ wheels = [
 
 [[package]]
 name = "entolaw"
-version = "1.1.0"
+version = "2027.1.2"
 source = { editable = "." }
 dependencies = [
     { name = "certifi" },

@@ -107,14 +107,11 @@ Additional rules:
 
 ## 7. Versioning and releases
 
-- The project MUST declare a version in `pyproject.toml` matching either
-  Semantic Versioning (`MAJOR.MINOR.PATCH`, optional pre-release/build suffix)
-  or calendar versioning (`YYYY.MM.DD` with optional `.N`).
-- The version MUST be consistent across:
-  1. `pyproject.toml` → `[project].version`
-  2. package `__version__` (`src/<package>/__init__.py`)
-  3. `CITATION.cff` → `version`
-  4. newest released `CHANGELOG.md` heading
+- New development versions use `YYYY.MM.DD` with an optional `.N`.
+- Match `pyproject.toml`, `src/__init__.py` (`__version__`), `CITATION.cff`,
+  `codemeta.json`, `.zenodo.json` and `docs/manuscript/config.yaml` to the
+  planned heading in `CHANGELOG.md` during development and to the release
+  heading at publication. Keep earlier release versions and dates intact.
 - `CHANGELOG.md` MUST follow Keep a Changelog and SHOULD keep an `Unreleased`
   section.
 - Releases SHOULD add `docs/releases/v<version>.md` and record validation

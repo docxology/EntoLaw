@@ -8,3 +8,5 @@ the manuscript is generated from these registries (see
 :mod:`src.manuscript_variables`); every externally-sourced prose statistic is
 bound to a verification record in :mod:`src.claim_ledger`.
 """
+
+__version__ = "2027.01.02"

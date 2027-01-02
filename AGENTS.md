@@ -2,6 +2,14 @@
 
 Working rules for AI agents and contributors in this project.
 
+## Publishing safeguards
+
+Keep credentials and secrets out of source, logs and rendered files.
+Never force-push shared history, move tags or hand-edit generated
+artifacts. Correct the inputs and rebuild through the
+[offline validation gate](docs/local_validation.md).
+Obtain explicit maintainer authorization before tagging or publishing.
+
 ## Architecture (thin orchestrator)
 
 All domain knowledge is **data in registries** under `src/`. Scripts and the

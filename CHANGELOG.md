@@ -4,6 +4,13 @@
 
 All notable changes to EntoLaw are documented here.
 
+## [2027.01.02] (planned)
+
+- Use calendar versions for development. Keep the GitHub release and
+  archived manuscript identifiers attached to their historical records.
+- Check that the draft cites the preceding release consistently and
+  carries neither a release date nor a new DOI.
+
 ### Fixed
 
 - Preserve public section URLs across checkout paths when finalizing the
