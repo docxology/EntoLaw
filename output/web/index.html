@@ -907,15 +907,12 @@ mjx-speech {
 <p><strong>State:</strong> unpublished / pending pairing</p>
 <p><strong>Pairing:</strong> pending — unresolved:</p>
 <ul>
+<li>DOI minted: <code>pending</code></li>
 <li>GitHub release URL: <code>pending</code></li>
 <li>PDF SHA-256: <code>pending</code></li>
 </ul>
 <h3 class="unnumbered unlisted" id="release-metadata">Release metadata</h3>
 <div class="table-scroll" role="region" tabindex="0" aria-label="Scrollable data table"><table data-responsive-table="true">
-<colgroup>
-<col style="width: 50%" />
-<col style="width: 50%" />
-</colgroup>
 <thead>
 <tr>
 <th>Field</th>
@@ -929,11 +926,11 @@ mjx-speech {
 </tr>
 <tr>
 <td>Version</td>
-<td>1.1.0</td>
+<td>2027.01.02</td>
 </tr>
 <tr>
 <td>Concept DOI</td>
-<td>10.5281/zenodo.21137276</td>
+<td>pending</td>
 </tr>
 <tr>
 <td>GitHub</td>
@@ -941,7 +938,7 @@ mjx-speech {
 </tr>
 <tr>
 <td>Zenodo</td>
-<td><a href="https://zenodo.org/records/21137276">https://zenodo.org/records/21137276</a></td>
+<td>pending</td>
 </tr>
 <tr>
 <td>SHA-256</td>
@@ -1287,7 +1284,7 @@ mjx-speech {
 <figcaption>Figure 14: The 176 CourtListener case CANDIDATES the candidate-query pipeline has surfaced so far, grouped by declared legal issue and a conservatively-derived court level (supreme, appellate, trial, other/unknown), with filings by decade in the side panel. Read as: this is a lead list, not a finding – every bar counts an unreviewed CourtListener opinion-search hit that <code>status: candidate</code> in <code>data/case_candidates.yaml</code> records and nothing more. Why it matters: it shows where the case law the manuscript has not yet reviewed is concentrated, without letting a search hit stand in for a verified authority. Provenance: <code>src.case_candidate_metrics</code> over <code>data/case_candidates.yaml</code> and <code>config/legal_issues.yaml</code>. Caveat: court level is derived from the court name string alone and is conservative – a name this rule cannot place stays other/unknown rather than guessed; see <code>docs/CASE_CANDIDATES.md</code>.</figcaption>
 </figure>
 <p>Promoting a candidate into an actual citation, claim, or case-record entry is a human decision made after reading the opinion, never a pipeline step — see <code>docs/CASE_CANDIDATES.md</code> for the promotion path and the boundary <code>tests/test_case_candidates.py</code> enforces around it.</p>
-<p>Finally, this build carries its own provenance: generated under the declared Python <code>3.15.2</code> from configuration hash <code>d869bd5921c238f3</code>, with build stamp <code>2026-11-29T00:00:00Z</code>. The stamp is not the wall clock: it is <code>SOURCE_DATE_EPOCH</code> when an outer build pins one, and otherwise the manuscript’s declared date, so the same version-controlled inputs on the same platform regenerate the inventories, the figures, the manuscript variables, and this document’s text and LaTeX source byte-for-byte. One exception remains outside this project: the rendering template’s bookend integrity strip still stamps its barcode from the wall clock, so the rendered PDF differs between builds on its first and last pages only and is not kept under version control.</p>
+<p>Finally, this build carries its own provenance: generated under the declared Python <code>3.15.2</code> from configuration hash <code>5fdffaf051e430c6</code>, with build stamp <code>2027-01-02T00:00:00Z</code>. The stamp is not the wall clock: it is <code>SOURCE_DATE_EPOCH</code> when an outer build pins one, and otherwise the manuscript’s declared date, so the same version-controlled inputs on the same platform regenerate the inventories, the figures, the manuscript variables, and this document’s text and LaTeX source byte-for-byte. One exception remains outside this project: the rendering template’s bookend integrity strip still stamps its barcode from the wall clock, so the rendered PDF differs between builds on its first and last pages only and is not kept under version control.</p>
 <h2 data-number="13.4" id="selected-frame-statistics-and-visible-limits"><span class="header-section-number">13.4</span> Selected-frame statistics and visible limits</h2>
 <p>The registry frame is a curated collection of decisions and patents, rather than a probability sample of disputes or a complete doctrinal census. <code>src.registry_analysis.analyze_registry</code> adapts its stable entry identifiers to the shared engine’s descriptive analysis. The adjacent figure table records exact member IDs, numerator and denominator, the mapping from generic grouping fields to jurisdiction and registered role, and source digests. A year in the registry retains year precision; it is not a request, event or production date. No disclosure rate, response duration or agency comparison is inferred.</p>
 <figure id="fig:registry_frame">
@@ -2004,7 +2001,7 @@ Ziety, Jakub Jan, Elzbieta Malgorzata Zebek, Ewelina Olba-Ziety, Michal Krzyzani
 <hr />
 
 <h1 class="unnumbered unlisted" id="end-of-transmission">END OF TRANSMISSION</h1>
-<p><strong>Release:</strong> v1.1.0 · DOI <code>10.5281/zenodo.21137276</code> · SHA-256 <code>pending…</code> · pairing pending</p>
+<p><strong>Release:</strong> v2027.01.02 · DOI <code>pending</code> · SHA-256 <code>pending…</code> · pairing pending</p>
 <p><strong>Prior:</strong> <code>v1.0.0</code> · <code>10.5281/zenodo.21137277</code> · <code>5a189170…</code></p>
 <!-- END OF TRANSMISSION -->
 

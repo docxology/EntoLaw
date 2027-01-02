@@ -14,6 +14,9 @@ def test_live_tree_metadata_is_consistent():
     """The real checkout's version/title/license/keywords/authors/DOI agree."""
     violations = cmc.check_metadata_consistency(PROJECT_ROOT)
     assert violations == []
+    import src
+
+    assert cmc.collect_metadata(PROJECT_ROOT)["CITATION.cff"]["version"] == src.__version__
 
 
 def _write_consistent_tree(root: Path) -> None:
@@ -206,3 +209,57 @@ def test_main_returns_zero_on_the_live_tree():
     )
     assert result.returncode == 0, result.stderr
     assert "metadata consistency: 0 violations" in result.stdout
+
+
+def test_draft_retains_historical_identity_and_rejects_drift(tmp_path: Path):
+    """The draft cites the previous software edition independently of the archive."""
+    import shutil
+
+    import yaml
+
+    ledger = "output/data/publication_ledger.json"
+    config = "docs/manuscript/config.yaml"
+    archive = ["project_config", "paper_archive"]
+    for name in ("CITATION.cff", "codemeta.json", ".zenodo.json", "pyproject.toml", config, ledger):
+        path = tmp_path / name
+        path.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(PROJECT_ROOT / name, path)
+    assert cmc.check_metadata_consistency(tmp_path) == []
+    for filename, keys, value, diagnostic in (
+        ("CITATION.cff", ["date-released"], "2027-01-02", "draft declares"),
+        ("CITATION.cff", ["doi"], "10.5281/zenodo.21137276", "draft declares"),
+        ("CITATION.cff", ["references"], [], "distinct previous"),
+        ("CITATION.cff", ["references"], None, "list of software references"),
+        ("docs/manuscript/config.yaml", ["project_config"], None, "requires an archive"),
+        ("CITATION.cff", ["references", 0, "date-released"], "2026-11-28", "previous release date"),
+        ("CITATION.cff", ["references", 0, "doi"], "10.5281/zenodo.21137277", "doi disagrees"),
+        ("docs/manuscript/config.yaml", ["publication", "doi"], "10.5281/zenodo.21137277", "draft manuscript"),
+        ("docs/manuscript/config.yaml", ["publication", "intended_version"], "1.1.0", "intended version"),
+        ("docs/manuscript/config.yaml", ["project_config", "paper_archive", "concept_doi"], "", "doi disagrees"),
+        ("codemeta.json", ["isBasedOn"], "https://doi.org/10.5281/zenodo.21137277", "doi disagrees"),
+        (".zenodo.json", ["related_identifiers"], [], "related Zenodo"),
+        (".zenodo.json", ["related_identifiers", 0, "relation"], "cites", "related Zenodo"),
+        (".zenodo.json", ["doi"], "10.5281/zenodo.21137277", "draft declares"),
+        (".zenodo.json", ["publication_date"], "2027-01-02", "draft declares"),
+        ("codemeta.json", ["datePublished"], "2027-01-02", "draft declares"),
+        ("codemeta.json", ["dateModified"], "2026-11-29", "draft date"),
+        (config, ["paper", "date"], "2027-02-29", "draft date"),
+        (config, [*archive, "zenodo_version"], "1.1.0", "publication ledger"),
+        (config, [*archive, "version_doi"], "10.5281/zenodo.21137276", "publication ledger"),
+        (config, [*archive, "version_record"], "https://zenodo.org/records/21137276", "publication ledger"),
+        (ledger, ["releases", 0, "dry_run"], True, "publication ledger"),
+        (ledger, ["releases", 0, "sandbox"], True, "publication ledger"),
+        (ledger, ["releases", 0, "pairing_valid"], False, "publication ledger"),
+        (ledger, ["releases", 0, "doi"], "", "publication ledger"),
+        (ledger, ["releases"], None, "publication ledger"),
+    ):
+        path = tmp_path / filename
+        data = yaml.safe_load(path.read_text(encoding="utf-8"))
+        target = data
+        for key in keys[:-1]:
+            target = target[key]
+        target[keys[-1]] = value
+        path.write_text(json.dumps(data) if path.suffix == ".json" else yaml.safe_dump(data), encoding="utf-8")
+        problems = cmc.check_metadata_consistency(tmp_path)
+        assert any(diagnostic in problem for problem in problems), (filename, keys, problems)
+        shutil.copyfile(PROJECT_ROOT / filename, path)

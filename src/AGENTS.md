@@ -6,7 +6,7 @@
 - Parent standard: the `AGENTS.md` of the lifecycle directory this project sits in; parent project docs: `EntoLaw/AGENTS.md`.
 
 ## Layout
-Files: `AGENTS.md`, `README.md`, `__init__.py`, `case_candidate_cache.py`, `case_candidate_metrics.py`, `case_candidates.py`, `case_records.py`, `cases.py`, `citations.py`, `claim_ledger.py`, `claim_ledger_loading.py`, `claim_ledger_models.py`, `claim_ledger_validation.py`, `figure_caption_records.py`, `institutions.py`, `interconnections.py`, `manuscript_variables.py`, `metrics.py`, `registry_analysis.py`, `roles.py`, `species.py`, `statute_records.py`, `statutes.py`, `taxon_records.py`, `timeline.py`, `validation.py`, `viz.py`, `viz_citation_date_records.py`, `viz_cover.py`, `web_bookends.py`, `web_export.py`
+Files: `AGENTS.md`, `README.md`, `__init__.py`, `case_candidate_cache.py`, `case_candidate_metrics.py`, `case_candidates.py`, `case_records.py`, `cases.py`, `citations.py`, `claim_ledger.py`, `claim_ledger_loading.py`, `claim_ledger_models.py`, `claim_ledger_validation.py`, `figure_caption_records.py`, `institutions.py`, `interconnections.py`, `manuscript_variables.py`, `metrics.py`, `registry_analysis.py`, `release_archive.py`, `release_metadata.py`, `roles.py`, `species.py`, `statute_records.py`, `statutes.py`, `taxon_records.py`, `timeline.py`, `validation.py`, `viz.py`, `viz_citation_date_records.py`, `viz_cover.py`, `web_bookends.py`, `web_export.py`
 
 `web_bookends.py` validates transmission headings and restores their public
 fragment links during the web export preflight. See the
@@ -29,6 +29,14 @@ fragment links during the web export preflight. See the
 
 ## Kind
 - Category: **src**. `src/` of the parent project.
+
+## Release metadata
+
+`release_archive.py` checks the Zenodo record against the publication ledger and validates the draft date.
+
+`release_metadata.py` compares the source and manuscript versions, author
+identities and license. Drafts cite the previous edition in a separate
+reference. Keep its concept DOI and release date with that edition.
 
 ## Agent notes
 - See the parent project's AGENTS.md/README.md for the authoritative description.

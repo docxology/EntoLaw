@@ -13,4 +13,5 @@
 | [manuscript/README.md](manuscript/README.md) | Manuscript build instructions |
 | [api/README.md](api/README.md) | API reference overview |
 | [api/index.md](api/index.md) | API index |
+| [api/AGENTS.md](api/AGENTS.md) | Maintaining the API documentation |
 | [releases/v1.1.0.md](releases/v1.1.0.md) | Release notes v1.1.0 |

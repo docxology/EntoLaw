@@ -14,6 +14,7 @@
 
 **Pairing:** pending — unresolved:
 
+- DOI minted: `pending`
 - GitHub release URL: `pending`
 - PDF SHA-256: `pending`
 
@@ -24,10 +25,10 @@
 | Field | Value |
 | --- | --- |
 | Title | Entomological Law |
-| Version | 1.1.0 |
-| Concept DOI | 10.5281/zenodo.21137276 |
+| Version | 2027.01.02 |
+| Concept DOI | pending |
 | GitHub | docxology/EntoLaw |
-| Zenodo | [https://zenodo.org/records/21137276](https://zenodo.org/records/21137276) |
+| Zenodo | pending |
 | SHA-256 | pending |
 | SHA-512 | pending |
 

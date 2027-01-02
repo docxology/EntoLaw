@@ -102,6 +102,9 @@ Cite via [`CITATION.cff`](CITATION.cff), or:
 }
 ```
 
+This checkout targets [planned edition 2027.01.02](docs/guides/versioning-and-releases.md).
+The citation above identifies the previous GitHub release.
+
 **Concept DOI** (always resolves to the latest version): [10.5281/zenodo.21137276](https://doi.org/10.5281/zenodo.21137276)
 **Releases:** [v1.1.0](https://github.com/docxology/EntoLaw/releases/tag/v1.1.0) · [v1.0.0](https://github.com/docxology/EntoLaw/releases/tag/v1.0.0) ([Zenodo 1.0.0 record](https://doi.org/10.5281/zenodo.21137277))
 

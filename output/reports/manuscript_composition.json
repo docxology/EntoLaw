@@ -1,16 +1,16 @@
 {
   "algorithm": "web-renderer-source-context-v3",
-  "binding_sha256": "0500dc9fd6f0fb471cbbb9aae608d0c2752ef7cc197753055f0b7b30d4fcd594",
+  "binding_sha256": "1a243ec4b5fe226d375ac07f98f86539501acc77a0db6d6523d9b6509a0a62ad",
   "combined_path": "output/web/_combined_manuscript.md",
-  "combined_sha256": "de6bfc135f1107bb4bacdb61ed78248fbcf0e63bb82935b6835774de6dde4cbe",
-  "combined_size_bytes": 106789,
+  "combined_sha256": "6fec92f9887e40a58b5444e3df03af1743b58b9c48edbd726e8821d26286882a",
+  "combined_size_bytes": 106724,
   "input_root_kind": "hydrated",
   "ordered_inputs": [
     {
       "ordinal": 1,
       "path": "output/manuscript/00_00_transmission_begin.md",
-      "sha256": "c2e87bce0863026c234ba538dda0dc4308a5e83afb5cad1d5ad610213c731324",
-      "size_bytes": 1195
+      "sha256": "7812a1d9f0445af765ee6dea87257c8220d7680ef314fc5420e8820adaa968b4",
+      "size_bytes": 1141
     },
     {
       "ordinal": 2,
@@ -81,7 +81,7 @@
     {
       "ordinal": 13,
       "path": "output/manuscript/11_methods.md",
-      "sha256": "438b282b4c246251325dbe0de3403ed7b0c5909d68688e4431b0bee7ef2bf0a1",
+      "sha256": "755e7c5fabdf0cf1e4a56edfadb127ebb9b57328f173520e532cf8daf8884396",
       "size_bytes": 23516
     },
     {
@@ -99,11 +99,11 @@
     {
       "ordinal": 16,
       "path": "output/manuscript/99_zz_transmission_end.md",
-      "sha256": "f120a10574acaa6fab88de7801013ed752b219a81be68b01a7618fdc0b4a22fb",
-      "size_bytes": 459
+      "sha256": "fecb2ab5fa2e8c09ff4822c2d9b65d4134dc5c7115ab2b810b8f1d0507f9b0d6",
+      "size_bytes": 448
     }
   ],
-  "ordered_inputs_sha256": "fbfb0ae0c6286f7bedddcc4f557b307c06caaf4a5df7d223f79b2754479ea667",
+  "ordered_inputs_sha256": "99030b8bea7b2ec658a9a4b70d6211786101886f13e2c43159f53963fdfaa505",
   "project": "EntoLaw",
   "schema_version": "template-manuscript-composition-v1"
 }
